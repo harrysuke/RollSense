@@ -1,0 +1,16 @@
+# Repo-root context (used by apps/api/Dockerfile): only apps/api/ and
+# schema.sql are copied, but keep the build context small anyway.
+.git
+.tmp
+data
+apps/web
+brand
+docs
+config
+**/node_modules
+**/.venv
+**/__pycache__
+**/.nuxt
+**/.output
+*.log
+*.db

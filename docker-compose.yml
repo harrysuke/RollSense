@@ -1,0 +1,39 @@
+# RollSense — local / self-hosted stack.
+#
+#   docker compose up --build
+#     web  -> http://localhost:3000
+#     api  -> http://localhost:8000 (reachable from the host for debugging)
+#
+# The SQLite database lives in the named volume `rollsense-data` and seeds
+# itself on first start (idempotent initialize()).
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    image: ghcr.io/harrysuke/rollsense-api:latest
+    volumes:
+      - rollsense-data:/app/data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+      args:
+        API_ORIGIN: http://api:8000
+    image: ghcr.io/harrysuke/rollsense-web:latest
+    ports:
+      - "3000:3000"
+    environment:
+      NUXT_PUBLIC_API_ORIGIN: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  rollsense-data:

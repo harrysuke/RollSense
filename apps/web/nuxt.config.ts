@@ -1,3 +1,9 @@
+// The API origin must be known at build time (Nitro proxy rules are baked
+// into the server bundle) and at runtime (SSR $fetch). NUXT_PUBLIC_API_ORIGIN
+// doubles as Nuxt's runtime override, so one env var covers both.
+const apiOrigin =
+  process.env.NUXT_PUBLIC_API_ORIGIN || process.env.API_ORIGIN || 'http://127.0.0.1:8000'
+
 export default defineNuxtConfig({
   ssr: true,
   devtools: { enabled: false },
@@ -33,16 +39,16 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: '/v1',
-      apiOrigin: 'http://127.0.0.1:8000',
+      apiOrigin,
     },
   },
   routeRules: {
     // Nitro proxy rules apply to SSR $fetch as well as browser requests.
     // devProxy alone only handles external HTTP traffic, leaving SSR calls
     // to hit the Nuxt router instead of the API.
-    '/v1/**': { proxy: 'http://127.0.0.1:8000/v1/**' },
-    '/health': { proxy: 'http://127.0.0.1:8000/health' },
-    '/metrics': { proxy: 'http://127.0.0.1:8000/metrics' },
+    '/v1/**': { proxy: `${apiOrigin}/v1/**` },
+    '/health': { proxy: `${apiOrigin}/health` },
+    '/metrics': { proxy: `${apiOrigin}/metrics` },
     '/techniques/**': { swr: 60 },
     '/belts/**': { swr: 60 },
     '/positions/**': { swr: 60 },

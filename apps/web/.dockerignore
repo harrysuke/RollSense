@@ -1,0 +1,17 @@
+# Never copy the host's node_modules into the image — platform-specific
+# binaries (Windows) would overwrite the freshly installed Linux ones.
+node_modules
+
+# Build outputs and caches
+.nuxt
+.output
+.nuxt-*
+.output-*
+*-stale
+*-check*
+.data
+*.log
+
+# Not needed inside the image
+Dockerfile
+.dockerignore

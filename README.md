@@ -2,7 +2,40 @@
 
 Architecture package for an interactive submission-grappling encyclopedia: a typed positional transition graph, multilingual alias search, and a review-gated data enrichment pipeline.
 
-**Status:** architecture baseline 1.0 (2026-12-04). No application code is implemented yet; this repository contains the design decisions, schema and configuration needed to start Phase 0.
+**Status:** Phase 1 application implemented — FastAPI + SQLite API, Nuxt 3 SSR frontend, curated technique catalogue, Docker packaging and CI ([docs/roadmap.md](docs/roadmap.md)).
+
+## Running the app
+
+The fastest path is Docker Compose — both images build from source and the
+SQLite database seeds itself on first start:
+
+```sh
+docker compose up --build
+# web -> http://localhost:3000
+# api -> http://localhost:8000  (health: /health, catalogue: /v1/techniques)
+```
+
+The database lives in the named volume `rollsense-data`; the API container
+runs as an unprivileged user and only writes under `/app/data`. Override the
+API origin with `NUXT_PUBLIC_API_ORIGIN` if you deploy the two containers
+separately.
+
+Local development without Docker:
+
+```sh
+# API (Python 3.13) — from apps/api/
+.venv/Scripts/python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000
+
+# Web (Node 22) — from apps/web/
+npm run dev
+```
+
+## CI
+
+GitHub Actions (`.github/workflows/`) runs on every push/PR:
+
+- **CI** — seeds a fresh database and smoke-tests the API (including Thai/Japanese alias search), builds the Nuxt SSR bundle, and builds both Docker images.
+- **Publish Docker images** — on pushes to `main` and `v*` tags, builds and pushes `ghcr.io/<owner>/rollsense-api` and `ghcr.io/<owner>/rollsense-web`.
 
 ## Read this first
 

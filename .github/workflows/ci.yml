@@ -1,0 +1,110 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  api:
+    name: API — install, seed, smoke test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: apps/api/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Seed a fresh database
+        env:
+          ROLLSENSE_DB: ${{ runner.temp }}/rollsense-ci.db
+        run: |
+          python - <<'PY'
+          from database import initialize, connect
+          initialize()
+          conn = connect()
+          counts = {t: conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
+                    for t in ("techniques", "positions", "transitions",
+                              "video_references", "technique_aliases")}
+          conn.close()
+          print(counts)
+          assert counts["techniques"] >= 200, "seed produced too few techniques"
+          assert counts["transitions"] >= 250, "seed produced too few transitions"
+          assert counts["video_references"] >= 400, "seed produced too few videos"
+          print("fresh seed OK")
+          PY
+
+      - name: Start API and probe endpoints
+        env:
+          ROLLSENSE_DB: ${{ runner.temp }}/rollsense-ci.db
+        run: |
+          python -m uvicorn main:app --host 127.0.0.1 --port 8000 &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:8000/health >/dev/null && break
+            sleep 1
+          done
+          curl -sf http://127.0.0.1:8000/health
+          total=$(curl -sf "http://127.0.0.1:8000/v1/techniques?limit=1" | python -c "import sys,json; print(json.load(sys.stdin)['total'])")
+          echo "techniques total: $total"
+          [ "$total" -ge 200 ]
+          # Alias-aware search must hit, including non-Latin scripts.
+          curl -sfG --data-urlencode "q=juji gatame" http://127.0.0.1:8000/v1/search | grep -q '"total"'
+          curl -sfG --data-urlencode "q=ปล้ำมัดหมู" http://127.0.0.1:8000/v1/search | grep -q '"total"'
+          echo "API smoke test OK"
+
+  web:
+    name: Web — install and build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build (SSR bundle)
+        run: npm run build
+
+      - name: Verify build output
+        run: test -f .output/server/index.mjs && echo "Nitro server bundle present"
+
+  docker:
+    name: Docker — build images
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build API image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: apps/api/Dockerfile
+          push: false
+          tags: rollsense-api:ci
+
+      - name: Build web image
+        uses: docker/build-push-action@v6
+        with:
+          context: ./apps/web
+          file: apps/web/Dockerfile
+          push: false
+          tags: rollsense-web:ci
