@@ -1,0 +1,988 @@
+{
+  "generated_at": "2026-12-05T02:06:24Z",
+  "mode": "metadata-only",
+  "download": false,
+  "results_per_query": 5,
+  "max_inserted_per_technique": 2,
+  "delay_seconds": 3,
+  "searches": [
+    {
+      "slug": "gyaku-zuki",
+      "query": "Kyokushin gyaku zuki reverse punch technique",
+      "candidates": [
+        {
+          "id": "9CwDEbMKwUM",
+          "title": "Reverse Punch - Gyaku Zuki",
+          "channel": "curranskarate",
+          "duration": 54,
+          "url": "https://www.youtube.com/watch?v=9CwDEbMKwUM"
+        },
+        {
+          "id": "WiUfdJi6TOE",
+          "title": "Improve your Karate punch - Gyaku-zuki",
+          "channel": "John Gardiner",
+          "duration": 348,
+          "url": "https://www.youtube.com/watch?v=WiUfdJi6TOE"
+        },
+        {
+          "id": "jbSJovSlCLg",
+          "title": "Karate Hand Techniques - Reverse Punch - Gyaku Zuki",
+          "channel": "Brian Cole",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=jbSJovSlCLg"
+        },
+        {
+          "id": "SAuhPMb0Ctc",
+          "title": "3 IMPORTANT EXERCISES FOR A STRONG GYAKU ZUKI (ENG SUB) - karate reverse punch - TEAM KI",
+          "channel": "TEAM KI",
+          "duration": 194,
+          "url": "https://www.youtube.com/watch?v=SAuhPMb0Ctc"
+        },
+        {
+          "id": "BVZXuKlrFCg",
+          "title": "Improve Your Reverse Punch | Gyaku Zuki Karate Training",
+          "channel": "Karate Playbook",
+          "duration": 301,
+          "url": "https://www.youtube.com/watch?v=BVZXuKlrFCg"
+        }
+      ],
+      "ranked_ids": [
+        "jbSJovSlCLg",
+        "9CwDEbMKwUM",
+        "SAuhPMb0Ctc",
+        "BVZXuKlrFCg",
+        "WiUfdJi6TOE"
+      ],
+      "error": null,
+      "inserted": [
+        "9CwDEbMKwUM",
+        "jbSJovSlCLg"
+      ],
+      "curated": [
+        "9CwDEbMKwUM",
+        "jbSJovSlCLg"
+      ]
+    },
+    {
+      "slug": "oi-zuki",
+      "query": "Kyokushin oi zuki lunge punch technique",
+      "candidates": [
+        {
+          "id": "OdwFBQ-kQog",
+          "title": "A lesson on Oi Zuki - Shotokan Karate lunge punch",
+          "channel": "John Gardiner",
+          "duration": 367,
+          "url": "https://www.youtube.com/watch?v=OdwFBQ-kQog"
+        },
+        {
+          "id": "43iXcMfl5aE",
+          "title": "OI ZUKI - karate forward punch - TEAM KI",
+          "channel": "TEAM KI",
+          "duration": 96,
+          "url": "https://www.youtube.com/watch?v=43iXcMfl5aE"
+        },
+        {
+          "id": "b9FseH6eVs4",
+          "title": "Lunge Punch",
+          "channel": "Atlanta Taekwondo Academy",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=b9FseH6eVs4"
+        },
+        {
+          "id": "odw6AzvmXkQ",
+          "title": "Lunge Punch Oi Zuki",
+          "channel": "curranskarate",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=odw6AzvmXkQ"
+        },
+        {
+          "id": "A9VPwd5MisI",
+          "title": "Shotokan Basics Oi zuki Stepping Punch",
+          "channel": "shotokan karate online",
+          "duration": 538,
+          "url": "https://www.youtube.com/watch?v=A9VPwd5MisI"
+        }
+      ],
+      "ranked_ids": [
+        "OdwFBQ-kQog",
+        "odw6AzvmXkQ",
+        "43iXcMfl5aE",
+        "b9FseH6eVs4",
+        "A9VPwd5MisI"
+      ],
+      "error": null,
+      "inserted": [
+        "43iXcMfl5aE",
+        "odw6AzvmXkQ"
+      ],
+      "curated": [
+        "43iXcMfl5aE",
+        "odw6AzvmXkQ"
+      ]
+    },
+    {
+      "slug": "kizami-zuki",
+      "query": "Kyokushin kizami zuki jab technique",
+      "candidates": [
+        {
+          "id": "tvutu7Sfmcs",
+          "title": "Karate Punch \"Kizami Zuki\" Tutorial! 5 Tips Revealed",
+          "channel": "Karate Dojo waKu",
+          "duration": 805,
+          "url": "https://www.youtube.com/watch?v=tvutu7Sfmcs"
+        },
+        {
+          "id": "MJfpSXwkpnE",
+          "title": "KIZAMI ZUKI Training with Anzhelika Terliuga! KARATE 55",
+          "channel": "KARATE55",
+          "duration": 333,
+          "url": "https://www.youtube.com/watch?v=MJfpSXwkpnE"
+        },
+        {
+          "id": "juYpxdhxRRk",
+          "title": "KIZAMI GYAKU ZUKI - Kumite Drills",
+          "channel": "Karate Tivoli",
+          "duration": 463,
+          "url": "https://www.youtube.com/watch?v=juYpxdhxRRk"
+        },
+        {
+          "id": "GjFOm84-zwQ",
+          "title": "3 Exercises to Improve Your Kizami Tsuki!! #karate #kizami #wkf",
+          "channel": "Karaté Mickael Serfati",
+          "duration": 552,
+          "url": "https://www.youtube.com/watch?v=GjFOm84-zwQ"
+        },
+        {
+          "id": "D-44Jf1OB0c",
+          "title": "Hideyoshi Kagawa Karate Kumite training: Counter-attacks against Kizami-zuki",
+          "channel": "日本空手松涛連盟総本部JKS Headquarters",
+          "duration": 311,
+          "url": "https://www.youtube.com/watch?v=D-44Jf1OB0c"
+        }
+      ],
+      "ranked_ids": [
+        "tvutu7Sfmcs",
+        "MJfpSXwkpnE",
+        "juYpxdhxRRk",
+        "GjFOm84-zwQ",
+        "D-44Jf1OB0c"
+      ],
+      "error": null,
+      "inserted": [
+        "tvutu7Sfmcs",
+        "Xb_Wisc8Iiw"
+      ],
+      "retry_query": "Karate kizami zuki technique",
+      "retry_error": null,
+      "curated": [
+        "tvutu7Sfmcs",
+        "Xb_Wisc8Iiw"
+      ]
+    },
+    {
+      "slug": "mae-geri",
+      "query": "Kyokushin mae geri front kick technique",
+      "candidates": [
+        {
+          "id": "0KcjUUnD7Fg",
+          "title": "【Karate】How to hit \"Mae-geri\" (Front kick)  from any distance【Tatsuya Naka】",
+          "channel": "kuro-obi world",
+          "duration": 297,
+          "url": "https://www.youtube.com/watch?v=0KcjUUnD7Fg"
+        },
+        {
+          "id": "U3KxTSadA7A",
+          "title": "MAE GERI TECHNIQUE - karate front kick - TEAM KI",
+          "channel": "TEAM KI",
+          "duration": 149,
+          "url": "https://www.youtube.com/watch?v=U3KxTSadA7A"
+        },
+        {
+          "id": "EAtWFhtr6-A",
+          "title": "The Complete Guide to The Stab Kick - Mae Geri - Front Kick (Pro Striking Breakdown)",
+          "channel": "Pro Striking",
+          "duration": 800,
+          "url": "https://www.youtube.com/watch?v=EAtWFhtr6-A"
+        },
+        {
+          "id": "5YXzKDqI3Uo",
+          "title": "Front Kick - Mae Geri",
+          "channel": "curranskarate",
+          "duration": 28,
+          "url": "https://www.youtube.com/watch?v=5YXzKDqI3Uo"
+        },
+        {
+          "id": "trbAb0FteFU",
+          "title": "【Karate】How to hit \"Maegeri\" (Front kick)  from any distance【Tatsuya Naka】With various subtitles.",
+          "channel": "kuro-obi world",
+          "duration": 497,
+          "url": "https://www.youtube.com/watch?v=trbAb0FteFU"
+        }
+      ],
+      "ranked_ids": [
+        "U3KxTSadA7A",
+        "0KcjUUnD7Fg",
+        "trbAb0FteFU",
+        "EAtWFhtr6-A",
+        "5YXzKDqI3Uo"
+      ],
+      "error": null,
+      "inserted": [
+        "0KcjUUnD7Fg",
+        "U3KxTSadA7A"
+      ],
+      "curated": [
+        "0KcjUUnD7Fg",
+        "U3KxTSadA7A"
+      ]
+    },
+    {
+      "slug": "mawashi-geri",
+      "query": "Kyokushin mawashi geri roundhouse kick technique",
+      "candidates": [
+        {
+          "id": "2A8pN3Kic1E",
+          "title": "Kyokushin Karate Best Roundhouse Kick Tutorial (Mawashi Geri) [4K]",
+          "channel": "The Phoenix Way",
+          "duration": 68,
+          "url": "https://www.youtube.com/watch?v=2A8pN3Kic1E"
+        },
+        {
+          "id": "hYChPGOfzHU",
+          "title": "Kyokushin 101: Mawashi Geri",
+          "channel": "Kyokushin Philly",
+          "duration": 99,
+          "url": "https://www.youtube.com/watch?v=hYChPGOfzHU"
+        },
+        {
+          "id": "CSp7noiux_U",
+          "title": "Free Online Shotokan Karate Class - How to do Mawashi Geri (Roundhouse Kick)",
+          "channel": "Nicolas Le Berre | The Elastic Warrior",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=CSp7noiux_U"
+        },
+        {
+          "id": "dXhTjKULDR8",
+          "title": "Mawashi Geri (Roundhouse Kick) | Full-Contact Karate",
+          "channel": "Saikou Karate",
+          "duration": 495,
+          "url": "https://www.youtube.com/watch?v=dXhTjKULDR8"
+        },
+        {
+          "id": "BLwdVPoKJo4",
+          "title": "Muay Thai vs Kyokushin vs Taekwondo: ROUNDHOUSE KICK",
+          "channel": "Saikou Karate",
+          "duration": 215,
+          "url": "https://www.youtube.com/watch?v=BLwdVPoKJo4"
+        }
+      ],
+      "ranked_ids": [
+        "2A8pN3Kic1E",
+        "CSp7noiux_U",
+        "dXhTjKULDR8",
+        "hYChPGOfzHU",
+        "BLwdVPoKJo4"
+      ],
+      "error": null,
+      "inserted": [
+        "2A8pN3Kic1E",
+        "hYChPGOfzHU"
+      ],
+      "curated": [
+        "2A8pN3Kic1E",
+        "hYChPGOfzHU"
+      ]
+    },
+    {
+      "slug": "yoko-geri",
+      "query": "Kyokushin yoko geri side kick technique",
+      "candidates": [
+        {
+          "id": "8ZzAEfRlB_s",
+          "title": "Amazing SIDE KICK Exercise (Yoko Geri) by Jesse Enkamp",
+          "channel": "Jesse Enkamp",
+          "duration": 287,
+          "url": "https://www.youtube.com/watch?v=8ZzAEfRlB_s"
+        },
+        {
+          "id": "dvYZkx70lY8",
+          "title": "HOW TO YOKO GERI // KARATE SIDE KICK🥋⛩",
+          "channel": "ULTIMATE KARATE",
+          "duration": 680,
+          "url": "https://www.youtube.com/watch?v=dvYZkx70lY8"
+        },
+        {
+          "id": "Hy9L01KHu9I",
+          "title": "Yoko Geri (Side Kick) Setups & Combos #1 | Full Contact Karate",
+          "channel": "Saikou Karate",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=Hy9L01KHu9I"
+        },
+        {
+          "id": "j4uaGeKr9XU",
+          "title": "Improve your Karate side Kick (Yoko-Geri Kekomi)",
+          "channel": "John Gardiner",
+          "duration": 880,
+          "url": "https://www.youtube.com/watch?v=j4uaGeKr9XU"
+        },
+        {
+          "id": "luine9SSwok",
+          "title": "Yoko Geri (Side Kick) | Full Contact Karate",
+          "channel": "Saikou Karate",
+          "duration": 125,
+          "url": "https://www.youtube.com/watch?v=luine9SSwok"
+        }
+      ],
+      "ranked_ids": [
+        "dvYZkx70lY8",
+        "8ZzAEfRlB_s",
+        "Hy9L01KHu9I",
+        "j4uaGeKr9XU",
+        "luine9SSwok"
+      ],
+      "error": null,
+      "inserted": [
+        "8ZzAEfRlB_s",
+        "dvYZkx70lY8"
+      ],
+      "curated": [
+        "8ZzAEfRlB_s",
+        "dvYZkx70lY8"
+      ]
+    },
+    {
+      "slug": "ushiro-geri",
+      "query": "Kyokushin ushiro geri back kick technique",
+      "candidates": [
+        {
+          "id": "4pUma-Glr7E",
+          "title": "How to BACK KICK - Ushiro Geri",
+          "channel": "John Gardiner",
+          "duration": 350,
+          "url": "https://www.youtube.com/watch?v=4pUma-Glr7E"
+        },
+        {
+          "id": "0Orw1bN6bOI",
+          "title": "EXPLOSIVE KARATE BACK KICK EXERCISES (USHIRO GERI) — Jesse Enkamp",
+          "channel": "Jesse Enkamp",
+          "duration": 398,
+          "url": "https://www.youtube.com/watch?v=0Orw1bN6bOI"
+        },
+        {
+          "id": "D96b2pUGLGc",
+          "title": "Karate Back Kick Ushiro Geri",
+          "channel": "Shotokan Karate",
+          "duration": 24,
+          "url": "https://www.youtube.com/watch?v=D96b2pUGLGc"
+        },
+        {
+          "id": "6jEoWCiMTI8",
+          "title": "USHIRO GERI - karate back kick - TEAM KI",
+          "channel": "TEAM KI",
+          "duration": 121,
+          "url": "https://www.youtube.com/watch?v=6jEoWCiMTI8"
+        },
+        {
+          "id": "6E70yvpPKZw",
+          "title": "Back Kick - Ushiro Geri and Defense to Back Kick",
+          "channel": "Shotokan Karate",
+          "duration": 135,
+          "url": "https://www.youtube.com/watch?v=6E70yvpPKZw"
+        }
+      ],
+      "ranked_ids": [
+        "4pUma-Glr7E",
+        "0Orw1bN6bOI",
+        "D96b2pUGLGc",
+        "6jEoWCiMTI8",
+        "6E70yvpPKZw"
+      ],
+      "error": null,
+      "inserted": [
+        "4pUma-Glr7E",
+        "0Orw1bN6bOI"
+      ],
+      "curated": [
+        "4pUma-Glr7E",
+        "0Orw1bN6bOI"
+      ]
+    },
+    {
+      "slug": "hiza-geri",
+      "query": "Kyokushin hiza geri knee strike technique",
+      "candidates": [
+        {
+          "id": "R5OTE5xg3hw",
+          "title": "Kyokushin Karate: 10 Brutal Knee Strikes That Destroy Opponents",
+          "channel": "Sports ForEver",
+          "duration": 207,
+          "url": "https://www.youtube.com/watch?v=R5OTE5xg3hw"
+        },
+        {
+          "id": "62SPm8Fl4OE",
+          "title": "Hiza Geri (Knee Strikes) | Full Contact Karate",
+          "channel": "Saikou Karate",
+          "duration": 146,
+          "url": "https://www.youtube.com/watch?v=62SPm8Fl4OE"
+        },
+        {
+          "id": "ldLfjM7wuMI",
+          "title": "mae hiza geri",
+          "channel": "karateconches",
+          "duration": 8,
+          "url": "https://www.youtube.com/watch?v=ldLfjM7wuMI"
+        },
+        {
+          "id": "m6qb8lhnQ1s",
+          "title": "Karate Leg Techniques - Knee Kick - Hiza Geri",
+          "channel": "Brian Cole",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=m6qb8lhnQ1s"
+        },
+        {
+          "id": "LM6nVWYRe0E",
+          "title": "Hiza Geri",
+          "channel": "Drammen Karate Dojo IKOK Norway",
+          "duration": 86,
+          "url": "https://www.youtube.com/watch?v=LM6nVWYRe0E"
+        }
+      ],
+      "ranked_ids": [
+        "m6qb8lhnQ1s",
+        "62SPm8Fl4OE",
+        "R5OTE5xg3hw",
+        "ldLfjM7wuMI",
+        "LM6nVWYRe0E"
+      ],
+      "error": null,
+      "inserted": [
+        "62SPm8Fl4OE",
+        "m6qb8lhnQ1s"
+      ],
+      "curated": [
+        "62SPm8Fl4OE",
+        "m6qb8lhnQ1s"
+      ]
+    },
+    {
+      "slug": "muay-thai-jab",
+      "query": "Muay Thai jab technique tutorial",
+      "candidates": [
+        {
+          "id": "pvS7R1HfArk",
+          "title": "Muay Thai Basics: Jab - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 42,
+          "url": "https://www.youtube.com/watch?v=pvS7R1HfArk"
+        },
+        {
+          "id": "6cQ7Z4tovME",
+          "title": "How To Throw A Jab.. In MUAY THAI",
+          "channel": "Coach Micah B.",
+          "duration": 281,
+          "url": "https://www.youtube.com/watch?v=6cQ7Z4tovME"
+        },
+        {
+          "id": "R2nY368tLXc",
+          "title": "Saenchai Style | Jab cross Basic Muay Thai Technique | YOKKAO Training Course",
+          "channel": "YOKKAO",
+          "duration": 168,
+          "url": "https://www.youtube.com/watch?v=R2nY368tLXc"
+        },
+        {
+          "id": "opkRmwKD4nk",
+          "title": "Muay Thai Basics: Jab 1-2 Combo - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=opkRmwKD4nk"
+        },
+        {
+          "id": "Ejz9HJHQZag",
+          "title": "Muay Thai Technique - Basic Punches",
+          "channel": "Vivek Nakarmi - Pentagon MMA",
+          "duration": 177,
+          "url": "https://www.youtube.com/watch?v=Ejz9HJHQZag"
+        }
+      ],
+      "ranked_ids": [
+        "pvS7R1HfArk",
+        "R2nY368tLXc",
+        "opkRmwKD4nk",
+        "Ejz9HJHQZag",
+        "6cQ7Z4tovME"
+      ],
+      "error": null,
+      "inserted": [
+        "pvS7R1HfArk",
+        "R2nY368tLXc"
+      ],
+      "curated": [
+        "pvS7R1HfArk",
+        "R2nY368tLXc"
+      ]
+    },
+    {
+      "slug": "muay-thai-cross",
+      "query": "Muay Thai cross straight right technique tutorial",
+      "candidates": [
+        {
+          "id": "R0V2IhagyuA",
+          "title": "How To Throw A Right Cross Tutorial - Basic Muay Thai Techniques",
+          "channel": "Sean \"Muay Thai Guy\" Fagan",
+          "duration": 49,
+          "url": "https://www.youtube.com/watch?v=R0V2IhagyuA"
+        },
+        {
+          "id": "y4m9c0EnRuY",
+          "title": "Kru Chris Aboy – Muay Thai Technique – Rear Straight Punch vs. Cross",
+          "channel": "TAG Muay Thai",
+          "duration": 87,
+          "url": "https://www.youtube.com/watch?v=y4m9c0EnRuY"
+        },
+        {
+          "id": "Ejz9HJHQZag",
+          "title": "Muay Thai Technique - Basic Punches",
+          "channel": "Vivek Nakarmi - Pentagon MMA",
+          "duration": 177,
+          "url": "https://www.youtube.com/watch?v=Ejz9HJHQZag"
+        },
+        {
+          "id": "o3k9NNAUwIE",
+          "title": "5 Common Cross Mistakes: Perfect the \"Right Straight\"",
+          "channel": "fightTIPS",
+          "duration": 209,
+          "url": "https://www.youtube.com/watch?v=o3k9NNAUwIE"
+        },
+        {
+          "id": "r1pJvd2mX78",
+          "title": "How To Throw A Cross In Muay Thai",
+          "channel": "DCS - Diaz Combat Sports",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=r1pJvd2mX78"
+        }
+      ],
+      "ranked_ids": [
+        "R0V2IhagyuA",
+        "y4m9c0EnRuY",
+        "Ejz9HJHQZag",
+        "r1pJvd2mX78",
+        "o3k9NNAUwIE"
+      ],
+      "error": null,
+      "inserted": [
+        "R0V2IhagyuA",
+        "y4m9c0EnRuY"
+      ],
+      "curated": [
+        "R0V2IhagyuA",
+        "y4m9c0EnRuY"
+      ]
+    },
+    {
+      "slug": "muay-thai-hook",
+      "query": "Muay Thai hook punch technique tutorial",
+      "candidates": [
+        {
+          "id": "HTts3Kk91ew",
+          "title": "Muay Thai Basics: 1-2 Hook Combo - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 46,
+          "url": "https://www.youtube.com/watch?v=HTts3Kk91ew"
+        },
+        {
+          "id": "ahSbkncXEvQ",
+          "title": "HOW To Generate POWER In The Left Hook! | By Liam Harrison",
+          "channel": "Liam Harrison",
+          "duration": 124,
+          "url": "https://www.youtube.com/watch?v=ahSbkncXEvQ"
+        },
+        {
+          "id": "0gtMKaCJ5I8",
+          "title": "The Correct Way To Throw HOOKS in BOXING | Thumb Up or Thumb In",
+          "channel": "Tony Jeffries",
+          "duration": 174,
+          "url": "https://www.youtube.com/watch?v=0gtMKaCJ5I8"
+        },
+        {
+          "id": "x7PRrk8QGQ4",
+          "title": "How to Throw the Perfect Hook - Muay Thai Champion Technique - Mike Zhang",
+          "channel": "TappBrothers",
+          "duration": 306,
+          "url": "https://www.youtube.com/watch?v=x7PRrk8QGQ4"
+        },
+        {
+          "id": "asHDMoE_0pA",
+          "title": "Muay Thai Hook Punch vs Boxing Hook Punch",
+          "channel": "Skyhook Martial Arts & Fitness",
+          "duration": 814,
+          "url": "https://www.youtube.com/watch?v=asHDMoE_0pA"
+        }
+      ],
+      "ranked_ids": [
+        "HTts3Kk91ew",
+        "x7PRrk8QGQ4",
+        "asHDMoE_0pA",
+        "ahSbkncXEvQ",
+        "0gtMKaCJ5I8"
+      ],
+      "error": null,
+      "inserted": [
+        "HTts3Kk91ew",
+        "x7PRrk8QGQ4"
+      ],
+      "curated": [
+        "HTts3Kk91ew",
+        "x7PRrk8QGQ4"
+      ]
+    },
+    {
+      "slug": "muay-thai-uppercut",
+      "query": "Muay Thai uppercut technique tutorial",
+      "candidates": [
+        {
+          "id": "_PyWqJAlndc",
+          "title": "Muay Thai Basics: 1-2 Uppercut Combo - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 54,
+          "url": "https://www.youtube.com/watch?v=_PyWqJAlndc"
+        },
+        {
+          "id": "Ejz9HJHQZag",
+          "title": "Muay Thai Technique - Basic Punches",
+          "channel": "Vivek Nakarmi - Pentagon MMA",
+          "duration": 177,
+          "url": "https://www.youtube.com/watch?v=Ejz9HJHQZag"
+        },
+        {
+          "id": "Gc2FmIwFmPs",
+          "title": "Muay Thai Technique | Saenchai Basic Uppercut Style | YOKKAO Training Course",
+          "channel": "YOKKAO",
+          "duration": 129,
+          "url": "https://www.youtube.com/watch?v=Gc2FmIwFmPs"
+        },
+        {
+          "id": "d6x1_4ywX5A",
+          "title": "The Left Uppercut Made Simple",
+          "channel": "8Tribe Muay Thai",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=d6x1_4ywX5A"
+        },
+        {
+          "id": "U_wEoGh6OEo",
+          "title": "The Uppercut Tutorial You NEED",
+          "channel": "Gabriel Varga",
+          "duration": 598,
+          "url": "https://www.youtube.com/watch?v=U_wEoGh6OEo"
+        }
+      ],
+      "ranked_ids": [
+        "_PyWqJAlndc",
+        "Gc2FmIwFmPs",
+        "Ejz9HJHQZag",
+        "U_wEoGh6OEo",
+        "d6x1_4ywX5A"
+      ],
+      "error": null,
+      "inserted": [
+        "_PyWqJAlndc",
+        "Gc2FmIwFmPs"
+      ],
+      "curated": [
+        "_PyWqJAlndc",
+        "Gc2FmIwFmPs"
+      ]
+    },
+    {
+      "slug": "teep",
+      "query": "Muay Thai teep push kick technique tutorial",
+      "candidates": [
+        {
+          "id": "xoxnkg_poU8",
+          "title": "Building a Strong Teep Step by Step with Tawanchai",
+          "channel": "TAG Muay Thai",
+          "duration": 204,
+          "url": "https://www.youtube.com/watch?v=xoxnkg_poU8"
+        },
+        {
+          "id": "vr2URWxmPt4",
+          "title": "Are You Using All 5 Teep Push Kick Tricks? w/Muay Thai Guy",
+          "channel": "fightTIPS",
+          "duration": 128,
+          "url": "https://www.youtube.com/watch?v=vr2URWxmPt4"
+        },
+        {
+          "id": "Gw_Gf9jRvTM",
+          "title": "Muay Thai Basics: Push Kick - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=Gw_Gf9jRvTM"
+        },
+        {
+          "id": "5wBQs-l7yss",
+          "title": "Muay Thai Basics - How to Throw a Muay Thai Teep (Front and Rear)",
+          "channel": "Muay Thai PROS",
+          "duration": 181,
+          "url": "https://www.youtube.com/watch?v=5wBQs-l7yss"
+        },
+        {
+          "id": "_ccuRYoMN6g",
+          "title": "How to Throw a Muay Thai Teep | Step-by-Step",
+          "channel": "8Tribe Muay Thai",
+          "duration": 271,
+          "url": "https://www.youtube.com/watch?v=_ccuRYoMN6g"
+        }
+      ],
+      "ranked_ids": [
+        "Gw_Gf9jRvTM",
+        "vr2URWxmPt4",
+        "5wBQs-l7yss",
+        "_ccuRYoMN6g",
+        "xoxnkg_poU8"
+      ],
+      "error": null,
+      "inserted": [
+        "vr2URWxmPt4",
+        "Gw_Gf9jRvTM"
+      ],
+      "curated": [
+        "vr2URWxmPt4",
+        "Gw_Gf9jRvTM"
+      ]
+    },
+    {
+      "slug": "muay-thai-round-kick",
+      "query": "Muay Thai round kick technique tutorial",
+      "candidates": [
+        {
+          "id": "J9dK0uIEXIM",
+          "title": "Muay Thai Kick LIKE A PRO! step-by-step guide",
+          "channel": "Paul Banasiak @MuayThaiTechnician",
+          "duration": 339,
+          "url": "https://www.youtube.com/watch?v=J9dK0uIEXIM"
+        },
+        {
+          "id": "Y6KQl6WQKQw",
+          "title": "Muay Thai Roundhouse Kick Technique by Samart Payakaroon",
+          "channel": "Tiger Muay Thai and MMA Training Camp, Phuket, Thailand",
+          "duration": 109,
+          "url": "https://www.youtube.com/watch?v=Y6KQl6WQKQw"
+        },
+        {
+          "id": "BBSV6f2JNEA",
+          "title": "Muay Thai Roundhouse Kick: instructional",
+          "channel": "FIGHTCOACH.TV",
+          "duration": 74,
+          "url": "https://www.youtube.com/watch?v=BBSV6f2JNEA"
+        },
+        {
+          "id": "S2I5O92wXpI",
+          "title": "Muay Thai Basics: Body Kick (Right) - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=S2I5O92wXpI"
+        },
+        {
+          "id": "7dm4TgMj_Gg",
+          "title": "How To Roundhouse Kick | For Beginners",
+          "channel": "Gabriel Varga",
+          "duration": 609,
+          "url": "https://www.youtube.com/watch?v=7dm4TgMj_Gg"
+        }
+      ],
+      "ranked_ids": [
+        "Y6KQl6WQKQw",
+        "S2I5O92wXpI",
+        "J9dK0uIEXIM",
+        "BBSV6f2JNEA",
+        "7dm4TgMj_Gg"
+      ],
+      "error": null,
+      "inserted": [
+        "Y6KQl6WQKQw",
+        "S2I5O92wXpI"
+      ],
+      "curated": [
+        "Y6KQl6WQKQw",
+        "S2I5O92wXpI"
+      ]
+    },
+    {
+      "slug": "muay-thai-knee",
+      "query": "Muay Thai knee strike clinch technique tutorial",
+      "candidates": [
+        {
+          "id": "s3XTFR1ihBY",
+          "title": "Comprehensive Guide to Throwing Knee Strikes in Muay Thai",
+          "channel": "fightTIPS",
+          "duration": 372,
+          "url": "https://www.youtube.com/watch?v=s3XTFR1ihBY"
+        },
+        {
+          "id": "-9GdYh_YoJo",
+          "title": "Can you spot these mistakes? How to throw a perfect Muay Thai knee",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 402,
+          "url": "https://www.youtube.com/watch?v=-9GdYh_YoJo"
+        },
+        {
+          "id": "XzXUM6i9Qdw",
+          "title": "Muay Thai Basics: Knees - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 58,
+          "url": "https://www.youtube.com/watch?v=XzXUM6i9Qdw"
+        },
+        {
+          "id": "oc1a49sqok4",
+          "title": "Muay Thai: 5 Knee Strike Combinations | Evolve University",
+          "channel": "Evolve Mixed Martial Arts",
+          "duration": 39,
+          "url": "https://www.youtube.com/watch?v=oc1a49sqok4"
+        },
+        {
+          "id": "z6argMW5Dtw",
+          "title": "Muay Thai Basics: Clinch and Knee - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 60,
+          "url": "https://www.youtube.com/watch?v=z6argMW5Dtw"
+        }
+      ],
+      "ranked_ids": [
+        "z6argMW5Dtw",
+        "XzXUM6i9Qdw",
+        "s3XTFR1ihBY",
+        "-9GdYh_YoJo",
+        "oc1a49sqok4"
+      ],
+      "error": null,
+      "inserted": [
+        "XzXUM6i9Qdw",
+        "z6argMW5Dtw"
+      ],
+      "curated": [
+        "XzXUM6i9Qdw",
+        "z6argMW5Dtw"
+      ]
+    },
+    {
+      "slug": "muay-thai-elbow",
+      "query": "Muay Thai elbow strike technique tutorial",
+      "candidates": [
+        {
+          "id": "fVeGKwcp700",
+          "title": "Do you REALLY know how to elbow ?",
+          "channel": "Superbon - ซุปเปอร์บอน",
+          "duration": 754,
+          "url": "https://www.youtube.com/watch?v=fVeGKwcp700"
+        },
+        {
+          "id": "tBVuXV-uYvo",
+          "title": "Basic Muay Thai ELBOW STRIKE Technique TUTORIAL",
+          "channel": "Ironboy Experience",
+          "duration": 488,
+          "url": "https://www.youtube.com/watch?v=tBVuXV-uYvo"
+        },
+        {
+          "id": "fdsiCeQjHUo",
+          "title": "Muay Thai Basics: Elbows - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 58,
+          "url": "https://www.youtube.com/watch?v=fdsiCeQjHUo"
+        },
+        {
+          "id": "sm-VOLSqkJo",
+          "title": "Muay Thai Technique |  Basic Cross Elbow Saenchai-Style | YOKKAO Training Course",
+          "channel": "YOKKAO",
+          "duration": 119,
+          "url": "https://www.youtube.com/watch?v=sm-VOLSqkJo"
+        },
+        {
+          "id": "M-oGg41Yic8",
+          "title": "Master These 6 Muay Thai Elbows (Beginner to Advanced Guide)",
+          "channel": "Kru Bird Muay Thai",
+          "duration": 891,
+          "url": "https://www.youtube.com/watch?v=M-oGg41Yic8"
+        }
+      ],
+      "ranked_ids": [
+        "tBVuXV-uYvo",
+        "fdsiCeQjHUo",
+        "sm-VOLSqkJo",
+        "M-oGg41Yic8",
+        "fVeGKwcp700"
+      ],
+      "error": null,
+      "inserted": [
+        "tBVuXV-uYvo",
+        "fdsiCeQjHUo"
+      ],
+      "curated": [
+        "tBVuXV-uYvo",
+        "fdsiCeQjHUo"
+      ]
+    },
+    {
+      "slug": "muay-thai-low-kick",
+      "query": "Muay Thai low kick leg kick technique tutorial",
+      "candidates": [
+        {
+          "id": "VNuWXCl_fSE",
+          "title": "KILL THE LEG: How To Throw A KO Leg Kick (Muay Thai Style)",
+          "channel": "Sean \"Muay Thai Guy\" Fagan",
+          "duration": 657,
+          "url": "https://www.youtube.com/watch?v=VNuWXCl_fSE"
+        },
+        {
+          "id": "k7J96qxRQKg",
+          "title": "Top 5 Devastating Ways to Land the LOW KICK | Liam Harrison Breakdown",
+          "channel": "Liam Harrison",
+          "duration": 734,
+          "url": "https://www.youtube.com/watch?v=k7J96qxRQKg"
+        },
+        {
+          "id": "k4flqVlub6c",
+          "title": "Muay Thai Basics: Low Kick (Right) - AKA Techniques",
+          "channel": "AKA Thailand",
+          "duration": 61,
+          "url": "https://www.youtube.com/watch?v=k4flqVlub6c"
+        },
+        {
+          "id": "lIw4Tehsfsg",
+          "title": "Muay Thai Low Kick | Quick \"How To\" Tutorial",
+          "channel": "MC Muay Thai Academy & Conditioning",
+          "duration": 101,
+          "url": "https://www.youtube.com/watch?v=lIw4Tehsfsg"
+        },
+        {
+          "id": "h9nllzgXWlc",
+          "title": "How to Throw a Muay Thai Leg Kick CORRECTLY!",
+          "channel": "fightTIPS",
+          "duration": 188,
+          "url": "https://www.youtube.com/watch?v=h9nllzgXWlc"
+        }
+      ],
+      "ranked_ids": [
+        "VNuWXCl_fSE",
+        "k7J96qxRQKg",
+        "k4flqVlub6c",
+        "lIw4Tehsfsg",
+        "h9nllzgXWlc"
+      ],
+      "error": null,
+      "curated": [
+        "k4flqVlub6c",
+        "D-6nyJRor28"
+      ],
+      "inserted": [
+        "k4flqVlub6c",
+        "D-6nyJRor28"
+      ]
+    }
+  ],
+  "summary": {
+    "techniques": 17,
+    "inserted_references": 34,
+    "failed_searches": 0,
+    "curated": true,
+    "note": "Final references were curated into apps/api/striking_videos.py and applied by add_striking.py."
+  }
+}

@@ -1,0 +1,290 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens. Light values mirror Tailwind's defaults; dark values are
+   re-mapped so the same utility classes read correctly on a dark surface. */
+@layer base {
+  :root {
+    color-scheme: light;
+
+    --ink-50: 248 250 252;
+    --ink-100: 241 245 249;
+    --ink-200: 226 232 240;
+    --ink-300: 203 213 225;
+    --ink-400: 148 163 184;
+    --ink-500: 100 116 139;
+    --ink-600: 71 85 105;
+    --ink-700: 51 65 85;
+    --ink-800: 30 41 59;
+    --ink-900: 15 23 42;
+
+    --brand-50: 238 242 255;
+    --brand-100: 224 231 255;
+    --brand-200: 199 210 254;
+    --brand-300: 165 180 252;
+    --brand-400: 129 140 248;
+    --brand-500: 99 102 241;
+    --brand-600: 79 70 229;
+    --brand-700: 67 56 202;
+    --brand-800: 55 48 163;
+    --brand-900: 49 46 129;
+
+    --emerald-50: 236 253 245;
+    --emerald-100: 209 250 229;
+    --emerald-200: 167 243 208;
+    --emerald-500: 16 185 129;
+    --emerald-700: 4 120 87;
+    --emerald-800: 6 95 70;
+    --rose-50: 255 241 242;
+    --rose-200: 254 205 211;
+    --rose-700: 190 18 60;
+    --amber-50: 255 251 235;
+    --amber-200: 253 230 138;
+    --amber-500: 245 158 11;
+    --amber-600: 217 119 6;
+    --amber-700: 180 83 9;
+    --violet-50: 245 243 255;
+    --violet-100: 237 233 254;
+    --violet-700: 109 40 217;
+    --sky-100: 224 242 254;
+    --sky-700: 3 105 161;
+    --indigo-50: 238 242 255;
+    --indigo-200: 199 210 254;
+    --indigo-700: 67 56 202;
+    --teal-50: 240 253 250;
+    --teal-700: 15 118 110;
+    --orange-50: 255 247 237;
+    --orange-700: 194 65 12;
+    --blue-100: 219 234 254;
+    --blue-800: 30 64 175;
+    --purple-100: 243 232 255;
+    --purple-800: 107 33 168;
+    --red-100: 254 226 226;
+    --red-800: 153 27 27;
+    --slate-100: 241 245 249;
+    --slate-200: 226 232 240;
+    --slate-700: 51 65 85;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    --ink-50: 12 18 32;
+    --ink-100: 22 31 51;
+    --ink-200: 39 51 74;
+    --ink-300: 55 70 97;
+    --ink-400: 100 116 139;
+    --ink-500: 148 163 184;
+    --ink-600: 186 197 213;
+    --ink-700: 212 222 235;
+    --ink-800: 232 238 246;
+    --ink-900: 244 248 252;
+
+    --brand-50: 30 27 75;
+    --brand-100: 39 35 94;
+    --brand-200: 55 48 163;
+    --brand-300: 67 56 229;
+    --brand-400: 99 102 241;
+    --brand-500: 129 140 248;
+    --brand-600: 165 180 252;
+    --brand-700: 199 210 254;
+    --brand-800: 224 231 255;
+    --brand-900: 238 242 255;
+
+    --emerald-50: 6 46 36;
+    --emerald-100: 6 78 59;
+    --emerald-200: 6 95 70;
+    --emerald-500: 52 211 153;
+    --emerald-700: 110 231 183;
+    --emerald-800: 167 243 208;
+    --rose-50: 76 5 25;
+    --rose-200: 136 19 55;
+    --rose-700: 253 164 175;
+    --amber-50: 69 26 3;
+    --amber-200: 120 53 15;
+    --amber-500: 251 191 36;
+    --amber-600: 251 191 36;
+    --amber-700: 252 211 77;
+    --violet-50: 46 16 101;
+    --violet-100: 59 30 138;
+    --violet-700: 196 181 253;
+    --sky-100: 8 47 73;
+    --sky-700: 125 211 252;
+    --indigo-50: 30 27 75;
+    --indigo-200: 55 48 163;
+    --indigo-700: 165 180 252;
+    --teal-50: 4 47 46;
+    --teal-700: 94 234 212;
+    --orange-50: 67 20 7;
+    --orange-700: 253 186 116;
+    --blue-100: 23 37 84;
+    --blue-800: 147 197 253;
+    --purple-100: 59 22 99;
+    --purple-800: 216 180 254;
+    --red-100: 69 10 10;
+    --red-800: 252 165 165;
+    --slate-100: 30 41 59;
+    --slate-200: 51 65 85;
+    --slate-700: 203 213 225;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .dark * {
+    --tw-ring-offset-color: rgb(var(--ink-100));
+  }
+
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-ink-200 bg-white shadow-card;
+  }
+
+  .card-hover {
+    @apply transition duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-float;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-brand-300 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700;
+  }
+
+  /* brand-600 becomes a light tint in dark mode, so solid CTA buttons keep
+     the indigo fill and white label instead of inverting. */
+  .dark .btn-primary {
+    @apply bg-indigo-600 text-white hover:bg-indigo-500 focus:ring-indigo-500/40;
+  }
+
+  .btn-secondary {
+    @apply btn border border-ink-200 bg-white text-ink-700 hover:border-brand-200 hover:bg-brand-50 hover:text-brand-700;
+  }
+
+  .btn-ghost {
+    @apply btn text-ink-600 hover:bg-ink-100 hover:text-ink-900;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-ink-200 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-100;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-ink-500;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1 text-xs font-medium text-ink-600;
+  }
+
+  .chip-active {
+    @apply border-brand-300 bg-brand-50 text-brand-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl;
+  }
+
+  .prose-rs {
+    @apply text-sm leading-7 text-ink-600;
+  }
+
+  .prose-rs strong {
+    @apply font-semibold text-ink-900;
+  }
+
+  /* White surfaces become the dark card surface; explicit dark: utilities in
+     components take precedence over these defaults. */
+  .dark .bg-white {
+    background-color: rgb(var(--ink-100));
+  }
+
+  .dark .bg-white\/80 {
+    background-color: rgb(var(--ink-100) / 0.8);
+  }
+
+  .dark .bg-white\/90 {
+    background-color: rgb(var(--ink-100) / 0.9);
+  }
+
+  .dark .card {
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.2), 0 8px 24px rgb(0 0 0 / 0.16);
+  }
+
+  .dark .card-hover:hover {
+    box-shadow: 0 12px 40px rgb(0 0 0 / 0.32);
+  }
+}
+
+/* Vue Flow theme tuning */
+.vue-flow {
+  background: rgb(var(--ink-50)) !important;
+}
+
+.vue-flow__node {
+  cursor: pointer;
+}
+
+.vue-flow__edge-text {
+  fill: rgb(var(--ink-700));
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.vue-flow__edge-textbg {
+  fill: rgb(var(--ink-50));
+}
+
+.vue-flow__controls {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgb(0 0 0 / 0.12);
+}
+
+.vue-flow__controls-button {
+  background: rgb(var(--ink-100));
+  border-bottom-color: rgb(var(--ink-200));
+  fill: rgb(var(--ink-600));
+}
+
+.vue-flow__controls-button:hover {
+  background: rgb(var(--ink-200));
+}
+
+.vue-flow__minimap {
+  border-radius: 12px;
+  border: 1px solid rgb(var(--ink-200));
+  background: rgb(var(--ink-100));
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgb(var(--ink-300));
+  border-radius: 9999px;
+}

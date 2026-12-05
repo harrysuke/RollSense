@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Nuxt / Nitro build output
+.nuxt/
+.output/
+.nuxt-*
+.output-*
+*-stale/
+*-check/
+*-check-*/
+.data/
+
+# Scratch / working files
+.tmp/
+
+# Logs
+*.log
+
+# Local database backups
+data/*.before-*.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo

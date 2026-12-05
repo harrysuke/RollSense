@@ -1,0 +1,42 @@
+{
+  "collections": [
+    {
+      "name": "techniques_v1",
+      "fields": [
+        { "name": "name", "type": "string" },
+        { "name": "aliases", "type": "string[]", "facet": false },
+        { "name": "summary", "type": "string" },
+        { "name": "steps_text", "type": "string", "optional": true },
+        { "name": "styles", "type": "string[]", "facet": true },
+        { "name": "rule_sets", "type": "string[]", "facet": true },
+        { "name": "gi_or_nogi", "type": "string", "facet": true },
+        { "name": "mechanics", "type": "string[]", "facet": true },
+        { "name": "min_belt", "type": "string", "facet": true },
+        { "name": "from_positions", "type": "string[]", "facet": true },
+        { "name": "to_positions", "type": "string[]", "facet": true },
+        { "name": "transition_types", "type": "string[]", "facet": true },
+        { "name": "video_count", "type": "int32", "facet": false },
+        { "name": "slug", "type": "string", "index": false, "optional": true },
+        { "name": "updated_at", "type": "int64" }
+      ],
+      "default_sorting_field": "updated_at"
+    },
+    {
+      "name": "positions_v1",
+      "fields": [
+        { "name": "name", "type": "string" },
+        { "name": "aliases", "type": "string[]", "facet": false },
+        { "name": "category", "type": "string", "facet": true },
+        { "name": "default_context", "type": "string", "facet": true },
+        { "name": "description", "type": "string", "optional": true },
+        { "name": "slug", "type": "string", "index": false, "optional": true },
+        { "name": "updated_at", "type": "int64" }
+      ],
+      "default_sorting_field": "updated_at"
+    }
+  ],
+  "aliases": [
+    { "name": "techniques", "collection_name": "techniques_v1" },
+    { "name": "positions", "collection_name": "positions_v1" }
+  ]
+}

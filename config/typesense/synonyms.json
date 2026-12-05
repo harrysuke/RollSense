@@ -1,0 +1,30 @@
+{
+  "synonyms": [
+    {
+      "id": "armbar-equivalence",
+      "synonyms": ["Armbar", "Juji-gatame", "Ude-hishigi-juji-gatame", "Cross-body armbar"]
+    },
+    {
+      "id": "americana-equivalence",
+      "synonyms": ["Americana", "Keylock", "V1 Armlock", "Ude-hishigi-waki-gatame"]
+    },
+    {
+      "id": "rnc-equivalence",
+      "synonyms": ["Rear Naked Choke", "RNC", "Hadaka-jime", "Mata-leao"]
+    },
+    {
+      "id": "guard-equivalence",
+      "synonyms": ["Closed Guard", "Full Guard", "Guard"]
+    },
+    {
+      "id": "heel-hook-to-leg-lock",
+      "synonyms": ["Heel hook"],
+      "root": "Leg lock"
+    },
+    {
+      "id": "buggy-to-berimbolo",
+      "synonyms": ["Buggy"],
+      "root": "Berimbolo"
+    }
+  ]
+}

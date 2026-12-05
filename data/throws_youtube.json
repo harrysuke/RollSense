@@ -1,0 +1,4833 @@
+{
+  "generated_at": "2026-12-05T02:51:50Z",
+  "mode": "metadata-only",
+  "download": false,
+  "results_per_query": 4,
+  "max_inserted_per_technique": 2,
+  "delay_seconds": 3.0,
+  "searches": [
+    {
+      "slug": "judo-ashi-guruma",
+      "query": "Judo Ashi Guruma Leg Wheel technique",
+      "candidates": [
+        {
+          "id": "4wqBPzZsHUI",
+          "title": "Ashi Guruma (足車) - Foot Wheel",
+          "channel": "The Judokai Network",
+          "duration": 34,
+          "url": "https://www.youtube.com/watch?v=4wqBPzZsHUI"
+        },
+        {
+          "id": "LLeP0xMNuyQ",
+          "title": "Ashi Guruma | Leg Wheel | 足車",
+          "channel": "Sampson Judo",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=LLeP0xMNuyQ"
+        },
+        {
+          "id": "EkEJB4l7thQ",
+          "title": "Ashi guruma | Keiji Suzuki",
+          "channel": "Fighting Films",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=EkEJB4l7thQ"
+        },
+        {
+          "id": "Lrsae9Vpp_c",
+          "title": "How to do Ashi Guruma in Judo and BJJ | Leg Wheel | 足車",
+          "channel": "Sampson Judo",
+          "duration": 356,
+          "url": "https://www.youtube.com/watch?v=Lrsae9Vpp_c"
+        }
+      ],
+      "ranked_ids": [
+        "Lrsae9Vpp_c",
+        "4wqBPzZsHUI",
+        "LLeP0xMNuyQ",
+        "EkEJB4l7thQ"
+      ],
+      "error": null,
+      "inserted": [
+        "Lrsae9Vpp_c",
+        "4wqBPzZsHUI"
+      ]
+    },
+    {
+      "slug": "judo-daki-age",
+      "query": "Judo Daki Age High Lift technique",
+      "candidates": [
+        {
+          "id": "P7NPpXVEfuI",
+          "title": "T13.00 AOKK Daki Age: (High Lift) Lesson from Class",
+          "channel": "AOKKclub",
+          "duration": 318,
+          "url": "https://www.youtube.com/watch?v=P7NPpXVEfuI"
+        },
+        {
+          "id": "5lFXv3crN30",
+          "title": "Daki-age - Demo",
+          "channel": "Efficient Judo",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=5lFXv3crN30"
+        },
+        {
+          "id": "_RiP7KS8qOc",
+          "title": "Daki age, 抱上, basic Ninjutsu throw   techniques for Akban wiki",
+          "channel": "ana marie",
+          "duration": 28,
+          "url": "https://www.youtube.com/watch?v=_RiP7KS8qOc"
+        },
+        {
+          "id": "zfwFdMN-Rzs",
+          "title": "MO3.0 Daki Age or High Lift: Lesson from Class",
+          "channel": "AOKKclub",
+          "duration": 149,
+          "url": "https://www.youtube.com/watch?v=zfwFdMN-Rzs"
+        }
+      ],
+      "ranked_ids": [
+        "P7NPpXVEfuI",
+        "zfwFdMN-Rzs",
+        "_RiP7KS8qOc",
+        "5lFXv3crN30"
+      ],
+      "error": null,
+      "inserted": [
+        "P7NPpXVEfuI",
+        "zfwFdMN-Rzs"
+      ]
+    },
+    {
+      "slug": "judo-daki-wakare",
+      "query": "Judo Daki Wakare High Lift and Separate technique",
+      "candidates": [
+        {
+          "id": "G3B_f6wE7O4",
+          "title": "Daki Wakare (‼️Technique Of The Week‼️)",
+          "channel": "Chris Iron fist Thirkell",
+          "duration": 50,
+          "url": "https://www.youtube.com/watch?v=G3B_f6wE7O4"
+        },
+        {
+          "id": "5lFXv3crN30",
+          "title": "Daki-age - Demo",
+          "channel": "Efficient Judo",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=5lFXv3crN30"
+        },
+        {
+          "id": "bp1tscHlePI",
+          "title": "横分 / Yoko-wakare",
+          "channel": "KODOKAN",
+          "duration": 95,
+          "url": "https://www.youtube.com/watch?v=bp1tscHlePI"
+        },
+        {
+          "id": "RTPxyhdy4qs",
+          "title": "Kodokan Throwing Techniques (Nagewaza)",
+          "channel": "Hal Sharp",
+          "duration": 6719,
+          "url": "https://www.youtube.com/watch?v=RTPxyhdy4qs"
+        }
+      ],
+      "ranked_ids": [
+        "G3B_f6wE7O4",
+        "RTPxyhdy4qs",
+        "5lFXv3crN30",
+        "bp1tscHlePI"
+      ],
+      "error": null,
+      "inserted": [
+        "G3B_f6wE7O4",
+        "Hr0cOMGBDYo"
+      ],
+      "swaps": [
+        {
+          "removed": "RTPxyhdy4qs",
+          "added": "Hr0cOMGBDYo",
+          "reason": "111-minute compilation replaced"
+        }
+      ]
+    },
+    {
+      "slug": "judo-deashi-harai",
+      "query": "Judo Deashi Harai Forward Foot Sweep technique",
+      "candidates": [
+        {
+          "id": "XVPHtl6l58c",
+          "title": "De-Ashi-Harai Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 260,
+          "url": "https://www.youtube.com/watch?v=XVPHtl6l58c"
+        },
+        {
+          "id": "9dq4ypBTpDE",
+          "title": "Deashi Harai || Forward Foot Sweep 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 147,
+          "url": "https://www.youtube.com/watch?v=9dq4ypBTpDE"
+        },
+        {
+          "id": "zkx5UY1p1fI",
+          "title": "How to do a Judo foot sweep- Deashi barai",
+          "channel": "Shintaro Higashi",
+          "duration": 62,
+          "url": "https://www.youtube.com/watch?v=zkx5UY1p1fI"
+        },
+        {
+          "id": "vW9U04IKc0k",
+          "title": "foot sweep bjj stance (deashi harai)",
+          "channel": "Shintaro Higashi",
+          "duration": 195,
+          "url": "https://www.youtube.com/watch?v=vW9U04IKc0k"
+        }
+      ],
+      "ranked_ids": [
+        "9dq4ypBTpDE",
+        "zkx5UY1p1fI",
+        "vW9U04IKc0k",
+        "XVPHtl6l58c"
+      ],
+      "error": null,
+      "inserted": [
+        "9dq4ypBTpDE",
+        "zkx5UY1p1fI"
+      ]
+    },
+    {
+      "slug": "judo-hane-goshi",
+      "query": "Judo Hane Goshi Spring Hip Throw technique",
+      "candidates": [
+        {
+          "id": "aC__T2_uTRA",
+          "title": "Hane Goshi - Springing Hip Throw",
+          "channel": "Grappler Station",
+          "duration": 107,
+          "url": "https://www.youtube.com/watch?v=aC__T2_uTRA"
+        },
+        {
+          "id": "_A7pOs7rIrc",
+          "title": "Judo spring hip toss - Hane goshi",
+          "channel": "CombatLife Soft",
+          "duration": 109,
+          "url": "https://www.youtube.com/watch?v=_A7pOs7rIrc"
+        },
+        {
+          "id": "sGLYETSUge4",
+          "title": "Hane Goshi Nage (跳ね腰) \"Spring Waist Throw\" | Kihon Nage Waza",
+          "channel": "Todai Bujinkan Dojo",
+          "duration": 50,
+          "url": "https://www.youtube.com/watch?v=sGLYETSUge4"
+        },
+        {
+          "id": "7dgde26eP5M",
+          "title": "HANE GOSHI JUDO 跳ね腰 Spring Hip Throw",
+          "channel": "Judo Life",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=7dgde26eP5M"
+        }
+      ],
+      "ranked_ids": [
+        "aC__T2_uTRA",
+        "_A7pOs7rIrc",
+        "sGLYETSUge4",
+        "7dgde26eP5M"
+      ],
+      "error": null,
+      "inserted": [
+        "aC__T2_uTRA",
+        "_A7pOs7rIrc"
+      ]
+    },
+    {
+      "slug": "judo-hane-goshi-gaeshi",
+      "query": "Judo Hane Goshi Gaeshi Spring Hip Counter technique",
+      "candidates": [
+        {
+          "id": "GjRtaXLKCII",
+          "title": "Judo spring hip throw counter - Hane goshi gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 70,
+          "url": "https://www.youtube.com/watch?v=GjRtaXLKCII"
+        },
+        {
+          "id": "MwuCVdDFTlM",
+          "title": "85.🥋  跳腰 Hane Goshi",
+          "channel": "Go JUDO Go !",
+          "duration": 5,
+          "url": "https://www.youtube.com/watch?v=MwuCVdDFTlM"
+        },
+        {
+          "id": "OvWsqQZ6kLo",
+          "title": "Week 21.2 - hane goshi counter with hane goshi gaeshi and a turnover",
+          "channel": "Patrick Black Belt",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=OvWsqQZ6kLo"
+        },
+        {
+          "id": "vqT3W-ByaEw",
+          "title": "Hane-goshi-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 40,
+          "url": "https://www.youtube.com/watch?v=vqT3W-ByaEw"
+        }
+      ],
+      "ranked_ids": [
+        "GjRtaXLKCII",
+        "OvWsqQZ6kLo",
+        "vqT3W-ByaEw",
+        "MwuCVdDFTlM"
+      ],
+      "error": null,
+      "inserted": [
+        "GjRtaXLKCII",
+        "OvWsqQZ6kLo"
+      ]
+    },
+    {
+      "slug": "judo-hane-makikomi",
+      "query": "Judo Hane Makikomi Spring Wrap-around Throw technique",
+      "candidates": [
+        {
+          "id": "t1DFCzazA08",
+          "title": "Hane Makikomi || Spring Wraparound Throw 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 120,
+          "url": "https://www.youtube.com/watch?v=t1DFCzazA08"
+        },
+        {
+          "id": "zy5SjMMTfo0",
+          "title": "Judo springing wraparound - Hane makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=zy5SjMMTfo0"
+        },
+        {
+          "id": "yPHZmFeWH6w",
+          "title": "Hane-makikomi Junior Grading IIJC",
+          "channel": "Illawarra International Judo Club",
+          "duration": 48,
+          "url": "https://www.youtube.com/watch?v=yPHZmFeWH6w"
+        },
+        {
+          "id": "mVGKxymF3bY",
+          "title": "Judo sleeve lifting pulling hip toss - Sode tsurikomi goshi",
+          "channel": "CombatLife Soft",
+          "duration": 126,
+          "url": "https://www.youtube.com/watch?v=mVGKxymF3bY"
+        }
+      ],
+      "ranked_ids": [
+        "t1DFCzazA08",
+        "zy5SjMMTfo0",
+        "yPHZmFeWH6w",
+        "mVGKxymF3bY"
+      ],
+      "error": null,
+      "inserted": [
+        "t1DFCzazA08",
+        "zy5SjMMTfo0"
+      ]
+    },
+    {
+      "slug": "judo-harai-goshi",
+      "query": "Judo Harai Goshi Sweeping Hip Throw technique",
+      "candidates": [
+        {
+          "id": "Y3ygWs6dN6I",
+          "title": "How To Do a Harai Goshi Sweeping Hip Part 1 | Ronda's Dojo #48",
+          "channel": "Ronda Rousey",
+          "duration": 234,
+          "url": "https://www.youtube.com/watch?v=Y3ygWs6dN6I"
+        },
+        {
+          "id": "Jb-ff9VgF6Y",
+          "title": "Judo: Sweeping Hip Throw - Harai Goshi",
+          "channel": "Judo Fundamentals - 5th Dan - Joe Tasker",
+          "duration": 188,
+          "url": "https://www.youtube.com/watch?v=Jb-ff9VgF6Y"
+        },
+        {
+          "id": "_gcIWtS-9Ms",
+          "title": "Harai-goshi - Basic principles",
+          "channel": "Efficient Judo",
+          "duration": 132,
+          "url": "https://www.youtube.com/watch?v=_gcIWtS-9Ms"
+        },
+        {
+          "id": "HBewMCdiylc",
+          "title": "Harai Goshi (払腰) - Sweeping Hip Throw",
+          "channel": "The Judokai Network",
+          "duration": 22,
+          "url": "https://www.youtube.com/watch?v=HBewMCdiylc"
+        }
+      ],
+      "ranked_ids": [
+        "Jb-ff9VgF6Y",
+        "Y3ygWs6dN6I",
+        "HBewMCdiylc",
+        "_gcIWtS-9Ms"
+      ],
+      "error": null,
+      "inserted": [
+        "Jb-ff9VgF6Y",
+        "Y3ygWs6dN6I"
+      ]
+    },
+    {
+      "slug": "judo-harai-goshi-gaeshi",
+      "query": "Judo Harai Goshi Gaeshi Sweeping Hip Counter technique",
+      "candidates": [
+        {
+          "id": "t2hgLa7BZbE",
+          "title": "Harai-goshi-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 43,
+          "url": "https://www.youtube.com/watch?v=t2hgLa7BZbE"
+        },
+        {
+          "id": "reGwb_DaqsA",
+          "title": "Judo sweeping hip throw counter - Harai goshi gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 75,
+          "url": "https://www.youtube.com/watch?v=reGwb_DaqsA"
+        },
+        {
+          "id": "4U3It-7PPsc",
+          "title": "払腰返 / Harai-goshi-gaeshi",
+          "channel": "KODOKAN",
+          "duration": 43,
+          "url": "https://www.youtube.com/watch?v=4U3It-7PPsc"
+        },
+        {
+          "id": "i3xlRBnuaWk",
+          "title": "HARAI GOSHI GAESHI 払腰返 Sweeping Hip Judo Throw Counter",
+          "channel": "Judo Life",
+          "duration": 10,
+          "url": "https://www.youtube.com/watch?v=i3xlRBnuaWk"
+        }
+      ],
+      "ranked_ids": [
+        "reGwb_DaqsA",
+        "i3xlRBnuaWk",
+        "t2hgLa7BZbE",
+        "4U3It-7PPsc"
+      ],
+      "error": null,
+      "inserted": [
+        "reGwb_DaqsA",
+        "i3xlRBnuaWk"
+      ]
+    },
+    {
+      "slug": "judo-harai-makikomi",
+      "query": "Judo Harai Makikomi Sweeping Wrap Around technique",
+      "candidates": [
+        {
+          "id": "28nwBmXVMtU",
+          "title": "Judo hip sweep wraparound - Harai makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 102,
+          "url": "https://www.youtube.com/watch?v=28nwBmXVMtU"
+        },
+        {
+          "id": "Q-ln_8q0xxM",
+          "title": "HIP SWEEP WRAP-AROUND JUDO THROW  払巻込  Harai Makikomi",
+          "channel": "Judo Life",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=Q-ln_8q0xxM"
+        },
+        {
+          "id": "VBaHzKaCXss",
+          "title": "払巻込 /  Harai-makikomi",
+          "channel": "KODOKAN",
+          "duration": 67,
+          "url": "https://www.youtube.com/watch?v=VBaHzKaCXss"
+        },
+        {
+          "id": "MWd5CYkm2zI",
+          "title": "Harai-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 41,
+          "url": "https://www.youtube.com/watch?v=MWd5CYkm2zI"
+        }
+      ],
+      "ranked_ids": [
+        "28nwBmXVMtU",
+        "Q-ln_8q0xxM",
+        "VBaHzKaCXss",
+        "MWd5CYkm2zI"
+      ],
+      "error": null,
+      "inserted": [
+        "28nwBmXVMtU",
+        "Q-ln_8q0xxM"
+      ]
+    },
+    {
+      "slug": "judo-harai-tsurikomi-ashi",
+      "query": "Judo Harai Tsurikomi Ashi Lifting Pulling Foot Sweep technique",
+      "candidates": [
+        {
+          "id": "4yyo2AVuytY",
+          "title": "Harai Tsurikomi Ashi || Lift-Pull Foot Sweep 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 154,
+          "url": "https://www.youtube.com/watch?v=4yyo2AVuytY"
+        },
+        {
+          "id": "Onk4KyB-Jsc",
+          "title": "Judo lifting pulling foot sweep - Harai tsurikomi ashi",
+          "channel": "CombatLife Soft",
+          "duration": 124,
+          "url": "https://www.youtube.com/watch?v=Onk4KyB-Jsc"
+        },
+        {
+          "id": "23ATiD6TsZs",
+          "title": "Harai-tsurikomi-ashi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=23ATiD6TsZs"
+        },
+        {
+          "id": "r41sz9K_9KM",
+          "title": "Harai Tsurikomi Ashi - Lifting-Pulling Foot Sweep",
+          "channel": "Grappler Station",
+          "duration": 134,
+          "url": "https://www.youtube.com/watch?v=r41sz9K_9KM"
+        }
+      ],
+      "ranked_ids": [
+        "Onk4KyB-Jsc",
+        "r41sz9K_9KM",
+        "4yyo2AVuytY",
+        "23ATiD6TsZs"
+      ],
+      "error": null,
+      "inserted": [
+        "Onk4KyB-Jsc",
+        "r41sz9K_9KM"
+      ]
+    },
+    {
+      "slug": "judo-hikikomi-gaeshi",
+      "query": "Judo Hikikomi Gaeshi Pulling-in Reversal technique",
+      "candidates": [
+        {
+          "id": "XYZeUT2ln24",
+          "title": "HIKIKOMI GAESHI   BASIC APPLICATION",
+          "channel": "Welcome Mat Judo Channel",
+          "duration": 204,
+          "url": "https://www.youtube.com/watch?v=XYZeUT2ln24"
+        },
+        {
+          "id": "YgOCElhRR7c",
+          "title": "柏崎 克彦 KATSUHIKO KASHIWAZAKI -  HIKKOMI GAESHI",
+          "channel": "JUDO VIDEO LIBRARY",
+          "duration": 347,
+          "url": "https://www.youtube.com/watch?v=YgOCElhRR7c"
+        },
+        {
+          "id": "uauVAfK-S0s",
+          "title": "Spinning Hikikomi-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=uauVAfK-S0s"
+        },
+        {
+          "id": "92zUYWBp5N8",
+          "title": "引込返 / Hikikomi-gaeshi",
+          "channel": "KODOKAN",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=92zUYWBp5N8"
+        }
+      ],
+      "ranked_ids": [
+        "XYZeUT2ln24",
+        "92zUYWBp5N8",
+        "YgOCElhRR7c",
+        "uauVAfK-S0s"
+      ],
+      "error": null,
+      "inserted": [
+        "XYZeUT2ln24",
+        "92zUYWBp5N8"
+      ]
+    },
+    {
+      "slug": "judo-hiza-guruma",
+      "query": "Judo Hiza Guruma Knee Wheel technique",
+      "candidates": [
+        {
+          "id": "tur645Tp3pA",
+          "title": "hiza guruma",
+          "channel": "Shintaro Higashi",
+          "duration": 268,
+          "url": "https://www.youtube.com/watch?v=tur645Tp3pA"
+        },
+        {
+          "id": "9gnGvXBnZI8",
+          "title": "HIZA GURUMA BASICS  A Classic Judo Throw Explained",
+          "channel": "welcomematstevescott",
+          "duration": 222,
+          "url": "https://www.youtube.com/watch?v=9gnGvXBnZI8"
+        },
+        {
+          "id": "JPJx9-oAVns",
+          "title": "膝車 / Hiza-guruma",
+          "channel": "KODOKAN",
+          "duration": 86,
+          "url": "https://www.youtube.com/watch?v=JPJx9-oAVns"
+        },
+        {
+          "id": "Yo12GFfuBfA",
+          "title": "Hiza Guruma JUDO KNEE WHEEL Throw, by Sam Rosser  AIO",
+          "channel": "Judo Life",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=Yo12GFfuBfA"
+        }
+      ],
+      "ranked_ids": [
+        "Yo12GFfuBfA",
+        "9gnGvXBnZI8",
+        "tur645Tp3pA",
+        "JPJx9-oAVns"
+      ],
+      "error": null,
+      "inserted": [
+        "Yo12GFfuBfA",
+        "9gnGvXBnZI8"
+      ]
+    },
+    {
+      "slug": "judo-ippon-seoinage",
+      "query": "Judo Ippon Seoinage One Arm Shoulder Throw technique",
+      "candidates": [
+        {
+          "id": "KxkacXZHTFk",
+          "title": "Ippon Seoi Nage (Arm and Shoulder Throw) Level 1-C Street Readiness Self Defense",
+          "channel": "CHEESEMAN MARTIAL ARTS UNIVERSITY",
+          "duration": 273,
+          "url": "https://www.youtube.com/watch?v=KxkacXZHTFk"
+        },
+        {
+          "id": "rBhzNk6u0Z4",
+          "title": "How to do a One arm Shoulder Throw - Judo Lessons",
+          "channel": "TVLessonDotCom",
+          "duration": 138,
+          "url": "https://www.youtube.com/watch?v=rBhzNk6u0Z4"
+        },
+        {
+          "id": "Au1M9JSXRw8",
+          "title": "Ippon seoi nage tips",
+          "channel": "Shintaro Higashi",
+          "duration": 213,
+          "url": "https://www.youtube.com/watch?v=Au1M9JSXRw8"
+        },
+        {
+          "id": "vJqg3REwvUw",
+          "title": "The Shoulder Throw machine - Alexandre Iddir",
+          "channel": "Grappler Kingdom",
+          "duration": 506,
+          "url": "https://www.youtube.com/watch?v=vJqg3REwvUw"
+        }
+      ],
+      "ranked_ids": [
+        "rBhzNk6u0Z4",
+        "KxkacXZHTFk",
+        "vJqg3REwvUw",
+        "Au1M9JSXRw8"
+      ],
+      "error": null,
+      "inserted": [
+        "rBhzNk6u0Z4",
+        "KxkacXZHTFk"
+      ]
+    },
+    {
+      "slug": "judo-kani-basami",
+      "query": "Judo Kani Basami Flying Scissors technique",
+      "candidates": [
+        {
+          "id": "BoHaMHqb830",
+          "title": "Flying Leg Scissor (Kani Basami) Defense",
+          "channel": "Nathan Orchard",
+          "duration": 296,
+          "url": "https://www.youtube.com/watch?v=BoHaMHqb830"
+        },
+        {
+          "id": "EFJuxwXhyZM",
+          "title": "How to do Kani Basami | Scissors Throw | 蟹挟 | Crab Throw",
+          "channel": "Sampson Judo",
+          "duration": 458,
+          "url": "https://www.youtube.com/watch?v=EFJuxwXhyZM"
+        },
+        {
+          "id": "OR-HGHnarYc",
+          "title": "蟹挟 /  Kani-basami",
+          "channel": "KODOKAN",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=OR-HGHnarYc"
+        },
+        {
+          "id": "P3F0QYP_9C4",
+          "title": "Kani Basami | Scissors Throw | Crab Throw | 蟹挟",
+          "channel": "Sampson Judo",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=P3F0QYP_9C4"
+        }
+      ],
+      "ranked_ids": [
+        "EFJuxwXhyZM",
+        "BoHaMHqb830",
+        "P3F0QYP_9C4",
+        "OR-HGHnarYc"
+      ],
+      "error": null,
+      "inserted": [
+        "EFJuxwXhyZM",
+        "BoHaMHqb830"
+      ]
+    },
+    {
+      "slug": "judo-kata-guruma",
+      "query": "Judo Kata Guruma Shoulder Wheel technique",
+      "candidates": [
+        {
+          "id": "lfk_UOD6wxw",
+          "title": "Kata Guruma (肩車) - Shoulder Wheel",
+          "channel": "The Judokai Network",
+          "duration": 54,
+          "url": "https://www.youtube.com/watch?v=lfk_UOD6wxw"
+        },
+        {
+          "id": "eqgCaZBkPcs",
+          "title": "Shoulder Wheel Throw | Kata Guruma",
+          "channel": "Auburn Judo",
+          "duration": 94,
+          "url": "https://www.youtube.com/watch?v=eqgCaZBkPcs"
+        },
+        {
+          "id": "nVmDfHVqRkY",
+          "title": "Learn the Japanese Secrets of JUDO Kata Guruma",
+          "channel": "FLUID JUDO JAPAN",
+          "duration": 721,
+          "url": "https://www.youtube.com/watch?v=nVmDfHVqRkY"
+        },
+        {
+          "id": "p1gRI6_C2wg",
+          "title": "69.🥋  肩車  Kata Guruma",
+          "channel": "Go JUDO Go !",
+          "duration": 5,
+          "url": "https://www.youtube.com/watch?v=p1gRI6_C2wg"
+        }
+      ],
+      "ranked_ids": [
+        "lfk_UOD6wxw",
+        "eqgCaZBkPcs",
+        "nVmDfHVqRkY",
+        "p1gRI6_C2wg"
+      ],
+      "error": null,
+      "inserted": [
+        "lfk_UOD6wxw",
+        "eqgCaZBkPcs"
+      ]
+    },
+    {
+      "slug": "judo-kawazu-gake",
+      "query": "Judo Kawazu Gake Side Sacrifice Technique technique",
+      "candidates": [
+        {
+          "id": "19lX92iox30",
+          "title": "Osoto makikiomi Kani basami Kawazu gake",
+          "channel": "JUDO AND YOU",
+          "duration": 336,
+          "url": "https://www.youtube.com/watch?v=19lX92iox30"
+        },
+        {
+          "id": "-SQCIZFscNs",
+          "title": "Kawazu-gake - Demo",
+          "channel": "Efficient Judo",
+          "duration": 55,
+          "url": "https://www.youtube.com/watch?v=-SQCIZFscNs"
+        },
+        {
+          "id": "vElhU7dJSrE",
+          "title": "Judo - Kawazu-gake",
+          "channel": "Mercuryu Judo",
+          "duration": 43,
+          "url": "https://www.youtube.com/watch?v=vElhU7dJSrE"
+        },
+        {
+          "id": "dTIxVHRXpNQ",
+          "title": "Kawazu gake in competition (it's illegal but cool)",
+          "channel": "BeyondGrappling",
+          "duration": 91,
+          "url": "https://www.youtube.com/watch?v=dTIxVHRXpNQ"
+        }
+      ],
+      "ranked_ids": [
+        "19lX92iox30",
+        "-SQCIZFscNs",
+        "vElhU7dJSrE",
+        "dTIxVHRXpNQ"
+      ],
+      "error": null,
+      "inserted": [
+        "19lX92iox30",
+        "-SQCIZFscNs"
+      ]
+    },
+    {
+      "slug": "judo-kibisu-gaeshi",
+      "query": "Judo Kibisu Gaeshi Heel Trip Reversal technique",
+      "candidates": [
+        {
+          "id": "cyZ5fZEhlsc",
+          "title": "KIBISU GAESHI   The \"Heel Pick\"",
+          "channel": "Judo Advantage",
+          "duration": 140,
+          "url": "https://www.youtube.com/watch?v=cyZ5fZEhlsc"
+        },
+        {
+          "id": "nSEIi27nn3A",
+          "title": "Judo one hand reversal - Kibisu gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 160,
+          "url": "https://www.youtube.com/watch?v=nSEIi27nn3A"
+        },
+        {
+          "id": "3LLBrF4w86Q",
+          "title": "Kibisu-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=3LLBrF4w86Q"
+        },
+        {
+          "id": "87Sh7JzIbKk",
+          "title": "Kibisui Gaeshi | Simple Jujutsu Takedown (jujitsu / jiu-jitsu)",
+          "channel": "Jukido Academy",
+          "duration": 139,
+          "url": "https://www.youtube.com/watch?v=87Sh7JzIbKk"
+        }
+      ],
+      "ranked_ids": [
+        "nSEIi27nn3A",
+        "cyZ5fZEhlsc",
+        "87Sh7JzIbKk",
+        "3LLBrF4w86Q"
+      ],
+      "error": null,
+      "inserted": [
+        "nSEIi27nn3A",
+        "cyZ5fZEhlsc"
+      ]
+    },
+    {
+      "slug": "judo-koshi-guruma",
+      "query": "Judo Koshi Guruma Hip Wheel technique",
+      "candidates": [
+        {
+          "id": "jAMnXzPrW8w",
+          "title": "Koshi Guruma 3 ways",
+          "channel": "Shintaro Higashi",
+          "duration": 295,
+          "url": "https://www.youtube.com/watch?v=jAMnXzPrW8w"
+        },
+        {
+          "id": "jD665TM_vnE",
+          "title": "Koshi Guruma (Hip Wheel) - Judo technique for BJJ",
+          "channel": "Seiryoku Zenyo",
+          "duration": 323,
+          "url": "https://www.youtube.com/watch?v=jD665TM_vnE"
+        },
+        {
+          "id": "OMTYwViqHuQ",
+          "title": "Koshi Guruma - Hip Wheel",
+          "channel": "Grappler Station",
+          "duration": 88,
+          "url": "https://www.youtube.com/watch?v=OMTYwViqHuQ"
+        },
+        {
+          "id": "SU7Id6uVJ44",
+          "title": "腰車 / Koshi-guruma",
+          "channel": "KODOKAN",
+          "duration": 70,
+          "url": "https://www.youtube.com/watch?v=SU7Id6uVJ44"
+        }
+      ],
+      "ranked_ids": [
+        "jD665TM_vnE",
+        "OMTYwViqHuQ",
+        "jAMnXzPrW8w",
+        "SU7Id6uVJ44"
+      ],
+      "error": null,
+      "inserted": [
+        "jD665TM_vnE",
+        "OMTYwViqHuQ"
+      ]
+    },
+    {
+      "slug": "judo-kosoto-gake",
+      "query": "Judo Kosoto Gake Small Outside Hook technique",
+      "candidates": [
+        {
+          "id": "TzJwJUxjHmI",
+          "title": "Kosoto Gake Small Outer Hook by Sony Sahota",
+          "channel": "JudoFanatics",
+          "duration": 331,
+          "url": "https://www.youtube.com/watch?v=TzJwJUxjHmI"
+        },
+        {
+          "id": "mwSdIweGdv8",
+          "title": "KOSOTO GAKE   Judo  Small Outer Hook",
+          "channel": "Judo Life",
+          "duration": 9,
+          "url": "https://www.youtube.com/watch?v=mwSdIweGdv8"
+        },
+        {
+          "id": "Hgkh1qu0uUA",
+          "title": "KO SOTO GARI ....or YOKO GAKE,    outer reap/side hook,",
+          "channel": "Judo Life",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=Hgkh1qu0uUA"
+        },
+        {
+          "id": "xZ085_ZeAys",
+          "title": "Ko soto gake,  Small outer hook by Ivica Pavlinic (uchimata gaeshi style)",
+          "channel": "Judo Life",
+          "duration": 124,
+          "url": "https://www.youtube.com/watch?v=xZ085_ZeAys"
+        }
+      ],
+      "ranked_ids": [
+        "TzJwJUxjHmI",
+        "mwSdIweGdv8",
+        "xZ085_ZeAys",
+        "Hgkh1qu0uUA"
+      ],
+      "error": null,
+      "inserted": [
+        "TzJwJUxjHmI",
+        "mwSdIweGdv8"
+      ]
+    },
+    {
+      "slug": "judo-kosoto-gari",
+      "query": "Judo Kosoto Gari Small Outside Reap technique",
+      "candidates": [
+        {
+          "id": "tT4gIFviSsI",
+          "title": "Kosoto Gari takedown small outer reap for Judo and BJJ",
+          "channel": "Judo Jim Purcell",
+          "duration": 36,
+          "url": "https://www.youtube.com/watch?v=tT4gIFviSsI"
+        },
+        {
+          "id": "9nFKizOUCdI",
+          "title": "Minor Outer Reap (Kosoto Gari): An Easy and Effective Takedown for Judo and Jiu-Jitsu",
+          "channel": "ConwayToe2Toe Jiu-Jitsu",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=9nFKizOUCdI"
+        },
+        {
+          "id": "kTkKohMIKKw",
+          "title": "Judo - Kosoto Gari - 小外刈",
+          "channel": "Flash Mavi",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=kTkKohMIKKw"
+        },
+        {
+          "id": "buydsbRj1gc",
+          "title": "Judo small outside reap - Kosoto gari",
+          "channel": "CombatLife Soft",
+          "duration": 71,
+          "url": "https://www.youtube.com/watch?v=buydsbRj1gc"
+        }
+      ],
+      "ranked_ids": [
+        "buydsbRj1gc",
+        "tT4gIFviSsI",
+        "9nFKizOUCdI",
+        "kTkKohMIKKw"
+      ],
+      "error": null,
+      "inserted": [
+        "buydsbRj1gc",
+        "tT4gIFviSsI"
+      ]
+    },
+    {
+      "slug": "judo-kouchi-gaeshi",
+      "query": "Judo Kouchi Gaeshi Small Inner Reversal technique",
+      "candidates": [
+        {
+          "id": "TWNeSjHxBD4",
+          "title": "Judo inner reap reversal - Kouchi gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 92,
+          "url": "https://www.youtube.com/watch?v=TWNeSjHxBD4"
+        },
+        {
+          "id": "UdLfxWw8Scg",
+          "title": "-13) Small Inner Reap Reversal",
+          "channel": "Guy Pistone",
+          "duration": 33,
+          "url": "https://www.youtube.com/watch?v=UdLfxWw8Scg"
+        },
+        {
+          "id": "dnd86pQhM_g",
+          "title": "Kodokan Judo [Ko-Uchi-Gaeshi]",
+          "channel": "Online Martial Arts",
+          "duration": 105,
+          "url": "https://www.youtube.com/watch?v=dnd86pQhM_g"
+        },
+        {
+          "id": "rzOSmEiuVtg",
+          "title": "Uchi-mata-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=rzOSmEiuVtg"
+        }
+      ],
+      "ranked_ids": [
+        "TWNeSjHxBD4",
+        "UdLfxWw8Scg",
+        "dnd86pQhM_g",
+        "rzOSmEiuVtg"
+      ],
+      "error": null,
+      "inserted": [
+        "TWNeSjHxBD4",
+        "UdLfxWw8Scg"
+      ]
+    },
+    {
+      "slug": "judo-kouchi-gari",
+      "query": "Judo Kouchi Gari Small Inner Reap technique",
+      "candidates": [
+        {
+          "id": "pcOUSRzuFbs",
+          "title": "How to do Kouchi-Gari | Minor Inner Reap | 小内刈",
+          "channel": "Sampson Judo",
+          "duration": 664,
+          "url": "https://www.youtube.com/watch?v=pcOUSRzuFbs"
+        },
+        {
+          "id": "bnQkytLE0Tk",
+          "title": "#11 Kouchi gari (small inner reap) Judo throw for Jiu Jitsu Tech2 안뒤축 후리기 #judo #bjj #유도 #주짓수",
+          "channel": "3 Yang Bros 양브로",
+          "duration": 606,
+          "url": "https://www.youtube.com/watch?v=bnQkytLE0Tk"
+        },
+        {
+          "id": "wXMjHv1bQEM",
+          "title": "Kouchi Gari - What I learned form the best!",
+          "channel": "Judo Highlights",
+          "duration": 184,
+          "url": "https://www.youtube.com/watch?v=wXMjHv1bQEM"
+        },
+        {
+          "id": "SPcXotKaXjA",
+          "title": "Kouchi Gari (Small inner reap) 小内刈 — Technique Tutorial Video using Dopa Resistance Band",
+          "channel": "DopamineO",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=SPcXotKaXjA"
+        }
+      ],
+      "ranked_ids": [
+        "bnQkytLE0Tk",
+        "SPcXotKaXjA",
+        "pcOUSRzuFbs",
+        "wXMjHv1bQEM"
+      ],
+      "error": null,
+      "inserted": [
+        "bnQkytLE0Tk",
+        "SPcXotKaXjA"
+      ]
+    },
+    {
+      "slug": "judo-kuchiki-taoshi",
+      "query": "Judo Kuchiki Taoshi Single Leg Takedown technique",
+      "candidates": [
+        {
+          "id": "ZNL47q1aJNY",
+          "title": "朽木倒 / Kuchiki-taoshi",
+          "channel": "KODOKAN",
+          "duration": 69,
+          "url": "https://www.youtube.com/watch?v=ZNL47q1aJNY"
+        },
+        {
+          "id": "e25eBsXRhIU",
+          "title": "Judo single leg takedown - Kuchiki taoshi",
+          "channel": "CombatLife Soft",
+          "duration": 167,
+          "url": "https://www.youtube.com/watch?v=e25eBsXRhIU"
+        },
+        {
+          "id": "hRuTyKJChsw",
+          "title": "Kuchiki-taoshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 40,
+          "url": "https://www.youtube.com/watch?v=hRuTyKJChsw"
+        },
+        {
+          "id": "0cWF9-iKVZw",
+          "title": "Cross Body Leg Pick Kuchiki Taoshi | #judo #japan #shintarohigashi",
+          "channel": "Shintaro Higashi",
+          "duration": 93,
+          "url": "https://www.youtube.com/watch?v=0cWF9-iKVZw"
+        }
+      ],
+      "ranked_ids": [
+        "e25eBsXRhIU",
+        "0cWF9-iKVZw",
+        "ZNL47q1aJNY",
+        "hRuTyKJChsw"
+      ],
+      "error": null,
+      "inserted": [
+        "e25eBsXRhIU",
+        "0cWF9-iKVZw"
+      ]
+    },
+    {
+      "slug": "judo-morote-gari",
+      "query": "Judo Morote Gari Two Hand Reap technique",
+      "candidates": [
+        {
+          "id": "JtVbwSfr2DM",
+          "title": "Morote-gari - Demo",
+          "channel": "Efficient Judo",
+          "duration": 32,
+          "url": "https://www.youtube.com/watch?v=JtVbwSfr2DM"
+        },
+        {
+          "id": "mVysOW4f2MA",
+          "title": "Kempo Morote Gari ( two hand reap )",
+          "channel": "GENDAI KEMPO",
+          "duration": 100,
+          "url": "https://www.youtube.com/watch?v=mVysOW4f2MA"
+        },
+        {
+          "id": "vhfuVfyE46U",
+          "title": "Morote gari (双手刈): Two-hand reap Judo IMAC DOJO",
+          "channel": "IMAC DOJO | ศิลปะการต่อสู้ ลาดพร้าว 101",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=vhfuVfyE46U"
+        },
+        {
+          "id": "nGEDQCiZcV4",
+          "title": "Morote Gari by Two Time Olympian Taraje Williams-Murray",
+          "channel": "Taraje Williams-Murray",
+          "duration": 37,
+          "url": "https://www.youtube.com/watch?v=nGEDQCiZcV4"
+        }
+      ],
+      "ranked_ids": [
+        "mVysOW4f2MA",
+        "vhfuVfyE46U",
+        "JtVbwSfr2DM",
+        "nGEDQCiZcV4"
+      ],
+      "error": null,
+      "inserted": [
+        "mVysOW4f2MA",
+        "vhfuVfyE46U"
+      ]
+    },
+    {
+      "slug": "judo-o-goshi",
+      "query": "Judo O Goshi Large Hip Throw technique",
+      "candidates": [
+        {
+          "id": "O1HFxNk7Tr8",
+          "title": "Quick Tips to Speed Up Your Ogoshi",
+          "channel": "Shintaro Higashi",
+          "duration": 105,
+          "url": "https://www.youtube.com/watch?v=O1HFxNk7Tr8"
+        },
+        {
+          "id": "7hF6vd6eM5M",
+          "title": "How to do a No Gi Ogoshi",
+          "channel": "Nick Yonezuka - Cranford JKC",
+          "duration": 134,
+          "url": "https://www.youtube.com/watch?v=7hF6vd6eM5M"
+        },
+        {
+          "id": "5iVyAvd-rNQ",
+          "title": "Three Hip throw Tips",
+          "channel": "Shintaro Higashi",
+          "duration": 215,
+          "url": "https://www.youtube.com/watch?v=5iVyAvd-rNQ"
+        },
+        {
+          "id": "ETCtNJwDb1Y",
+          "title": "O-Goshi or Over-Under Hip Throw - JiuJitsuMap.com",
+          "channel": "Jason Miller",
+          "duration": 13,
+          "url": "https://www.youtube.com/watch?v=ETCtNJwDb1Y"
+        }
+      ],
+      "ranked_ids": [
+        "7hF6vd6eM5M",
+        "O1HFxNk7Tr8",
+        "5iVyAvd-rNQ",
+        "ETCtNJwDb1Y"
+      ],
+      "error": null,
+      "inserted": [
+        "7hF6vd6eM5M",
+        "O1HFxNk7Tr8"
+      ]
+    },
+    {
+      "slug": "judo-o-guruma",
+      "query": "Judo O Guruma Large Wheel technique",
+      "candidates": [
+        {
+          "id": "XEULdkGNsaA",
+          "title": "O Guruma Master Class",
+          "channel": "Shintaro Higashi",
+          "duration": 157,
+          "url": "https://www.youtube.com/watch?v=XEULdkGNsaA"
+        },
+        {
+          "id": "vR-DQwOdPFQ",
+          "title": "O-Guruma Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 313,
+          "url": "https://www.youtube.com/watch?v=vR-DQwOdPFQ"
+        },
+        {
+          "id": "yfRWFt1bZJ8",
+          "title": "Ashi Guruma vs O Guruma: The Critical Difference Most Judoka Miss",
+          "channel": "DadBod Judo ",
+          "duration": 417,
+          "url": "https://www.youtube.com/watch?v=yfRWFt1bZJ8"
+        },
+        {
+          "id": "Edwx5SyPC3E",
+          "title": "O Guruma | Major Wheel | 大車",
+          "channel": "Sampson Judo",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=Edwx5SyPC3E"
+        }
+      ],
+      "ranked_ids": [
+        "vR-DQwOdPFQ",
+        "XEULdkGNsaA",
+        "Edwx5SyPC3E",
+        "yfRWFt1bZJ8"
+      ],
+      "error": null,
+      "inserted": [
+        "vR-DQwOdPFQ",
+        "XEULdkGNsaA"
+      ]
+    },
+    {
+      "slug": "judo-obi-otoshi",
+      "query": "Judo Obi Otoshi Belt Drop technique",
+      "candidates": [
+        {
+          "id": "ff8U2TVZIYI",
+          "title": "帯落 / Obi-otoshi",
+          "channel": "KODOKAN",
+          "duration": 75,
+          "url": "https://www.youtube.com/watch?v=ff8U2TVZIYI"
+        },
+        {
+          "id": "RAYZmXiprv0",
+          "title": "OBI OTOSHI The Belt Drop Throw",
+          "channel": "welcomematstevescott",
+          "duration": 330,
+          "url": "https://www.youtube.com/watch?v=RAYZmXiprv0"
+        },
+        {
+          "id": "8sx7IHtY_q4",
+          "title": "Judo belt drop - Obi otoshi",
+          "channel": "CombatLife Soft",
+          "duration": 57,
+          "url": "https://www.youtube.com/watch?v=8sx7IHtY_q4"
+        },
+        {
+          "id": "xbMxPiETYEM",
+          "title": "Obi Otoshi (Belt Drop)",
+          "channel": "Submissions101",
+          "duration": 74,
+          "url": "https://www.youtube.com/watch?v=xbMxPiETYEM"
+        }
+      ],
+      "ranked_ids": [
+        "8sx7IHtY_q4",
+        "RAYZmXiprv0",
+        "xbMxPiETYEM",
+        "ff8U2TVZIYI"
+      ],
+      "error": null,
+      "inserted": [
+        "8sx7IHtY_q4",
+        "RAYZmXiprv0"
+      ]
+    },
+    {
+      "slug": "judo-okuriashi-harai",
+      "query": "Judo Okuriashi Harai Following Foot Sweep technique",
+      "candidates": [
+        {
+          "id": "imaX6jJXvFc",
+          "title": "Judo Throwing: Okuri Ashi Harai - Building Up to Double Foot Sweep",
+          "channel": "Kaze Uta Budo Kai / Windsong Dojo",
+          "duration": 211,
+          "url": "https://www.youtube.com/watch?v=imaX6jJXvFc"
+        },
+        {
+          "id": "QJ80OXXx6KY",
+          "title": "JUDO ANALYSIS OKURI ASHI BARAI",
+          "channel": "welcomematstevescott",
+          "duration": 891,
+          "url": "https://www.youtube.com/watch?v=QJ80OXXx6KY"
+        },
+        {
+          "id": "R6qrrG3oqQc",
+          "title": "Okuri Ashi Barai (送足払) - Sliding Foot Sweep",
+          "channel": "The Judokai Network",
+          "duration": 32,
+          "url": "https://www.youtube.com/watch?v=R6qrrG3oqQc"
+        },
+        {
+          "id": "tD5W9CqQJ-8",
+          "title": "Okuri ashi harai foot sweep for judo/bjj/self defense",
+          "channel": "Joey GAINZalez",
+          "duration": 39,
+          "url": "https://www.youtube.com/watch?v=tD5W9CqQJ-8"
+        }
+      ],
+      "ranked_ids": [
+        "imaX6jJXvFc",
+        "tD5W9CqQJ-8",
+        "QJ80OXXx6KY",
+        "R6qrrG3oqQc"
+      ],
+      "error": null,
+      "inserted": [
+        "imaX6jJXvFc",
+        "tD5W9CqQJ-8"
+      ]
+    },
+    {
+      "slug": "judo-osoto-gaeshi",
+      "query": "Judo Osoto Gaeshi Large Outer Reversal technique",
+      "candidates": [
+        {
+          "id": "CZjjo3UpBTc",
+          "title": "Judo large outside counter - Osoto gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 92,
+          "url": "https://www.youtube.com/watch?v=CZjjo3UpBTc"
+        },
+        {
+          "id": "FVHAn45Gd6w",
+          "title": "Osoto-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 45,
+          "url": "https://www.youtube.com/watch?v=FVHAn45Gd6w"
+        },
+        {
+          "id": "TSSdSwBGSZ4",
+          "title": "101: Osoto-gaeshi - Dorjsuren (MGL) v Gneto (FRA) -57kg",
+          "channel": "Fighting Films",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=TSSdSwBGSZ4"
+        },
+        {
+          "id": "z4X7Q95js2s",
+          "title": "Judo big outer wraparound - Osoto makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 92,
+          "url": "https://www.youtube.com/watch?v=z4X7Q95js2s"
+        }
+      ],
+      "ranked_ids": [
+        "CZjjo3UpBTc",
+        "z4X7Q95js2s",
+        "FVHAn45Gd6w",
+        "TSSdSwBGSZ4"
+      ],
+      "error": null,
+      "inserted": [
+        "CZjjo3UpBTc",
+        "z4X7Q95js2s"
+      ]
+    },
+    {
+      "slug": "judo-osoto-guruma",
+      "query": "Judo Osoto Guruma Large Outer Wheel technique",
+      "candidates": [
+        {
+          "id": "h2U6gvbcK58",
+          "title": "Osoto Guruma || Large Outer Wheel 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 132,
+          "url": "https://www.youtube.com/watch?v=h2U6gvbcK58"
+        },
+        {
+          "id": "4dFkgaCbo6A",
+          "title": "Judo large outside wheel - Osoto guruma",
+          "channel": "CombatLife Soft",
+          "duration": 68,
+          "url": "https://www.youtube.com/watch?v=4dFkgaCbo6A"
+        },
+        {
+          "id": "qA-prxqjhq4",
+          "title": "OSOTO-GURUMA : 大外車 Major outer wheel.    Rare throw, Ippon",
+          "channel": "Judo Life",
+          "duration": 51,
+          "url": "https://www.youtube.com/watch?v=qA-prxqjhq4"
+        },
+        {
+          "id": "H1zP3Pq4ckk",
+          "title": "Soto Makikomi (外巻込) - Outer Winding Throw",
+          "channel": "The Judokai Network",
+          "duration": 29,
+          "url": "https://www.youtube.com/watch?v=H1zP3Pq4ckk"
+        }
+      ],
+      "ranked_ids": [
+        "h2U6gvbcK58",
+        "4dFkgaCbo6A",
+        "qA-prxqjhq4",
+        "H1zP3Pq4ckk"
+      ],
+      "error": null,
+      "inserted": [
+        "h2U6gvbcK58",
+        "4dFkgaCbo6A"
+      ]
+    },
+    {
+      "slug": "judo-osoto-makikomi",
+      "query": "Judo Osoto Makikomi Major Outer Wrap Around technique",
+      "candidates": [
+        {
+          "id": "_VHCF_qIW-k",
+          "title": "Classic O Soto Makikomi  大外巻込  Judo throw",
+          "channel": "Judo Life",
+          "duration": 11,
+          "url": "https://www.youtube.com/watch?v=_VHCF_qIW-k"
+        },
+        {
+          "id": "z4X7Q95js2s",
+          "title": "Judo big outer wraparound - Osoto makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 92,
+          "url": "https://www.youtube.com/watch?v=z4X7Q95js2s"
+        },
+        {
+          "id": "-CZO8Mj5cA8",
+          "title": "Osoto-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 49,
+          "url": "https://www.youtube.com/watch?v=-CZO8Mj5cA8"
+        },
+        {
+          "id": "eY4G52Qa6Pg",
+          "title": "Soto Makikomi - Outer Winding Throw",
+          "channel": "Grappler Station",
+          "duration": 156,
+          "url": "https://www.youtube.com/watch?v=eY4G52Qa6Pg"
+        }
+      ],
+      "ranked_ids": [
+        "z4X7Q95js2s",
+        "-CZO8Mj5cA8",
+        "eY4G52Qa6Pg",
+        "_VHCF_qIW-k"
+      ],
+      "error": null,
+      "inserted": [
+        "z4X7Q95js2s",
+        "-CZO8Mj5cA8"
+      ]
+    },
+    {
+      "slug": "judo-osoto-otoshi",
+      "query": "Judo Osoto Otoshi Large Outer Drop technique",
+      "candidates": [
+        {
+          "id": "lUEdI_1e7Mo",
+          "title": "Judo large outside drop - Osoto otoshi",
+          "channel": "CombatLife Soft",
+          "duration": 84,
+          "url": "https://www.youtube.com/watch?v=lUEdI_1e7Mo"
+        },
+        {
+          "id": "LS5a3OGiU8s",
+          "title": "O SOTO OTOSHI   Major Outer Drop",
+          "channel": "Judo Advantage",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=LS5a3OGiU8s"
+        },
+        {
+          "id": "1mhZKsyca6I",
+          "title": "O SOTO OTOSHI 大外落 JUDO Major outer drop throw",
+          "channel": "Judo Life",
+          "duration": 7,
+          "url": "https://www.youtube.com/watch?v=1mhZKsyca6I"
+        },
+        {
+          "id": "cgkY-n1kACk",
+          "title": "O-Soto-Otoshi Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 223,
+          "url": "https://www.youtube.com/watch?v=cgkY-n1kACk"
+        }
+      ],
+      "ranked_ids": [
+        "lUEdI_1e7Mo",
+        "LS5a3OGiU8s",
+        "1mhZKsyca6I",
+        "cgkY-n1kACk"
+      ],
+      "error": null,
+      "inserted": [
+        "lUEdI_1e7Mo",
+        "LS5a3OGiU8s"
+      ]
+    },
+    {
+      "slug": "judo-ouchi-gaeshi",
+      "query": "Judo Ouchi Gaeshi Large Inner Reversal technique",
+      "candidates": [
+        {
+          "id": "rzOSmEiuVtg",
+          "title": "Uchi-mata-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=rzOSmEiuVtg"
+        },
+        {
+          "id": "y6QAsdeqIkQ",
+          "title": "Ouchi Gari Defense.MOV .. Sensei Gokor Chivichyan @ Hayastan Judo & MMA Academy",
+          "channel": "Rob Mikitarian",
+          "duration": 68,
+          "url": "https://www.youtube.com/watch?v=y6QAsdeqIkQ"
+        },
+        {
+          "id": "-FoX05u_saY",
+          "title": "Probably the heaviest Uchi Mata Sukashi counter in Judo history #shorts",
+          "channel": "Grappler Kingdom",
+          "duration": 47,
+          "url": "https://www.youtube.com/watch?v=-FoX05u_saY"
+        },
+        {
+          "id": "W_B_eY6Kc1k",
+          "title": "#10 Counter Sumi Gaeshi with ouchi Gari",
+          "channel": "Mick",
+          "duration": 67,
+          "url": "https://www.youtube.com/watch?v=W_B_eY6Kc1k"
+        }
+      ],
+      "ranked_ids": [
+        "y6QAsdeqIkQ",
+        "W_B_eY6Kc1k",
+        "-FoX05u_saY",
+        "rzOSmEiuVtg"
+      ],
+      "error": null,
+      "inserted": [
+        "y6QAsdeqIkQ",
+        "W_B_eY6Kc1k"
+      ]
+    },
+    {
+      "slug": "judo-ouchi-gari",
+      "query": "Judo Ouchi Gari Large Inner Reap technique",
+      "candidates": [
+        {
+          "id": "HOx7M8DgLP0",
+          "title": "Judo large inside reap - Ouchi gari",
+          "channel": "CombatLife Soft",
+          "duration": 116,
+          "url": "https://www.youtube.com/watch?v=HOx7M8DgLP0"
+        },
+        {
+          "id": "bd5r_p7yutU",
+          "title": "Ouchi gari (Large inner reap)",
+          "channel": "PLATOwithaSHOTGUN",
+          "duration": 95,
+          "url": "https://www.youtube.com/watch?v=bd5r_p7yutU"
+        },
+        {
+          "id": "_SbOQTzNrq0",
+          "title": "Drop Ouchi Gari (Large Inner Reaping).",
+          "channel": "Mong Phu",
+          "duration": 58,
+          "url": "https://www.youtube.com/watch?v=_SbOQTzNrq0"
+        },
+        {
+          "id": "nqiSBhYYkes",
+          "title": "Judo: Ouchi Gari - Major Inner Reaping Throw - Traditional Style",
+          "channel": "Judo Fundamentals - 5th Dan - Joe Tasker",
+          "duration": 239,
+          "url": "https://www.youtube.com/watch?v=nqiSBhYYkes"
+        }
+      ],
+      "ranked_ids": [
+        "HOx7M8DgLP0",
+        "bd5r_p7yutU",
+        "_SbOQTzNrq0",
+        "nqiSBhYYkes"
+      ],
+      "error": null,
+      "inserted": [
+        "HOx7M8DgLP0",
+        "bd5r_p7yutU"
+      ]
+    },
+    {
+      "slug": "judo-sasae-tsurikomi-ashi",
+      "query": "Judo Sasae Tsurikomi Ashi Lifting Pulling Ankle Block technique",
+      "candidates": [
+        {
+          "id": "sD86zlhgYSI",
+          "title": "Sasae Tsuri Komi Ashi Judo Throw Tutorial | Lifting Pulling Ankle Block | Yellow Belt Throw Lesson 8",
+          "channel": "Kodokwai Judo Club",
+          "duration": 220,
+          "url": "https://www.youtube.com/watch?v=sD86zlhgYSI"
+        },
+        {
+          "id": "gpuXgu2btiU",
+          "title": "Judo 4 All Project - Adapted Techniques: Sasae Tsuri komi ashi",
+          "channel": "Poraka Nova",
+          "duration": 33,
+          "url": "https://www.youtube.com/watch?v=gpuXgu2btiU"
+        },
+        {
+          "id": "xSX6SH7mdwQ",
+          "title": "Practice By Yourself: Sasae-Tsurikomi-Ashi | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 154,
+          "url": "https://www.youtube.com/watch?v=xSX6SH7mdwQ"
+        },
+        {
+          "id": "KIEhuHBPm20",
+          "title": "Sasae with Underhooks",
+          "channel": "Natalie at PKD",
+          "duration": 145,
+          "url": "https://www.youtube.com/watch?v=KIEhuHBPm20"
+        }
+      ],
+      "ranked_ids": [
+        "sD86zlhgYSI",
+        "gpuXgu2btiU",
+        "xSX6SH7mdwQ",
+        "KIEhuHBPm20"
+      ],
+      "error": null,
+      "inserted": [
+        "sD86zlhgYSI",
+        "gpuXgu2btiU"
+      ]
+    },
+    {
+      "slug": "judo-seoi-nage",
+      "query": "Judo Seoi Nage Two Arm Shoulder Throw technique",
+      "candidates": [
+        {
+          "id": "NfkQ3qb4pZ4",
+          "title": "How to do Morote-Seoi-Nage | Double Hand Shoulder Throw | 背負投",
+          "channel": "Sampson Judo",
+          "duration": 529,
+          "url": "https://www.youtube.com/watch?v=NfkQ3qb4pZ4"
+        },
+        {
+          "id": "vJqg3REwvUw",
+          "title": "The Shoulder Throw machine - Alexandre Iddir",
+          "channel": "Grappler Kingdom",
+          "duration": 506,
+          "url": "https://www.youtube.com/watch?v=vJqg3REwvUw"
+        },
+        {
+          "id": "YAFEHktXRvg",
+          "title": "Morote-Seoi-Nage | Double Hand Shoulder Throw | 背負投",
+          "channel": "Sampson Judo",
+          "duration": 13,
+          "url": "https://www.youtube.com/watch?v=YAFEHktXRvg"
+        },
+        {
+          "id": "MWjbgDxrBxI",
+          "title": "SEOINAGE  JUDO both arms SHOULDER THROW by Kenga",
+          "channel": "Judo Life",
+          "duration": 55,
+          "url": "https://www.youtube.com/watch?v=MWjbgDxrBxI"
+        }
+      ],
+      "ranked_ids": [
+        "NfkQ3qb4pZ4",
+        "MWjbgDxrBxI",
+        "YAFEHktXRvg",
+        "vJqg3REwvUw"
+      ],
+      "error": null,
+      "inserted": [
+        "NfkQ3qb4pZ4",
+        "MWjbgDxrBxI"
+      ]
+    },
+    {
+      "slug": "judo-seoi-otoshi",
+      "query": "Judo Seoi Otoshi Shoulder Drop technique",
+      "candidates": [
+        {
+          "id": "ZYvudF4_VAI",
+          "title": "JUDO SEOI OTOSHI    Shoulder Drop Throw",
+          "channel": "Judo Life",
+          "duration": 7,
+          "url": "https://www.youtube.com/watch?v=ZYvudF4_VAI"
+        },
+        {
+          "id": "ne3i9DoBQU0",
+          "title": "Seoi-otoshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 40,
+          "url": "https://www.youtube.com/watch?v=ne3i9DoBQU0"
+        },
+        {
+          "id": "w5EsVNmCLiQ",
+          "title": "Seoi Otoshi JUDO SHOULDER DROP THROW",
+          "channel": "Judo Life",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=w5EsVNmCLiQ"
+        },
+        {
+          "id": "IevoSzoPifs",
+          "title": "99% of Judoka Do Seoi Otoshi WRONG 😳",
+          "channel": "DadBod Judo ",
+          "duration": 173,
+          "url": "https://www.youtube.com/watch?v=IevoSzoPifs"
+        }
+      ],
+      "ranked_ids": [
+        "ZYvudF4_VAI",
+        "w5EsVNmCLiQ",
+        "IevoSzoPifs",
+        "ne3i9DoBQU0"
+      ],
+      "error": null,
+      "inserted": [
+        "ZYvudF4_VAI",
+        "w5EsVNmCLiQ"
+      ]
+    },
+    {
+      "slug": "judo-sode-tsurikomi-goshi",
+      "query": "Judo Sode Tsurikomi Goshi Sleeve Lifting Pulling Hip technique",
+      "candidates": [
+        {
+          "id": "uU4JYFsjjwk",
+          "title": "Judo: Sode Tsuri Komi Goshi (Sleeve Lift Pull Hip)",
+          "channel": "Judo Fundamentals - 5th Dan - Joe Tasker",
+          "duration": 400,
+          "url": "https://www.youtube.com/watch?v=uU4JYFsjjwk"
+        },
+        {
+          "id": "aHTsGnTn5QM",
+          "title": "SODE TSURIKOMI GOSHI Both Sleeves Lift-Pull Hip Throw",
+          "channel": "welcomematstevescott",
+          "duration": 113,
+          "url": "https://www.youtube.com/watch?v=aHTsGnTn5QM"
+        },
+        {
+          "id": "Lq4Iq1EBses",
+          "title": "Sode Tsurikomi Goshi (Sleeve lifting-pulling hip throw) 袖釣込腰 — Judo Technique Breakdown using Dopa",
+          "channel": "DopamineO",
+          "duration": 30,
+          "url": "https://www.youtube.com/watch?v=Lq4Iq1EBses"
+        },
+        {
+          "id": "_QWFOfLwVXg",
+          "title": "Sode Tsuri-Komi Goshi JUDO SLEEVE LIFT  PULL HIP THROW  祖釣込腰",
+          "channel": "Judo Life",
+          "duration": 10,
+          "url": "https://www.youtube.com/watch?v=_QWFOfLwVXg"
+        }
+      ],
+      "ranked_ids": [
+        "Lq4Iq1EBses",
+        "uU4JYFsjjwk",
+        "aHTsGnTn5QM",
+        "_QWFOfLwVXg"
+      ],
+      "error": null,
+      "inserted": [
+        "Lq4Iq1EBses",
+        "uU4JYFsjjwk"
+      ]
+    },
+    {
+      "slug": "judo-soto-makikomi",
+      "query": "Judo Soto Makikomi Outer Wrap Around technique",
+      "candidates": [
+        {
+          "id": "O3Rez92ZMbI",
+          "title": "Soto Makikomi (Outer wraparound) 外巻込 — Judo Technique Breakdown using Dopa Band",
+          "channel": "DopamineO",
+          "duration": 41,
+          "url": "https://www.youtube.com/watch?v=O3Rez92ZMbI"
+        },
+        {
+          "id": "tppGWFqAXn0",
+          "title": "Judo outer wraparound - Soto makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 105,
+          "url": "https://www.youtube.com/watch?v=tppGWFqAXn0"
+        },
+        {
+          "id": "BcfGFR1CWss",
+          "title": "Soto-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 40,
+          "url": "https://www.youtube.com/watch?v=BcfGFR1CWss"
+        },
+        {
+          "id": "_VHCF_qIW-k",
+          "title": "Classic O Soto Makikomi  大外巻込  Judo throw",
+          "channel": "Judo Life",
+          "duration": 11,
+          "url": "https://www.youtube.com/watch?v=_VHCF_qIW-k"
+        }
+      ],
+      "ranked_ids": [
+        "O3Rez92ZMbI",
+        "tppGWFqAXn0",
+        "_VHCF_qIW-k",
+        "BcfGFR1CWss"
+      ],
+      "error": null,
+      "inserted": [
+        "O3Rez92ZMbI",
+        "tppGWFqAXn0"
+      ]
+    },
+    {
+      "slug": "judo-sukui-nage",
+      "query": "Judo Sukui Nage Scoop Throw technique",
+      "candidates": [
+        {
+          "id": "UsmyIsq0whI",
+          "title": "Sukui-Nage (Scooping Throw) | NOGI and MMA Judo",
+          "channel": "NOGI & MMA JUDO",
+          "duration": 13,
+          "url": "https://www.youtube.com/watch?v=UsmyIsq0whI"
+        },
+        {
+          "id": "sn13Bu3bxHE",
+          "title": "Sukui-nage - Demo",
+          "channel": "Efficient Judo",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=sn13Bu3bxHE"
+        },
+        {
+          "id": "vU6aJ2kFxoI",
+          "title": "掬投 / Sukui-nage",
+          "channel": "KODOKAN",
+          "duration": 107,
+          "url": "https://www.youtube.com/watch?v=vU6aJ2kFxoI"
+        },
+        {
+          "id": "MPf6_ExXkY8",
+          "title": "Sukui-Nage Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 223,
+          "url": "https://www.youtube.com/watch?v=MPf6_ExXkY8"
+        }
+      ],
+      "ranked_ids": [
+        "UsmyIsq0whI",
+        "MPf6_ExXkY8",
+        "vU6aJ2kFxoI",
+        "sn13Bu3bxHE"
+      ],
+      "error": null,
+      "inserted": [
+        "UsmyIsq0whI",
+        "MPf6_ExXkY8"
+      ]
+    },
+    {
+      "slug": "judo-sumi-gaeshi",
+      "query": "Judo Sumi Gaeshi Corner Reversal technique",
+      "candidates": [
+        {
+          "id": "FLHTU06QzG4",
+          "title": "Judo: Sumi Gaeshi  - Modified Corner Reversal",
+          "channel": "Judo Fundamentals - 5th Dan - Joe Tasker",
+          "duration": 192,
+          "url": "https://www.youtube.com/watch?v=FLHTU06QzG4"
+        },
+        {
+          "id": "fpri0aCG4kU",
+          "title": "Sumi Gaeshi (Corner Reversal)",
+          "channel": "Seiryoku Zenyo",
+          "duration": 491,
+          "url": "https://www.youtube.com/watch?v=fpri0aCG4kU"
+        },
+        {
+          "id": "HNtpb3yp6Do",
+          "title": "Can you hit all 3 of these Sumi Gaeshi?",
+          "channel": "Shintaro Higashi",
+          "duration": 121,
+          "url": "https://www.youtube.com/watch?v=HNtpb3yp6Do"
+        },
+        {
+          "id": "RDIJVm-7tro",
+          "title": "隅返 & 引込返 / Sumi-gaeshi & Hikikomi-gaeshi",
+          "channel": "KODOKAN",
+          "duration": 237,
+          "url": "https://www.youtube.com/watch?v=RDIJVm-7tro"
+        }
+      ],
+      "ranked_ids": [
+        "FLHTU06QzG4",
+        "fpri0aCG4kU",
+        "HNtpb3yp6Do",
+        "RDIJVm-7tro"
+      ],
+      "error": null,
+      "inserted": [
+        "FLHTU06QzG4",
+        "fpri0aCG4kU"
+      ]
+    },
+    {
+      "slug": "judo-sumi-otoshi",
+      "query": "Judo Sumi Otoshi Corner Drop technique",
+      "candidates": [
+        {
+          "id": "1WQD5rlB7W0",
+          "title": "THE MECHANICS OF SUMI OTOSHI (CORNER DROP THROW)",
+          "channel": "AIKIDO SILVERDALE",
+          "duration": 213,
+          "url": "https://www.youtube.com/watch?v=1WQD5rlB7W0"
+        },
+        {
+          "id": "p4ANllIuqic",
+          "title": "Sumi otoshi( corner drop )Te waza",
+          "channel": "GENDAI KEMPO",
+          "duration": 61,
+          "url": "https://www.youtube.com/watch?v=p4ANllIuqic"
+        },
+        {
+          "id": "lLU9wv52ni0",
+          "title": "隅落 / Sumi-otoshi",
+          "channel": "KODOKAN",
+          "duration": 52,
+          "url": "https://www.youtube.com/watch?v=lLU9wv52ni0"
+        },
+        {
+          "id": "G2d0RRe5Woc",
+          "title": "Sumi Otoshi (Corner Drop) - Judo technique for BJJ",
+          "channel": "Seiryoku Zenyo",
+          "duration": 220,
+          "url": "https://www.youtube.com/watch?v=G2d0RRe5Woc"
+        }
+      ],
+      "ranked_ids": [
+        "G2d0RRe5Woc",
+        "1WQD5rlB7W0",
+        "p4ANllIuqic",
+        "lLU9wv52ni0"
+      ],
+      "error": null,
+      "inserted": [
+        "G2d0RRe5Woc",
+        "1WQD5rlB7W0"
+      ]
+    },
+    {
+      "slug": "judo-tai-otoshi",
+      "query": "Judo Tai Otoshi Body Drop technique",
+      "candidates": [
+        {
+          "id": "09pVWHzOpOw",
+          "title": "Tai Otoshi: Full Instructional",
+          "channel": "Shintaro Higashi",
+          "duration": 423,
+          "url": "https://www.youtube.com/watch?v=09pVWHzOpOw"
+        },
+        {
+          "id": "4LTAOB9bydM",
+          "title": "3 ways to set up Taiotoshi | JUDO",
+          "channel": "Shintaro Higashi",
+          "duration": 170,
+          "url": "https://www.youtube.com/watch?v=4LTAOB9bydM"
+        },
+        {
+          "id": "LO3SqeWEge4",
+          "title": "Tai Otoshi (Body Drop) 体落 — Technique Tutorial Video using Dopa Resistance Band",
+          "channel": "DopamineO",
+          "duration": 29,
+          "url": "https://www.youtube.com/watch?v=LO3SqeWEge4"
+        },
+        {
+          "id": "4x6S3Q-Ktv8",
+          "title": "体落 / Tai-otoshi",
+          "channel": "KODOKAN",
+          "duration": 76,
+          "url": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8"
+        }
+      ],
+      "ranked_ids": [
+        "LO3SqeWEge4",
+        "4LTAOB9bydM",
+        "09pVWHzOpOw",
+        "4x6S3Q-Ktv8"
+      ],
+      "error": null,
+      "inserted": [
+        "LO3SqeWEge4",
+        "4LTAOB9bydM"
+      ]
+    },
+    {
+      "slug": "judo-tani-otoshi",
+      "query": "Judo Tani Otoshi Valley Drop technique",
+      "candidates": [
+        {
+          "id": "xWMNy4gSCZg",
+          "title": "Tani Otoshi || Valley Drop 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 192,
+          "url": "https://www.youtube.com/watch?v=xWMNy4gSCZg"
+        },
+        {
+          "id": "2YM_RqlWM8c",
+          "title": "TANI OTOSHI     All about JUDO   VALLEY DROP THROW",
+          "channel": "Judo Life",
+          "duration": 36,
+          "url": "https://www.youtube.com/watch?v=2YM_RqlWM8c"
+        },
+        {
+          "id": "z1mirCkei_s",
+          "title": "Tani-Otoshi",
+          "channel": "Travis Stevens",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=z1mirCkei_s"
+        },
+        {
+          "id": "iWZEsuXk-OU",
+          "title": "Mastering Tani-Otoshi (fall into the valley) in 7 technical applications (+ 4 educational exercises)",
+          "channel": "Dojo System",
+          "duration": 1080,
+          "url": "https://www.youtube.com/watch?v=iWZEsuXk-OU"
+        }
+      ],
+      "ranked_ids": [
+        "xWMNy4gSCZg",
+        "2YM_RqlWM8c",
+        "iWZEsuXk-OU",
+        "z1mirCkei_s"
+      ],
+      "error": null,
+      "inserted": [
+        "xWMNy4gSCZg",
+        "2YM_RqlWM8c"
+      ]
+    },
+    {
+      "slug": "judo-tawara-gaeshi",
+      "query": "Judo Tawara Gaeshi Rice Bale Reversal technique",
+      "candidates": [
+        {
+          "id": "16l3-okhRfk",
+          "title": "TAWARA GAESHI (BALE THROW) UKI WAZA VARIATION",
+          "channel": "Judo Advantage",
+          "duration": 202,
+          "url": "https://www.youtube.com/watch?v=16l3-okhRfk"
+        },
+        {
+          "id": "TmTWgrmViZc",
+          "title": "俵返 / Tawara-gaeshi",
+          "channel": "KODOKAN",
+          "duration": 66,
+          "url": "https://www.youtube.com/watch?v=TmTWgrmViZc"
+        },
+        {
+          "id": "J7SwUVp7lP4",
+          "title": "tawara gaeshi - JUDO Rice Bale Reversal Throw",
+          "channel": "Judo Life",
+          "duration": 13,
+          "url": "https://www.youtube.com/watch?v=J7SwUVp7lP4"
+        },
+        {
+          "id": "hHUaMzTXlL4",
+          "title": "Judo rice bag reversal - Tawara gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 51,
+          "url": "https://www.youtube.com/watch?v=hHUaMzTXlL4"
+        }
+      ],
+      "ranked_ids": [
+        "J7SwUVp7lP4",
+        "hHUaMzTXlL4",
+        "16l3-okhRfk",
+        "TmTWgrmViZc"
+      ],
+      "error": null,
+      "inserted": [
+        "J7SwUVp7lP4",
+        "hHUaMzTXlL4"
+      ]
+    },
+    {
+      "slug": "judo-tomoe-nage",
+      "query": "Judo Tomoe Nage Circle Throw technique",
+      "candidates": [
+        {
+          "id": "RG8Mafd2iDQ",
+          "title": "Judo circle throw - Tomoe nage",
+          "channel": "",
+          "duration": 114,
+          "url": "https://www.youtube.com/watch?v=RG8Mafd2iDQ"
+        },
+        {
+          "id": "bOCHpINOE68",
+          "title": "Three Tomoe Nages You Must Know",
+          "channel": "",
+          "duration": 172,
+          "url": "https://www.youtube.com/watch?v=bOCHpINOE68"
+        },
+        {
+          "id": "Z7Lnq3asIc4",
+          "title": "Human Weapon - Judo - Tomoe Nage",
+          "channel": "",
+          "duration": 19,
+          "url": "https://www.youtube.com/watch?v=Z7Lnq3asIc4"
+        },
+        {
+          "id": "880WbHvHv6A",
+          "title": "巴投 / Tomoe-nage",
+          "channel": "",
+          "duration": 55,
+          "url": "https://www.youtube.com/watch?v=880WbHvHv6A"
+        }
+      ],
+      "ranked_ids": [
+        "RG8Mafd2iDQ",
+        "bOCHpINOE68",
+        "Z7Lnq3asIc4",
+        "880WbHvHv6A"
+      ],
+      "error": null,
+      "inserted": [
+        "RG8Mafd2iDQ",
+        "bOCHpINOE68"
+      ]
+    },
+    {
+      "slug": "judo-tsubame-gaeshi",
+      "query": "Judo Tsubame Gaeshi Swallow's Flight Reversal technique",
+      "candidates": [
+        {
+          "id": "pr-nbOjlHN8",
+          "title": "Advanced Sword Skills: Tsubame Gaeshi points",
+          "channel": "侍俳優 新井敬太",
+          "duration": 217,
+          "url": "https://www.youtube.com/watch?v=pr-nbOjlHN8"
+        },
+        {
+          "id": "oiFDnDmLyII",
+          "title": "Assassin Tsubame Gaeshi",
+          "channel": "Kiet Nguyen",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=oiFDnDmLyII"
+        },
+        {
+          "id": "vORgP1rmJAU",
+          "title": "Sasaki Kojiro vs Ono jiro uemon - EXCELLENT ! Tsubame Gaeshi",
+          "channel": "Mad Max5",
+          "duration": 99,
+          "url": "https://www.youtube.com/watch?v=vORgP1rmJAU"
+        },
+        {
+          "id": "s9aAzoY7bsY",
+          "title": "[Fate/Samurai Remnant] Miyamoto Iori - Swallow Reversal",
+          "channel": "シルバーmorgan",
+          "duration": 36,
+          "url": "https://www.youtube.com/watch?v=s9aAzoY7bsY"
+        }
+      ],
+      "ranked_ids": [
+        "pr-nbOjlHN8",
+        "oiFDnDmLyII",
+        "s9aAzoY7bsY",
+        "vORgP1rmJAU"
+      ],
+      "error": null,
+      "inserted": [
+        "pr-nbOjlHN8",
+        "oiFDnDmLyII"
+      ]
+    },
+    {
+      "slug": "judo-tsuri-goshi",
+      "query": "Judo Tsuri Goshi Lifting Hip technique",
+      "candidates": [
+        {
+          "id": "51Htlp7xEvE",
+          "title": "釣腰 / Tsuri-goshi",
+          "channel": "KODOKAN",
+          "duration": 102,
+          "url": "https://www.youtube.com/watch?v=51Htlp7xEvE"
+        },
+        {
+          "id": "sj7Tp4D9phY",
+          "title": "TSURI GOSHI   The Lifting Hip Throw",
+          "channel": "Judo Advantage",
+          "duration": 130,
+          "url": "https://www.youtube.com/watch?v=sj7Tp4D9phY"
+        },
+        {
+          "id": "Fj3OSpSKuWk",
+          "title": "Tsurikomi Goshi (釣込腰) - Lifting Pulling Hip Throw",
+          "channel": "The Judokai Network",
+          "duration": 47,
+          "url": "https://www.youtube.com/watch?v=Fj3OSpSKuWk"
+        },
+        {
+          "id": "_rag76pFL9U",
+          "title": "Tsuri-goshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 48,
+          "url": "https://www.youtube.com/watch?v=_rag76pFL9U"
+        }
+      ],
+      "ranked_ids": [
+        "sj7Tp4D9phY",
+        "Fj3OSpSKuWk",
+        "51Htlp7xEvE",
+        "_rag76pFL9U"
+      ],
+      "error": null,
+      "inserted": [
+        "sj7Tp4D9phY",
+        "Fj3OSpSKuWk"
+      ]
+    },
+    {
+      "slug": "judo-tsurikomi-goshi",
+      "query": "Judo Tsurikomi Goshi Lifting Pulling Hip technique",
+      "candidates": [
+        {
+          "id": "7MA-ig_KZaw",
+          "title": "TSURIKOMI-GOSHI.   JUDO 釣込腰   Lift & Draw Hip Throw",
+          "channel": "",
+          "duration": 53,
+          "url": "https://www.youtube.com/watch?v=7MA-ig_KZaw"
+        },
+        {
+          "id": "uU4JYFsjjwk",
+          "title": "Judo: Sode Tsuri Komi Goshi (Sleeve Lift Pull Hip)",
+          "channel": "",
+          "duration": 400,
+          "url": "https://www.youtube.com/watch?v=uU4JYFsjjwk"
+        },
+        {
+          "id": "_QWFOfLwVXg",
+          "title": "Sode Tsuri-Komi Goshi JUDO SLEEVE LIFT  PULL HIP THROW  祖釣込腰",
+          "channel": "",
+          "duration": 10,
+          "url": "https://www.youtube.com/watch?v=_QWFOfLwVXg"
+        },
+        {
+          "id": "zdxaEn1Krk0",
+          "title": "Tsuri Komi Goshi UCHIKOMI, LIFT PULL HIP THROW, walking on",
+          "channel": "",
+          "duration": 53,
+          "url": "https://www.youtube.com/watch?v=zdxaEn1Krk0"
+        }
+      ],
+      "ranked_ids": [
+        "7MA-ig_KZaw",
+        "uU4JYFsjjwk",
+        "_QWFOfLwVXg",
+        "zdxaEn1Krk0"
+      ],
+      "error": null,
+      "inserted": [
+        "7MA-ig_KZaw",
+        "uU4JYFsjjwk"
+      ]
+    },
+    {
+      "slug": "judo-uchi-makikomi",
+      "query": "Judo Uchi Makikomi Inner Wraparound technique",
+      "candidates": [
+        {
+          "id": "sSEaC2Y1-e0",
+          "title": "Ko-uchi-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=sSEaC2Y1-e0"
+        },
+        {
+          "id": "xO82F2GH-uk",
+          "title": "Ko Uchi Makikomi  switch    MINOR INNER WINDING Judo Throw",
+          "channel": "Judo Life",
+          "duration": 25,
+          "url": "https://www.youtube.com/watch?v=xO82F2GH-uk"
+        },
+        {
+          "id": "-qzhPZUhs1s",
+          "title": "Ducking Kouchi-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 29,
+          "url": "https://www.youtube.com/watch?v=-qzhPZUhs1s"
+        },
+        {
+          "id": "r8Jnuft-N6c",
+          "title": "Biggest Mistakes people make with Kouchi Makkikomi",
+          "channel": "BeyondGrappling",
+          "duration": 136,
+          "url": "https://www.youtube.com/watch?v=r8Jnuft-N6c"
+        },
+        {
+          "id": "8WW_rCJQrbM",
+          "title": "Uchi Makikomi / Бросок через спину вращением с захватом руки на плечо",
+          "channel": "ClickonJudo",
+          "duration": 38
+        },
+        {
+          "id": "FbV-cuw-YG4",
+          "title": "uchi makikomi from Georgian grip",
+          "channel": "Shintaro Higashi",
+          "duration": 261
+        }
+      ],
+      "ranked_ids": [
+        "xO82F2GH-uk",
+        "sSEaC2Y1-e0",
+        "-qzhPZUhs1s",
+        "r8Jnuft-N6c"
+      ],
+      "error": null,
+      "inserted": [
+        "8WW_rCJQrbM",
+        "FbV-cuw-YG4"
+      ],
+      "swaps": [
+        {
+          "removed": [
+            "xO82F2GH-uk",
+            "sSEaC2Y1-e0"
+          ],
+          "added": [
+            "8WW_rCJQrbM",
+            "FbV-cuw-YG4"
+          ],
+          "reason": "Both clips were Ko-uchi-makikomi, not Uchi-makikomi"
+        }
+      ]
+    },
+    {
+      "slug": "judo-uchi-mata",
+      "query": "Judo Uchi Mata Inner Thigh Throw technique",
+      "candidates": [
+        {
+          "id": "uliAqzasG4g",
+          "title": "1-Step, 2-Step & 3-Step Uchimata",
+          "channel": "Shintaro Higashi",
+          "duration": 62,
+          "url": "https://www.youtube.com/watch?v=uliAqzasG4g"
+        },
+        {
+          "id": "4vw0fcocVrk",
+          "title": "Judo inner thigh throw - Uchi mata",
+          "channel": "CombatLife Soft",
+          "duration": 170,
+          "url": "https://www.youtube.com/watch?v=4vw0fcocVrk"
+        },
+        {
+          "id": "oNX7SC5xvM0",
+          "title": "Beautiful UCHIMATA 内股 by Genta Mikami (Inner thigh judo throw)",
+          "channel": "Judo Life",
+          "duration": 73,
+          "url": "https://www.youtube.com/watch?v=oNX7SC5xvM0"
+        },
+        {
+          "id": "zItDOnisIdU",
+          "title": "Can’t Throw with Uchi Mata? This Is Why",
+          "channel": "KENJUDO_nyc",
+          "duration": 235,
+          "url": "https://www.youtube.com/watch?v=zItDOnisIdU"
+        }
+      ],
+      "ranked_ids": [
+        "4vw0fcocVrk",
+        "oNX7SC5xvM0",
+        "zItDOnisIdU",
+        "uliAqzasG4g"
+      ],
+      "error": null,
+      "inserted": [
+        "4vw0fcocVrk",
+        "oNX7SC5xvM0"
+      ]
+    },
+    {
+      "slug": "judo-uchi-mata-gaeshi",
+      "query": "Judo Uchi Mata Gaeshi Inner Thigh Counter technique",
+      "candidates": [
+        {
+          "id": "A9CQ4nBLvrQ",
+          "title": "Judo inner thigh throw counter - Uchi mata gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 32,
+          "url": "https://www.youtube.com/watch?v=A9CQ4nBLvrQ"
+        },
+        {
+          "id": "rzOSmEiuVtg",
+          "title": "Uchi-mata-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=rzOSmEiuVtg"
+        },
+        {
+          "id": "Nac6LZL7CZI",
+          "title": "Uchi-mata Gaeshi - countering tight chested style, rather than step over style.",
+          "channel": "Judo Life",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=Nac6LZL7CZI"
+        },
+        {
+          "id": "V5jQkLDww7g",
+          "title": "Ouchi-gaeshi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 41,
+          "url": "https://www.youtube.com/watch?v=V5jQkLDww7g"
+        }
+      ],
+      "ranked_ids": [
+        "A9CQ4nBLvrQ",
+        "Nac6LZL7CZI",
+        "rzOSmEiuVtg",
+        "V5jQkLDww7g"
+      ],
+      "error": null,
+      "inserted": [
+        "A9CQ4nBLvrQ",
+        "Nac6LZL7CZI"
+      ]
+    },
+    {
+      "slug": "judo-uchi-mata-makikomi",
+      "query": "Judo Uchi Mata Makikomi Inner Thigh Wrap Around technique",
+      "candidates": [
+        {
+          "id": "07iJHC_KxqA",
+          "title": "Judo inner thigh wraparound - Uchimata makikomi",
+          "channel": "CombatLife Soft",
+          "duration": 88,
+          "url": "https://www.youtube.com/watch?v=07iJHC_KxqA"
+        },
+        {
+          "id": "YQbM82UrspQ",
+          "title": "Uchi Mata Maki Komi by Yarden Gerbi",
+          "channel": "JudoFanatics",
+          "duration": 152,
+          "url": "https://www.youtube.com/watch?v=YQbM82UrspQ"
+        },
+        {
+          "id": "AJy_muVxkaE",
+          "title": "Uchi-mata-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 43,
+          "url": "https://www.youtube.com/watch?v=AJy_muVxkaE"
+        },
+        {
+          "id": "TLFlVOAQXQM",
+          "title": "Georgian Grip Uchi-mata-makikomi - Demo",
+          "channel": "Efficient Judo",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=TLFlVOAQXQM"
+        }
+      ],
+      "ranked_ids": [
+        "07iJHC_KxqA",
+        "YQbM82UrspQ",
+        "AJy_muVxkaE",
+        "TLFlVOAQXQM"
+      ],
+      "error": null,
+      "inserted": [
+        "07iJHC_KxqA",
+        "YQbM82UrspQ"
+      ]
+    },
+    {
+      "slug": "judo-uchi-mata-sukashi",
+      "query": "Judo Uchi Mata Sukashi Inner Thigh Counter technique",
+      "candidates": [
+        {
+          "id": "iSjgoleTLCg",
+          "title": "Judo inner thigh throw counter - Uchimata sukashi",
+          "channel": "CombatLife Soft",
+          "duration": 104,
+          "url": "https://www.youtube.com/watch?v=iSjgoleTLCg"
+        },
+        {
+          "id": "A9CQ4nBLvrQ",
+          "title": "Judo inner thigh throw counter - Uchi mata gaeshi",
+          "channel": "CombatLife Soft",
+          "duration": 32,
+          "url": "https://www.youtube.com/watch?v=A9CQ4nBLvrQ"
+        },
+        {
+          "id": "vB1qfCV3T6I",
+          "title": "UCHIMATA SUKASHI.    counter to L to R grips uchimata.     RANDORI",
+          "channel": "Judo Life",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=vB1qfCV3T6I"
+        },
+        {
+          "id": "KGUGKaCxalo",
+          "title": "Uchimata Sukashi By Jeong-Hwan An",
+          "channel": "JudoFanatics",
+          "duration": 208,
+          "url": "https://www.youtube.com/watch?v=KGUGKaCxalo"
+        }
+      ],
+      "ranked_ids": [
+        "iSjgoleTLCg",
+        "A9CQ4nBLvrQ",
+        "vB1qfCV3T6I",
+        "KGUGKaCxalo"
+      ],
+      "error": null,
+      "inserted": [
+        "iSjgoleTLCg",
+        "A9CQ4nBLvrQ"
+      ]
+    },
+    {
+      "slug": "judo-uki-goshi",
+      "query": "Judo Uki Goshi Floating Hip technique",
+      "candidates": [
+        {
+          "id": "CFNtxusTvu0",
+          "title": "How to Do Uki Goshi in Judo and BJJ | Half-Hip Throw | Floating Hip Throw | 浮腰",
+          "channel": "Sampson Judo",
+          "duration": 394,
+          "url": "https://www.youtube.com/watch?v=CFNtxusTvu0"
+        },
+        {
+          "id": "pKLf3MBRxjM",
+          "title": "Uki-Goshi Judo Throw Tutorial | Floating Hip Throw | Yellow Belt Throw Lesson 6",
+          "channel": "Kodokwai Judo Club",
+          "duration": 184,
+          "url": "https://www.youtube.com/watch?v=pKLf3MBRxjM"
+        },
+        {
+          "id": "rzW7kx6TECs",
+          "title": "Uki Goshi - Floating Hip Throw",
+          "channel": "Grappler Station",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=rzW7kx6TECs"
+        },
+        {
+          "id": "bPKwtB4lyOQ",
+          "title": "浮腰 / Uki-goshi",
+          "channel": "KODOKAN",
+          "duration": 52,
+          "url": "https://www.youtube.com/watch?v=bPKwtB4lyOQ"
+        }
+      ],
+      "ranked_ids": [
+        "CFNtxusTvu0",
+        "pKLf3MBRxjM",
+        "rzW7kx6TECs",
+        "bPKwtB4lyOQ"
+      ],
+      "error": null,
+      "inserted": [
+        "CFNtxusTvu0",
+        "pKLf3MBRxjM"
+      ]
+    },
+    {
+      "slug": "judo-uki-otoshi",
+      "query": "Judo Uki Otoshi Floating Drop technique",
+      "candidates": [
+        {
+          "id": "pPOKAlayTww",
+          "title": "Uki Otoshi (浮落) - Floating Drop",
+          "channel": "The Judokai Network",
+          "duration": 27,
+          "url": "https://www.youtube.com/watch?v=pPOKAlayTww"
+        },
+        {
+          "id": "D9TUP10pMZ4",
+          "title": "Uki Otoshi and Hiki Otoshi",
+          "channel": "NY Tomiki",
+          "duration": 16,
+          "url": "https://www.youtube.com/watch?v=D9TUP10pMZ4"
+        },
+        {
+          "id": "r_4-XNqkthU",
+          "title": "Demo1 Uki Otoshi (Floating Drop)",
+          "channel": "Twin Cities Aikido Center",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=r_4-XNqkthU"
+        },
+        {
+          "id": "37EdmIjz6Co",
+          "title": "Uki-Otoshi Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 189,
+          "url": "https://www.youtube.com/watch?v=37EdmIjz6Co"
+        }
+      ],
+      "ranked_ids": [
+        "pPOKAlayTww",
+        "r_4-XNqkthU",
+        "37EdmIjz6Co",
+        "D9TUP10pMZ4"
+      ],
+      "error": null,
+      "inserted": [
+        "pPOKAlayTww",
+        "r_4-XNqkthU"
+      ]
+    },
+    {
+      "slug": "judo-uki-waza",
+      "query": "Judo Uki Waza Floating Technique technique",
+      "candidates": [
+        {
+          "id": "iGDq6c9xaM0",
+          "title": "Yoko Otoshi (Side Drop) and Uki Waza (Floating Technique)",
+          "channel": "Seiryoku Zenyo",
+          "duration": 559,
+          "url": "https://www.youtube.com/watch?v=iGDq6c9xaM0"
+        },
+        {
+          "id": "n7_4lkjGYco",
+          "title": "Uki Waza JUDO KATA STYLE Floating technique",
+          "channel": "Judo Life",
+          "duration": 109,
+          "url": "https://www.youtube.com/watch?v=n7_4lkjGYco"
+        },
+        {
+          "id": "hVv4saQm5Do",
+          "title": "Ouchi Gari counter with Uki Waza/Yoko Otoshi",
+          "channel": "emultia",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=hVv4saQm5Do"
+        },
+        {
+          "id": "JtB79Ma4htw",
+          "title": "Uki-waza - Demo",
+          "channel": "Efficient Judo",
+          "duration": 39,
+          "url": "https://www.youtube.com/watch?v=JtB79Ma4htw"
+        }
+      ],
+      "ranked_ids": [
+        "n7_4lkjGYco",
+        "iGDq6c9xaM0",
+        "hVv4saQm5Do",
+        "JtB79Ma4htw"
+      ],
+      "error": null,
+      "inserted": [
+        "n7_4lkjGYco",
+        "iGDq6c9xaM0"
+      ]
+    },
+    {
+      "slug": "judo-ura-nage",
+      "query": "Judo Ura Nage Rear Throw technique",
+      "candidates": [
+        {
+          "id": "8l5RdJR6TLk",
+          "title": "Judo's Biggest Throw: Ura-Nage",
+          "channel": "Shintaro Higashi",
+          "duration": 223,
+          "url": "https://www.youtube.com/watch?v=8l5RdJR6TLk"
+        },
+        {
+          "id": "kxjoF5QbIa4",
+          "title": "Judo: Rear Throw - (Ura Nage) - The safe way to throw it.",
+          "channel": "Judo Fundamentals - 5th Dan - Joe Tasker",
+          "duration": 169,
+          "url": "https://www.youtube.com/watch?v=kxjoF5QbIa4"
+        },
+        {
+          "id": "Fgi9b8DJ5sQ",
+          "title": "裏投 / Ura-nage",
+          "channel": "KODOKAN",
+          "duration": 29,
+          "url": "https://www.youtube.com/watch?v=Fgi9b8DJ5sQ"
+        },
+        {
+          "id": "pqgwzrNDNPw",
+          "title": "URANAGE KAESHI    JUDO Rear throw counter",
+          "channel": "Judo Life",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=pqgwzrNDNPw"
+        }
+      ],
+      "ranked_ids": [
+        "8l5RdJR6TLk",
+        "kxjoF5QbIa4",
+        "pqgwzrNDNPw",
+        "Fgi9b8DJ5sQ"
+      ],
+      "error": null,
+      "inserted": [
+        "8l5RdJR6TLk",
+        "kxjoF5QbIa4"
+      ]
+    },
+    {
+      "slug": "judo-ushiro-goshi",
+      "query": "Judo Ushiro Goshi Rear Hip Throw technique",
+      "candidates": [
+        {
+          "id": "ORIYstuxYT8",
+          "title": "後腰 / Ushiro-goshi",
+          "channel": "KODOKAN",
+          "duration": 64,
+          "url": "https://www.youtube.com/watch?v=ORIYstuxYT8"
+        },
+        {
+          "id": "szeXSuClOAY",
+          "title": "Judo rear throw - Ushiro goshi",
+          "channel": "CombatLife Soft",
+          "duration": 100,
+          "url": "https://www.youtube.com/watch?v=szeXSuClOAY"
+        },
+        {
+          "id": "s5agKa3F5Ag",
+          "title": "USHIRO GOSHI 後腰    Rear hip judo throw       Its a beauty!!!!",
+          "channel": "Judo Life",
+          "duration": 23,
+          "url": "https://www.youtube.com/watch?v=s5agKa3F5Ag"
+        },
+        {
+          "id": "yUbnRgZN0Wc",
+          "title": "Ushiro goshi    JUDO REAR HIP    Ippon throw",
+          "channel": "Judo Life",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=yUbnRgZN0Wc"
+        }
+      ],
+      "ranked_ids": [
+        "szeXSuClOAY",
+        "s5agKa3F5Ag",
+        "yUbnRgZN0Wc",
+        "ORIYstuxYT8"
+      ],
+      "error": null,
+      "inserted": [
+        "szeXSuClOAY",
+        "s5agKa3F5Ag"
+      ]
+    },
+    {
+      "slug": "judo-utsuri-goshi",
+      "query": "Judo Utsuri Goshi Changing Hip Throw technique",
+      "candidates": [
+        {
+          "id": "pyzYfHXivs4",
+          "title": "Utsuri-Goshi: The Ultimate Counter against All Turn Throws",
+          "channel": "Shintaro Higashi",
+          "duration": 233,
+          "url": "https://www.youtube.com/watch?v=pyzYfHXivs4"
+        },
+        {
+          "id": "4ThFWz5t3TQ",
+          "title": "UTSURI GOSHI Changing Hip Throw",
+          "channel": "welcomematstevescott",
+          "duration": 188,
+          "url": "https://www.youtube.com/watch?v=4ThFWz5t3TQ"
+        },
+        {
+          "id": "o0DnPzA8Aro",
+          "title": "Huseynov: Utsuri-Goshi",
+          "channel": "JudoCrazy",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=o0DnPzA8Aro"
+        },
+        {
+          "id": "MGI2_rmTK3U",
+          "title": "UTSURI GOSHI CHANGING HIP THROW",
+          "channel": "welcomematstevescott",
+          "duration": 200,
+          "url": "https://www.youtube.com/watch?v=MGI2_rmTK3U"
+        }
+      ],
+      "ranked_ids": [
+        "4ThFWz5t3TQ",
+        "MGI2_rmTK3U",
+        "pyzYfHXivs4",
+        "o0DnPzA8Aro"
+      ],
+      "error": null,
+      "inserted": [
+        "4ThFWz5t3TQ",
+        "MGI2_rmTK3U"
+      ]
+    },
+    {
+      "slug": "judo-yama-arashi",
+      "query": "Judo Yama Arashi Mountain Storm technique",
+      "candidates": [
+        {
+          "id": "AYKlETQ1Pn4",
+          "title": "This Is Technically Its Own Judo Throw - Yama Arashi",
+          "channel": "Shintaro Higashi",
+          "duration": 74,
+          "url": "https://www.youtube.com/watch?v=AYKlETQ1Pn4"
+        },
+        {
+          "id": "MGlyKmSuzdc",
+          "title": "山嵐 / Yama-arashi",
+          "channel": "KODOKAN",
+          "duration": 85,
+          "url": "https://www.youtube.com/watch?v=MGlyKmSuzdc"
+        },
+        {
+          "id": "8ccMcy_9dvs",
+          "title": "Judo Throw No One Wants to Teach? Yama Arashi",
+          "channel": "DadBod Judo ",
+          "duration": 209,
+          "url": "https://www.youtube.com/watch?v=8ccMcy_9dvs"
+        },
+        {
+          "id": "DOKXdMSgiZU",
+          "title": "Kyuzo Mifune - 005 - Te Waza - Yama Arashi",
+          "channel": "elcapitanino",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=DOKXdMSgiZU"
+        }
+      ],
+      "ranked_ids": [
+        "AYKlETQ1Pn4",
+        "8ccMcy_9dvs",
+        "MGlyKmSuzdc",
+        "DOKXdMSgiZU"
+      ],
+      "error": null,
+      "inserted": [
+        "AYKlETQ1Pn4",
+        "8ccMcy_9dvs"
+      ]
+    },
+    {
+      "slug": "judo-yoko-gake",
+      "query": "Judo Yoko Gake Side Hook technique",
+      "candidates": [
+        {
+          "id": "PdRWe-NKvKs",
+          "title": "SIDE HOOK JUDO THROW. All about JUDO Yoko Gake Right to left grips.",
+          "channel": "Judo Life",
+          "duration": 62,
+          "url": "https://www.youtube.com/watch?v=PdRWe-NKvKs"
+        },
+        {
+          "id": "GztbTYT3kGw",
+          "title": "YOKO GAKE     Judo SIDE HOOK Sacrifice Throw by Elliott",
+          "channel": "Judo Life",
+          "duration": 13,
+          "url": "https://www.youtube.com/watch?v=GztbTYT3kGw"
+        },
+        {
+          "id": "pKe-b_1D0Pk",
+          "title": "YOKO GAKE Judo Side Hook Throw. Is this FAIR? his jacket came off, then, got thrown.",
+          "channel": "Judo Life",
+          "duration": 14,
+          "url": "https://www.youtube.com/watch?v=pKe-b_1D0Pk"
+        },
+        {
+          "id": "tP1Sj1uDfSo",
+          "title": "横掛 / Yoko-gake",
+          "channel": "KODOKAN",
+          "duration": 67,
+          "url": "https://www.youtube.com/watch?v=tP1Sj1uDfSo"
+        }
+      ],
+      "ranked_ids": [
+        "PdRWe-NKvKs",
+        "GztbTYT3kGw",
+        "pKe-b_1D0Pk",
+        "tP1Sj1uDfSo"
+      ],
+      "error": null,
+      "inserted": [
+        "PdRWe-NKvKs",
+        "GztbTYT3kGw"
+      ]
+    },
+    {
+      "slug": "judo-yoko-guruma",
+      "query": "Judo Yoko Guruma Side Wheel technique",
+      "candidates": [
+        {
+          "id": "MehP6I5cY2c",
+          "title": "横車 / Yoko-guruma",
+          "channel": "KODOKAN",
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=MehP6I5cY2c"
+        },
+        {
+          "id": "xVHTzRyiJ78",
+          "title": "Yoko Guruma Side Wheel",
+          "channel": "Freestyle Judo",
+          "duration": 123,
+          "url": "https://www.youtube.com/watch?v=xVHTzRyiJ78"
+        },
+        {
+          "id": "vezu1YFWtS0",
+          "title": "Yoko Guruma (横車) - Side Wheel",
+          "channel": "The Judokai Network",
+          "duration": 37,
+          "url": "https://www.youtube.com/watch?v=vezu1YFWtS0"
+        },
+        {
+          "id": "TczJkFiuxaw",
+          "title": "3 Yoko Guruma Variations in 1 Minute",
+          "channel": "Shintaro Higashi",
+          "duration": 61,
+          "url": "https://www.youtube.com/watch?v=TczJkFiuxaw"
+        }
+      ],
+      "ranked_ids": [
+        "xVHTzRyiJ78",
+        "MehP6I5cY2c",
+        "vezu1YFWtS0",
+        "TczJkFiuxaw"
+      ],
+      "error": null,
+      "inserted": [
+        "xVHTzRyiJ78",
+        "MehP6I5cY2c"
+      ]
+    },
+    {
+      "slug": "judo-yoko-otoshi",
+      "query": "Judo Yoko Otoshi Side Drop technique",
+      "candidates": [
+        {
+          "id": "iGDq6c9xaM0",
+          "title": "Yoko Otoshi (Side Drop) and Uki Waza (Floating Technique)",
+          "channel": "Seiryoku Zenyo",
+          "duration": 559,
+          "url": "https://www.youtube.com/watch?v=iGDq6c9xaM0"
+        },
+        {
+          "id": "nrzC0xj8Zr0",
+          "title": "Yoko Otoshi || Side Drop 2.0",
+          "channel": "The Judo Way of Life",
+          "duration": 149,
+          "url": "https://www.youtube.com/watch?v=nrzC0xj8Zr0"
+        },
+        {
+          "id": "hVv4saQm5Do",
+          "title": "Ouchi Gari counter with Uki Waza/Yoko Otoshi",
+          "channel": "emultia",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=hVv4saQm5Do"
+        },
+        {
+          "id": "BJoVSHpdzWU",
+          "title": "Yoko-Otoshi Tips | Riki Judo Dojo",
+          "channel": "Riki Judo Dojo",
+          "duration": 213,
+          "url": "https://www.youtube.com/watch?v=BJoVSHpdzWU"
+        }
+      ],
+      "ranked_ids": [
+        "iGDq6c9xaM0",
+        "nrzC0xj8Zr0",
+        "BJoVSHpdzWU",
+        "hVv4saQm5Do"
+      ],
+      "error": null,
+      "inserted": [
+        "iGDq6c9xaM0",
+        "nrzC0xj8Zr0"
+      ]
+    },
+    {
+      "slug": "judo-yoko-wakare",
+      "query": "Judo Yoko Wakare Side Separation technique",
+      "candidates": [
+        {
+          "id": "5-dRgxM_01A",
+          "title": "Yoko wakare Reverse (Georgian) and Front Yoko wakare.",
+          "channel": "Aris judo Club",
+          "duration": 186,
+          "url": "https://www.youtube.com/watch?v=5-dRgxM_01A"
+        },
+        {
+          "id": "syO3hzHcf_g",
+          "title": "109.🥋  横分  Yoko Wakare",
+          "channel": "Go JUDO Go !",
+          "duration": 5,
+          "url": "https://www.youtube.com/watch?v=syO3hzHcf_g"
+        },
+        {
+          "id": "ladYZct6smo",
+          "title": "YOKO WAKARE: 横分     SACRIFICE JUDO THROW    Side Separation",
+          "channel": "Judo Life",
+          "duration": 20,
+          "url": "https://www.youtube.com/watch?v=ladYZct6smo"
+        },
+        {
+          "id": "fWlPaLwvBV8",
+          "title": "Yoko-wakare - Demo",
+          "channel": "Efficient Judo",
+          "duration": 39,
+          "url": "https://www.youtube.com/watch?v=fWlPaLwvBV8"
+        }
+      ],
+      "ranked_ids": [
+        "ladYZct6smo",
+        "5-dRgxM_01A",
+        "syO3hzHcf_g",
+        "fWlPaLwvBV8"
+      ],
+      "error": null,
+      "inserted": [
+        "ladYZct6smo",
+        "5-dRgxM_01A"
+      ]
+    },
+    {
+      "slug": "sambo-arm-spin",
+      "query": "Sambo Arm Spin throw technique",
+      "candidates": [
+        {
+          "id": "630betFHMpk",
+          "title": "Vertushka. Arm spin.",
+          "channel": "Sambo Fusion",
+          "duration": 315,
+          "url": "https://www.youtube.com/watch?v=630betFHMpk"
+        },
+        {
+          "id": "YQUYDAipKzo",
+          "title": "Sambo throws -  \" Vertushka\" - Spinning throw (Vadim Kolganov )",
+          "channel": "Vadim Kolganov Sport",
+          "duration": 539,
+          "url": "https://www.youtube.com/watch?v=YQUYDAipKzo"
+        },
+        {
+          "id": "asvxePZrvyU",
+          "title": "Russian Arm Spin a.k.a \"Vertushka\"",
+          "channel": "Grapplezilla",
+          "duration": 89,
+          "url": "https://www.youtube.com/watch?v=asvxePZrvyU"
+        },
+        {
+          "id": "EHxSO0S1XVw",
+          "title": "How to do arm spin (vertushka). What details affect the throw?\\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 418,
+          "url": "https://www.youtube.com/watch?v=EHxSO0S1XVw"
+        }
+      ],
+      "ranked_ids": [
+        "EHxSO0S1XVw",
+        "YQUYDAipKzo",
+        "630betFHMpk",
+        "asvxePZrvyU"
+      ],
+      "error": null,
+      "inserted": [
+        "EHxSO0S1XVw",
+        "YQUYDAipKzo"
+      ]
+    },
+    {
+      "slug": "sambo-body-drop",
+      "query": "Sambo Body Drop throw technique",
+      "candidates": [
+        {
+          "id": "AsKQxaPY3Gs",
+          "title": "Judo/BJJ/Sambo Very effective throw/takedown called Drop Tai Otoshi",
+          "channel": "Shintaro Nakano",
+          "duration": 366,
+          "url": "https://www.youtube.com/watch?v=AsKQxaPY3Gs"
+        },
+        {
+          "id": "aQgHcRI1HrU",
+          "title": "Why lateral drop is more effective than suplex for Sambo and Judo \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 323,
+          "url": "https://www.youtube.com/watch?v=aQgHcRI1HrU"
+        },
+        {
+          "id": "icjELhygZG8",
+          "title": "Tai Otoshi (Body Drop) Throw",
+          "channel": "WINNING",
+          "duration": 327,
+          "url": "https://www.youtube.com/watch?v=icjELhygZG8"
+        },
+        {
+          "id": "Q7cl7Gl5a-k",
+          "title": "Sambo technique for Grapevine throw (Obviv) - 2 options. Sambo academy #sambo #bjj #grappling #judo",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 407,
+          "url": "https://www.youtube.com/watch?v=Q7cl7Gl5a-k"
+        }
+      ],
+      "ranked_ids": [
+        "Q7cl7Gl5a-k",
+        "AsKQxaPY3Gs",
+        "icjELhygZG8",
+        "aQgHcRI1HrU"
+      ],
+      "error": null,
+      "inserted": [
+        "Q7cl7Gl5a-k",
+        "AsKQxaPY3Gs"
+      ]
+    },
+    {
+      "slug": "sambo-circle-throw",
+      "query": "Sambo Circle Throw technique",
+      "candidates": [
+        {
+          "id": "oJtnsNpvcg8",
+          "title": "サンボの技術　ロシアンタイからの攻撃　投げ技　柔道　柔術",
+          "channel": "sombolabo",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=oJtnsNpvcg8"
+        },
+        {
+          "id": "jv1s7X7hm2o",
+          "title": "LEARNING THE SIDE CIRCLE THROW WITH EUROPEAN CHAMP - STAR TECHNIQUES # 8",
+          "channel": "BattleBeetle",
+          "duration": 67,
+          "url": "https://www.youtube.com/watch?v=jv1s7X7hm2o"
+        },
+        {
+          "id": "HLeXolMun-Q",
+          "title": "サンボ基礎技術講座　チェーリスガラブ（隅返し・帯取り返し）　ロシアンタイから",
+          "channel": "sombolabo",
+          "duration": 218,
+          "url": "https://www.youtube.com/watch?v=HLeXolMun-Q"
+        },
+        {
+          "id": "RyNatOKjYFU",
+          "title": "サンボの技術　スローテンポの巴投げからアキレス絞め（アキレス腱固め）",
+          "channel": "sombolabo",
+          "duration": 46,
+          "url": "https://www.youtube.com/watch?v=RyNatOKjYFU"
+        }
+      ],
+      "ranked_ids": [
+        "jv1s7X7hm2o",
+        "HLeXolMun-Q",
+        "RyNatOKjYFU",
+        "oJtnsNpvcg8"
+      ],
+      "error": null,
+      "inserted": [
+        "jv1s7X7hm2o",
+        "HLeXolMun-Q"
+      ]
+    },
+    {
+      "slug": "sambo-corner-reversal",
+      "query": "Sambo Corner Reversal throw technique",
+      "candidates": [
+        {
+          "id": "gikGQq0pdic",
+          "title": "SUMI GAESHI An In Depth Look at the Corner Reversal Throw",
+          "channel": "welcomematstevescott",
+          "duration": 371,
+          "url": "https://www.youtube.com/watch?v=gikGQq0pdic"
+        },
+        {
+          "id": "GtZqIcwJmCY",
+          "title": "SAMBO BELT LINE SUMI GAESHI",
+          "channel": "welcomematstevescott",
+          "duration": 167,
+          "url": "https://www.youtube.com/watch?v=GtZqIcwJmCY"
+        },
+        {
+          "id": "5Hu9jZzlt2M",
+          "title": "Sacrifice Throw - Takedown Reversal",
+          "channel": "44 fitness and martial arts",
+          "duration": 195,
+          "url": "https://www.youtube.com/watch?v=5Hu9jZzlt2M"
+        },
+        {
+          "id": "HLeXolMun-Q",
+          "title": "サンボ基礎技術講座　チェーリスガラブ（隅返し・帯取り返し）　ロシアンタイから",
+          "channel": "sombolabo",
+          "duration": 218,
+          "url": "https://www.youtube.com/watch?v=HLeXolMun-Q"
+        }
+      ],
+      "ranked_ids": [
+        "gikGQq0pdic",
+        "5Hu9jZzlt2M",
+        "GtZqIcwJmCY",
+        "HLeXolMun-Q"
+      ],
+      "error": null,
+      "inserted": [
+        "gikGQq0pdic",
+        "5Hu9jZzlt2M"
+      ]
+    },
+    {
+      "slug": "sambo-drop-shoulder-throw",
+      "query": "Sambo Drop Shoulder Throw technique",
+      "candidates": [
+        {
+          "id": "8FGDbA4PLpE",
+          "title": "NO GI DROP SHOULDER THROW - BATTLE BEETLE TUTORIAL #19",
+          "channel": "BattleBeetle",
+          "duration": 165,
+          "url": "https://www.youtube.com/watch?v=8FGDbA4PLpE"
+        },
+        {
+          "id": "E3k10Cu3GhI",
+          "title": "Judo for MMA No Gi Drop Seoi Nage (Drop Shoulder Throw) Tutoriall",
+          "channel": "Stuart Tomlinson",
+          "duration": 248,
+          "url": "https://www.youtube.com/watch?v=E3k10Cu3GhI"
+        },
+        {
+          "id": "QF9V7IEgPPE",
+          "title": "Scott Sonnon Sambo: Kneeling Shoulder Throw",
+          "channel": "Scott Sonnon",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=QF9V7IEgPPE"
+        },
+        {
+          "id": "tZX6VBUoTTM",
+          "title": "Sambo. Throw \"windmill\" (fireman's carry). How to execute it correctly.",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 275,
+          "url": "https://www.youtube.com/watch?v=tZX6VBUoTTM"
+        }
+      ],
+      "ranked_ids": [
+        "8FGDbA4PLpE",
+        "E3k10Cu3GhI",
+        "tZX6VBUoTTM",
+        "QF9V7IEgPPE"
+      ],
+      "error": null,
+      "inserted": [
+        "8FGDbA4PLpE",
+        "E3k10Cu3GhI"
+      ]
+    },
+    {
+      "slug": "sambo-firemans-carry",
+      "query": "Sambo Fireman's Carry throw technique",
+      "candidates": [
+        {
+          "id": "tZX6VBUoTTM",
+          "title": "Sambo. Throw \"windmill\" (fireman's carry). How to execute it correctly.",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 275,
+          "url": "https://www.youtube.com/watch?v=tZX6VBUoTTM"
+        },
+        {
+          "id": "71HjDPgZ5oE",
+          "title": "Fireman’s Carry for People Who Suck at It - Judo for BJJ",
+          "channel": "Knight Jiu-Jitsu",
+          "duration": 393,
+          "url": "https://www.youtube.com/watch?v=71HjDPgZ5oE"
+        },
+        {
+          "id": "vnsMfX63-Ug",
+          "title": "Fireman carry in Greco Roman wrestling",
+          "channel": "inderjeet singh wrestling coach faridkot",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=vnsMfX63-Ug"
+        },
+        {
+          "id": "hxSeCw-Ru9k",
+          "title": "Fireman’s Carry - Kata Guruma for No-Gi grappling by Coach Ozzy Dugulubgov",
+          "channel": "Azamat “Ozzy” Dugulubgov ",
+          "duration": 55,
+          "url": "https://www.youtube.com/watch?v=hxSeCw-Ru9k"
+        }
+      ],
+      "ranked_ids": [
+        "tZX6VBUoTTM",
+        "71HjDPgZ5oE",
+        "hxSeCw-Ru9k",
+        "vnsMfX63-Ug"
+      ],
+      "error": null,
+      "inserted": [
+        "tZX6VBUoTTM",
+        "71HjDPgZ5oE"
+      ]
+    },
+    {
+      "slug": "sambo-front-sweep",
+      "query": "Sambo Front Sweep throw technique",
+      "candidates": [
+        {
+          "id": "NDZPDUNnh9k",
+          "title": "How to Footsweep (SAMBO Techniques)",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 441,
+          "url": "https://www.youtube.com/watch?v=NDZPDUNnh9k"
+        },
+        {
+          "id": "lTSPNe2_vYg",
+          "title": "FRONT TRIP SETUP BY COMBAT SAMBO EUROPEAN CHAMPION - STAR TECHNIQUES # 5",
+          "channel": "BattleBeetle",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=lTSPNe2_vYg"
+        },
+        {
+          "id": "CxLgcKvO1Ak",
+          "title": "Sambo Techniques - Sambo Throws for Nogi #3 - Forward Leg Sweep",
+          "channel": "SJJASambo",
+          "duration": 118,
+          "url": "https://www.youtube.com/watch?v=CxLgcKvO1Ak"
+        },
+        {
+          "id": "Q-8S6lI_tJo",
+          "title": "SAMBO: Flying Scissor Takedown",
+          "channel": "Rdojo - A Combat Sports Think Tank",
+          "duration": 11,
+          "url": "https://www.youtube.com/watch?v=Q-8S6lI_tJo"
+        }
+      ],
+      "ranked_ids": [
+        "CxLgcKvO1Ak",
+        "NDZPDUNnh9k",
+        "lTSPNe2_vYg",
+        "Q-8S6lI_tJo"
+      ],
+      "error": null,
+      "inserted": [
+        "CxLgcKvO1Ak",
+        "NDZPDUNnh9k"
+      ]
+    },
+    {
+      "slug": "sambo-hip-throw",
+      "query": "Sambo Hip Throw technique",
+      "candidates": [
+        {
+          "id": "wvWpAxnj0pE",
+          "title": "HOW TO DO A ROLLING HIPLOCK? - Sambo skills - TUTO SAMBO #15",
+          "channel": "Team Sambo Fighter",
+          "duration": 59,
+          "url": "https://www.youtube.com/watch?v=wvWpAxnj0pE"
+        },
+        {
+          "id": "YDKuIhdE6bM",
+          "title": "How to apply hip throw with ease. Two step rule \\ Sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 458,
+          "url": "https://www.youtube.com/watch?v=YDKuIhdE6bM"
+        },
+        {
+          "id": "v0i22pEODkA",
+          "title": "Hip throw, (takedown), fix your mistakes! Two variations, Judo - Sambo!",
+          "channel": "Sambist",
+          "duration": 116,
+          "url": "https://www.youtube.com/watch?v=v0i22pEODkA"
+        },
+        {
+          "id": "bdviQfGhHDA",
+          "title": "What 4 throws should be known by any sambist? \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 229,
+          "url": "https://www.youtube.com/watch?v=bdviQfGhHDA"
+        }
+      ],
+      "ranked_ids": [
+        "YDKuIhdE6bM",
+        "wvWpAxnj0pE",
+        "v0i22pEODkA",
+        "bdviQfGhHDA"
+      ],
+      "error": null,
+      "inserted": [
+        "YDKuIhdE6bM",
+        "wvWpAxnj0pE"
+      ]
+    },
+    {
+      "slug": "sambo-inner-thigh-throw",
+      "query": "Sambo Inner Thigh Throw technique",
+      "candidates": [
+        {
+          "id": "45gQG4SDbHc",
+          "title": "BATTLE BEETLE TUTORIAL #2 - SAMBO INNER THIGH THROW INTO ROLLING KNEEBAR",
+          "channel": "BattleBeetle",
+          "duration": 250,
+          "url": "https://www.youtube.com/watch?v=45gQG4SDbHc"
+        },
+        {
+          "id": "bdviQfGhHDA",
+          "title": "What 4 throws should be known by any sambist? \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 229,
+          "url": "https://www.youtube.com/watch?v=bdviQfGhHDA"
+        },
+        {
+          "id": "HdZ4-p2wwrg",
+          "title": "サンボの投げ技　河津掛け　内股　柔道　柔術　SAMBO JUDO",
+          "channel": "sombolabo",
+          "duration": 27,
+          "url": "https://www.youtube.com/watch?v=HdZ4-p2wwrg"
+        },
+        {
+          "id": "TKInBUpmWm0",
+          "title": "3 Russian Tie Throws (SAMBO Techniques)",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 506,
+          "url": "https://www.youtube.com/watch?v=TKInBUpmWm0"
+        }
+      ],
+      "ranked_ids": [
+        "45gQG4SDbHc",
+        "TKInBUpmWm0",
+        "bdviQfGhHDA",
+        "HdZ4-p2wwrg"
+      ],
+      "error": null,
+      "inserted": [
+        "45gQG4SDbHc",
+        "TKInBUpmWm0"
+      ]
+    },
+    {
+      "slug": "sambo-inside-trip",
+      "query": "Sambo Inside Trip throw technique",
+      "candidates": [
+        {
+          "id": "GdiIDwZcRLE",
+          "title": "10 most common mistakes while applying an inside trip.  How to do it correctly?",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 336,
+          "url": "https://www.youtube.com/watch?v=GdiIDwZcRLE"
+        },
+        {
+          "id": "bdviQfGhHDA",
+          "title": "What 4 throws should be known by any sambist? \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 229,
+          "url": "https://www.youtube.com/watch?v=bdviQfGhHDA"
+        },
+        {
+          "id": "zrUYRPcWJOk",
+          "title": "Back trip as first throw for a beginner sambist. This is a popular throw \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 740,
+          "url": "https://www.youtube.com/watch?v=zrUYRPcWJOk"
+        },
+        {
+          "id": "BCXbUq-sdFU",
+          "title": "Sambo Techniques - Sambo Throws for Nogi #2 - Outside Trip Knee Block",
+          "channel": "SJJASambo",
+          "duration": 128,
+          "url": "https://www.youtube.com/watch?v=BCXbUq-sdFU"
+        }
+      ],
+      "ranked_ids": [
+        "BCXbUq-sdFU",
+        "GdiIDwZcRLE",
+        "zrUYRPcWJOk",
+        "bdviQfGhHDA"
+      ],
+      "error": null,
+      "inserted": [
+        "BCXbUq-sdFU",
+        "GdiIDwZcRLE"
+      ]
+    },
+    {
+      "slug": "sambo-lateral-drop",
+      "query": "Sambo Lateral Drop throw technique",
+      "candidates": [
+        {
+          "id": "0nuu9QYBFfI",
+          "title": "Be Careful with This No Gi Judo Lat Drop!",
+          "channel": "Shintaro Higashi",
+          "duration": 187,
+          "url": "https://www.youtube.com/watch?v=0nuu9QYBFfI"
+        },
+        {
+          "id": "aQgHcRI1HrU",
+          "title": "Why lateral drop is more effective than suplex for Sambo and Judo \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 323,
+          "url": "https://www.youtube.com/watch?v=aQgHcRI1HrU"
+        },
+        {
+          "id": "tLNuUVveRZ8",
+          "title": "How to Make Your Lateral Drop UNSTOPPABLE with Nick Norton",
+          "channel": "Robot Dolphin Jiu-Jitsu ",
+          "duration": 147,
+          "url": "https://www.youtube.com/watch?v=tLNuUVveRZ8"
+        },
+        {
+          "id": "CUtzgLpDRDI",
+          "title": "Throw Lateral drop is more effective than suplex for Sambo and Judo. Sambo academy #sambo #bjj #judo",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 288,
+          "url": "https://www.youtube.com/watch?v=CUtzgLpDRDI"
+        }
+      ],
+      "ranked_ids": [
+        "CUtzgLpDRDI",
+        "aQgHcRI1HrU",
+        "tLNuUVveRZ8",
+        "0nuu9QYBFfI"
+      ],
+      "error": null,
+      "inserted": [
+        "CUtzgLpDRDI",
+        "aQgHcRI1HrU"
+      ]
+    },
+    {
+      "slug": "sambo-outside-trip",
+      "query": "Sambo Outside Trip throw technique",
+      "candidates": [
+        {
+          "id": "BCXbUq-sdFU",
+          "title": "Sambo Techniques - Sambo Throws for Nogi #2 - Outside Trip Knee Block",
+          "channel": "SJJASambo",
+          "duration": 128,
+          "url": "https://www.youtube.com/watch?v=BCXbUq-sdFU"
+        },
+        {
+          "id": "ft2IS-3Xyac",
+          "title": "Fedor Emelianenko - Sambo & Judo Throws, Trips & Takedown In MMA",
+          "channel": "Sonny Brown",
+          "duration": 546,
+          "url": "https://www.youtube.com/watch?v=ft2IS-3Xyac"
+        },
+        {
+          "id": "GdiIDwZcRLE",
+          "title": "10 most common mistakes while applying an inside trip.  How to do it correctly?",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 336,
+          "url": "https://www.youtube.com/watch?v=GdiIDwZcRLE"
+        },
+        {
+          "id": "NDZPDUNnh9k",
+          "title": "How to Footsweep (SAMBO Techniques)",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 441,
+          "url": "https://www.youtube.com/watch?v=NDZPDUNnh9k"
+        }
+      ],
+      "ranked_ids": [
+        "BCXbUq-sdFU",
+        "ft2IS-3Xyac",
+        "NDZPDUNnh9k",
+        "GdiIDwZcRLE"
+      ],
+      "error": null,
+      "inserted": [
+        "BCXbUq-sdFU",
+        "ft2IS-3Xyac"
+      ]
+    },
+    {
+      "slug": "sambo-reverse-firemans-carry",
+      "query": "Sambo Reverse Fireman's Carry throw technique",
+      "candidates": [
+        {
+          "id": "71HjDPgZ5oE",
+          "title": "Fireman’s Carry for People Who Suck at It - Judo for BJJ",
+          "channel": "Knight Jiu-Jitsu",
+          "duration": 393,
+          "url": "https://www.youtube.com/watch?v=71HjDPgZ5oE"
+        },
+        {
+          "id": "-8ZQKbuhVV0",
+          "title": "Inverted Legless Firemans Carry by Vlad Koulikov",
+          "channel": "BJJ Fanatics",
+          "duration": 329,
+          "url": "https://www.youtube.com/watch?v=-8ZQKbuhVV0"
+        },
+        {
+          "id": "NKHFvTu8AYA",
+          "title": "SSS Sambo Throw Drills.",
+          "channel": "FusBoxe Sambo 1 - MMA Gyms",
+          "duration": 12,
+          "url": "https://www.youtube.com/watch?v=NKHFvTu8AYA"
+        },
+        {
+          "id": "ZovViBg1GHg",
+          "title": "Fireman's Carry Takedown in Sambo. \"Windmill\"- \"Mel'nica\"",
+          "channel": "Vadim Kolganov Sport",
+          "duration": 1161,
+          "url": "https://www.youtube.com/watch?v=ZovViBg1GHg"
+        }
+      ],
+      "ranked_ids": [
+        "ZovViBg1GHg",
+        "71HjDPgZ5oE",
+        "-8ZQKbuhVV0",
+        "NKHFvTu8AYA"
+      ],
+      "error": null,
+      "inserted": [
+        "ZovViBg1GHg",
+        "71HjDPgZ5oE"
+      ]
+    },
+    {
+      "slug": "sambo-scissor-throw",
+      "query": "Sambo Scissor Throw technique",
+      "candidates": [
+        {
+          "id": "Q-8S6lI_tJo",
+          "title": "SAMBO: Flying Scissor Takedown",
+          "channel": "Rdojo - A Combat Sports Think Tank",
+          "duration": 11,
+          "url": "https://www.youtube.com/watch?v=Q-8S6lI_tJo"
+        },
+        {
+          "id": "ntmSInGPiNc",
+          "title": "Old Sambo. Scissor (Butterfly) sweep. 3 turnovers. Sambo academy #sambo #bjj #judo #grappling",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 386,
+          "url": "https://www.youtube.com/watch?v=ntmSInGPiNc"
+        },
+        {
+          "id": "tv_qOZp80PQ",
+          "title": "Dynamo Sambo Vadim Kolganov system training record: Scissors Takedown, Seoi-nage",
+          "channel": "黃軍達",
+          "duration": 32,
+          "url": "https://www.youtube.com/watch?v=tv_qOZp80PQ"
+        },
+        {
+          "id": "_Lpm6mAY4yU",
+          "title": "Human Weapon Sambo - Scissor Takedown",
+          "channel": "Jay Wong",
+          "duration": 74,
+          "url": "https://www.youtube.com/watch?v=_Lpm6mAY4yU"
+        }
+      ],
+      "ranked_ids": [
+        "ntmSInGPiNc",
+        "_Lpm6mAY4yU",
+        "Q-8S6lI_tJo",
+        "tv_qOZp80PQ"
+      ],
+      "error": null,
+      "inserted": [
+        "ntmSInGPiNc",
+        "_Lpm6mAY4yU"
+      ]
+    },
+    {
+      "slug": "sambo-shoulder-throw",
+      "query": "Sambo Shoulder Throw technique",
+      "candidates": [
+        {
+          "id": "_GleJ7aW4OU",
+          "title": "Foot sweep the most beautiful throw. How to do it correctly \\ sambo academy",
+          "channel": "IVAN VASYLCHUK. SILA PARTERA",
+          "duration": 280,
+          "url": "https://www.youtube.com/watch?v=_GleJ7aW4OU"
+        },
+        {
+          "id": "fjVtbwNHOH0",
+          "title": "Sambo Advanced Russian Shoulder Throw Variations Tutorial",
+          "channel": "Stuart Tomlinson",
+          "duration": 373,
+          "url": "https://www.youtube.com/watch?v=fjVtbwNHOH0"
+        },
+        {
+          "id": "C_fNPojdV84",
+          "title": "SAMBO SHOULDER KNOT AKA “ARM CANARY”, AKA \"YADVIGA\" - STAR TECHNIQUES # 26",
+          "channel": "BattleBeetle",
+          "duration": 178,
+          "url": "https://www.youtube.com/watch?v=C_fNPojdV84"
+        },
+        {
+          "id": "QF9V7IEgPPE",
+          "title": "Scott Sonnon Sambo: Kneeling Shoulder Throw",
+          "channel": "Scott Sonnon",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=QF9V7IEgPPE"
+        }
+      ],
+      "ranked_ids": [
+        "fjVtbwNHOH0",
+        "C_fNPojdV84",
+        "_GleJ7aW4OU",
+        "QF9V7IEgPPE"
+      ],
+      "error": null,
+      "inserted": [
+        "fjVtbwNHOH0",
+        "C_fNPojdV84"
+      ]
+    },
+    {
+      "slug": "sambo-side-foot-sweep",
+      "query": "Sambo Side Foot Sweep throw technique",
+      "candidates": [
+        {
+          "id": "NDZPDUNnh9k",
+          "title": "How to Footsweep (SAMBO Techniques)",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 441,
+          "url": "https://www.youtube.com/watch?v=NDZPDUNnh9k"
+        },
+        {
+          "id": "ziskUxvn-C8",
+          "title": "5 Judo foot sweeps",
+          "channel": "Shintaro Higashi",
+          "duration": 386,
+          "url": "https://www.youtube.com/watch?v=ziskUxvn-C8"
+        },
+        {
+          "id": "nTCHR1SAvSk",
+          "title": "Sambo   Throws, Sweeps and Takedowns",
+          "channel": "nash man",
+          "duration": 4769,
+          "url": "https://www.youtube.com/watch?v=nTCHR1SAvSk"
+        },
+        {
+          "id": "8Xds3673K0o",
+          "title": "Effortless Foot Sweep For Anyone - Travis Stevens Basic Judo Techniques",
+          "channel": "Travis Stevens",
+          "duration": 132,
+          "url": "https://www.youtube.com/watch?v=8Xds3673K0o"
+        }
+      ],
+      "ranked_ids": [
+        "NDZPDUNnh9k",
+        "8Xds3673K0o",
+        "nTCHR1SAvSk",
+        "ziskUxvn-C8"
+      ],
+      "error": null,
+      "inserted": [
+        "NDZPDUNnh9k",
+        "8Xds3673K0o"
+      ]
+    },
+    {
+      "slug": "sambo-single-leg",
+      "query": "Sambo Single Leg throw technique",
+      "candidates": [
+        {
+          "id": "gsKyhKH0Zo4",
+          "title": "SAMBO LEG LIFT THROW AS A COUNTER TO LEG LACE - BATTLE BEETLE TUTORIAL # 26",
+          "channel": "BattleBeetle",
+          "duration": 149,
+          "url": "https://www.youtube.com/watch?v=gsKyhKH0Zo4"
+        },
+        {
+          "id": "2UzRF9Ig0R0",
+          "title": "Single Leg Back Throw, Side Pin Escape, and Forward Roll",
+          "channel": "Spartan Sambo",
+          "duration": 226,
+          "url": "https://www.youtube.com/watch?v=2UzRF9Ig0R0"
+        },
+        {
+          "id": "45gQG4SDbHc",
+          "title": "BATTLE BEETLE TUTORIAL #2 - SAMBO INNER THIGH THROW INTO ROLLING KNEEBAR",
+          "channel": "BattleBeetle",
+          "duration": 250,
+          "url": "https://www.youtube.com/watch?v=45gQG4SDbHc"
+        },
+        {
+          "id": "erY6RrRiL74",
+          "title": "SAMBO OVER THE HEAD THROW  AS A COUNTER TO  SINGLE LEG  - BATTLE BEETLE TUTORIAL # 29",
+          "channel": "BattleBeetle",
+          "duration": 250,
+          "url": "https://www.youtube.com/watch?v=erY6RrRiL74"
+        }
+      ],
+      "ranked_ids": [
+        "erY6RrRiL74",
+        "gsKyhKH0Zo4",
+        "45gQG4SDbHc",
+        "2UzRF9Ig0R0"
+      ],
+      "error": null,
+      "inserted": [
+        "erY6RrRiL74",
+        "gsKyhKH0Zo4"
+      ]
+    },
+    {
+      "slug": "sambo-sleeve-shoulder-throw",
+      "query": "Sambo Sleeve Shoulder Throw technique",
+      "candidates": [
+        {
+          "id": "_24_9yLDxjw",
+          "title": "Sode Osoto - Double Sleeve Osoto Tutorial",
+          "channel": "Taylor Weber",
+          "duration": 239,
+          "url": "https://www.youtube.com/watch?v=_24_9yLDxjw"
+        },
+        {
+          "id": "e97zG32Pc9M",
+          "title": "Over The Back Throw (Spina) With Two Sleeves",
+          "channel": "Sambo Fusion",
+          "duration": 164,
+          "url": "https://www.youtube.com/watch?v=e97zG32Pc9M"
+        },
+        {
+          "id": "zhfpp6YxdFQ",
+          "title": "サンボ 両袖逆肩車（初公開）　SAMBO Самбо",
+          "channel": "realsambist",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=zhfpp6YxdFQ"
+        },
+        {
+          "id": "HiFNpleeWSs",
+          "title": "サンボの投げ技　両袖の腰投げ（袖釣り込み腰）と逆足のパトファト（内股）",
+          "channel": "sombolabo",
+          "duration": 107,
+          "url": "https://www.youtube.com/watch?v=HiFNpleeWSs"
+        }
+      ],
+      "ranked_ids": [
+        "_24_9yLDxjw",
+        "e97zG32Pc9M",
+        "zhfpp6YxdFQ",
+        "HiFNpleeWSs"
+      ],
+      "error": null,
+      "inserted": [
+        "_24_9yLDxjw",
+        "e97zG32Pc9M"
+      ]
+    },
+    {
+      "slug": "sambo-sweeping-hip-throw",
+      "query": "Sambo Sweeping Hip Throw technique",
+      "candidates": [
+        {
+          "id": "wwD7ZQ6eq6Y",
+          "title": "Hip Throw and High Four Turnover",
+          "channel": "Spartan Sambo",
+          "duration": 255,
+          "url": "https://www.youtube.com/watch?v=wwD7ZQ6eq6Y"
+        },
+        {
+          "id": "9tdGpAUtJJg",
+          "title": "Sambo Techniques - Throw combinations #1 Hip Throw.wmv",
+          "channel": "SJJASambo",
+          "duration": 205,
+          "url": "https://www.youtube.com/watch?v=9tdGpAUtJJg"
+        },
+        {
+          "id": "Ta1dnepKmOc",
+          "title": "Sweeping hip throw in the clinch 🥊 掃腰 搏擊運用 🥊",
+          "channel": "伍簣立 Sam Ng kwai lap",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=Ta1dnepKmOc"
+        },
+        {
+          "id": "GZ3ox0OAExE",
+          "title": "Hip throw counter drill",
+          "channel": "mikasapolo6",
+          "duration": 10,
+          "url": "https://www.youtube.com/watch?v=GZ3ox0OAExE"
+        }
+      ],
+      "ranked_ids": [
+        "9tdGpAUtJJg",
+        "wwD7ZQ6eq6Y",
+        "Ta1dnepKmOc",
+        "GZ3ox0OAExE"
+      ],
+      "error": null,
+      "inserted": [
+        "9tdGpAUtJJg",
+        "wwD7ZQ6eq6Y"
+      ]
+    },
+    {
+      "slug": "sambo-valley-drop",
+      "query": "Sambo Valley Drop throw technique",
+      "candidates": [
+        {
+          "id": "C0qOdtStesg",
+          "title": "TANI OTOSHI (VALLEY DROP THROW) USING 2 ON 1 ARM GRIP",
+          "channel": "welcomematstevescott",
+          "duration": 263,
+          "url": "https://www.youtube.com/watch?v=C0qOdtStesg"
+        },
+        {
+          "id": "iWZEsuXk-OU",
+          "title": "Mastering Tani-Otoshi (fall into the valley) in 7 technical applications (+ 4 educational exercises)",
+          "channel": "Dojo System",
+          "duration": 1080,
+          "url": "https://www.youtube.com/watch?v=iWZEsuXk-OU"
+        },
+        {
+          "id": "OUox9cexp4M",
+          "title": "Sambo - Tai otoshi",
+          "channel": "Tina Takahashi Martial Art and Fitness",
+          "duration": 64,
+          "url": "https://www.youtube.com/watch?v=OUox9cexp4M"
+        },
+        {
+          "id": "-Y-_tNt1LwY",
+          "title": "Judo - Sambo no gi throw, Tai Otoshi combination.",
+          "channel": "Sambist",
+          "duration": 74,
+          "url": "https://www.youtube.com/watch?v=-Y-_tNt1LwY"
+        }
+      ],
+      "ranked_ids": [
+        "C0qOdtStesg",
+        "-Y-_tNt1LwY",
+        "iWZEsuXk-OU",
+        "OUox9cexp4M"
+      ],
+      "error": null,
+      "inserted": [
+        "C0qOdtStesg",
+        "-Y-_tNt1LwY"
+      ]
+    },
+    {
+      "slug": "wrestling-ankle-pick",
+      "query": "Wrestling Ankle Pick takedown technique",
+      "candidates": [
+        {
+          "id": "IRaDpsPVVXY",
+          "title": "The World FAMOUS Ankle Pick TAKEDOWN!!",
+          "channel": "",
+          "duration": 483,
+          "url": "https://www.youtube.com/watch?v=IRaDpsPVVXY"
+        },
+        {
+          "id": "scSz133WGyA",
+          "title": "The ANKLE PICK Explained | Easy BJJ Takedowns for all levels",
+          "channel": "",
+          "duration": 494,
+          "url": "https://www.youtube.com/watch?v=scSz133WGyA"
+        },
+        {
+          "id": "194gqX41S0Q",
+          "title": "David Taylor Technique: Outside Step Outside Reach Ankle Pick",
+          "channel": "",
+          "duration": 196,
+          "url": "https://www.youtube.com/watch?v=194gqX41S0Q"
+        },
+        {
+          "id": "HNB0rXMTFow",
+          "title": "How to counter an ankle pick",
+          "channel": "",
+          "duration": 18,
+          "url": "https://www.youtube.com/watch?v=HNB0rXMTFow"
+        }
+      ],
+      "ranked_ids": [
+        "194gqX41S0Q",
+        "IRaDpsPVVXY",
+        "scSz133WGyA",
+        "HNB0rXMTFow"
+      ],
+      "error": null,
+      "inserted": [
+        "194gqX41S0Q",
+        "IRaDpsPVVXY"
+      ]
+    },
+    {
+      "slug": "wrestling-arm-drag",
+      "query": "Wrestling Arm Drag takedown technique",
+      "candidates": [
+        {
+          "id": "MIT6QXzTPGA",
+          "title": "The Arm Drag | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 1072,
+          "url": "https://www.youtube.com/watch?v=MIT6QXzTPGA"
+        },
+        {
+          "id": "VQYSuO61VsA",
+          "title": "Arm Drag to Single Leg Snag - Cary Kolat Wrestling Moves",
+          "channel": "Cary Kolat",
+          "duration": 44,
+          "url": "https://www.youtube.com/watch?v=VQYSuO61VsA"
+        },
+        {
+          "id": "r5D5FBq0IBA",
+          "title": "5 arm drags for Bjj and wrestling",
+          "channel": "Shintaro Higashi",
+          "duration": 304,
+          "url": "https://www.youtube.com/watch?v=r5D5FBq0IBA"
+        },
+        {
+          "id": "f6o0MecKxOU",
+          "title": "The Dagestani Drag. For those who hate to shoot.",
+          "channel": "Wrestling University - Takedowns for Jiu Jitsu",
+          "duration": 84,
+          "url": "https://www.youtube.com/watch?v=f6o0MecKxOU"
+        }
+      ],
+      "ranked_ids": [
+        "MIT6QXzTPGA",
+        "r5D5FBq0IBA",
+        "f6o0MecKxOU",
+        "VQYSuO61VsA"
+      ],
+      "error": null,
+      "inserted": [
+        "MIT6QXzTPGA",
+        "r5D5FBq0IBA"
+      ]
+    },
+    {
+      "slug": "wrestling-bear-hug",
+      "query": "Wrestling Bear Hug takedown technique",
+      "candidates": [
+        {
+          "id": "S__Aof7etYw",
+          "title": "Bear Hug Takedown (With Multiple Finishing Details)",
+          "channel": "Joe Scioli",
+          "duration": 162,
+          "url": "https://www.youtube.com/watch?v=S__Aof7etYw"
+        },
+        {
+          "id": "K8odU-naveA",
+          "title": "Wrestling Moves KOLAT.COM High Duck to Bear Hug",
+          "channel": "Cary Kolat",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=K8odU-naveA"
+        },
+        {
+          "id": "-Z0kanqsihE",
+          "title": "Easy, Effective, Street Tested, BEAR HUG TAKEDOWN.",
+          "channel": "52 Blocks Federation",
+          "duration": 207,
+          "url": "https://www.youtube.com/watch?v=-Z0kanqsihE"
+        },
+        {
+          "id": "EUAPf7Q5JwY",
+          "title": "Pat Smith Bear Hug Finish from a Single Leg Attack | JROB Technique Sessions",
+          "channel": "JROB Intensive Wrestling Camps",
+          "duration": 84,
+          "url": "https://www.youtube.com/watch?v=EUAPf7Q5JwY"
+        }
+      ],
+      "ranked_ids": [
+        "EUAPf7Q5JwY",
+        "S__Aof7etYw",
+        "K8odU-naveA",
+        "-Z0kanqsihE"
+      ],
+      "error": null,
+      "inserted": [
+        "EUAPf7Q5JwY",
+        "S__Aof7etYw"
+      ]
+    },
+    {
+      "slug": "wrestling-blast-double",
+      "query": "Wrestling Blast Double takedown technique",
+      "candidates": [
+        {
+          "id": "bvPUSWbczSw",
+          "title": "Jordan Burroughs Blast Double Breakdown",
+          "channel": "",
+          "duration": 312,
+          "url": "https://www.youtube.com/watch?v=bvPUSWbczSw"
+        },
+        {
+          "id": "9K_Tt1CDjAU",
+          "title": "TMG Clips #157 - The Basic Blast Double",
+          "channel": "",
+          "duration": 151,
+          "url": "https://www.youtube.com/watch?v=9K_Tt1CDjAU"
+        },
+        {
+          "id": "zCnpgIXvZvw",
+          "title": "Arm Drag to a Blast Double: Wrestling Technique with Cary Kolat | RUDIS",
+          "channel": "",
+          "duration": 47,
+          "url": "https://www.youtube.com/watch?v=zCnpgIXvZvw"
+        },
+        {
+          "id": "HYhDDTHhfLA",
+          "title": "10 Double Leg Setups That Will BLAST Through Anyone",
+          "channel": "",
+          "duration": 698,
+          "url": "https://www.youtube.com/watch?v=HYhDDTHhfLA"
+        }
+      ],
+      "ranked_ids": [
+        "zCnpgIXvZvw",
+        "bvPUSWbczSw",
+        "9K_Tt1CDjAU",
+        "HYhDDTHhfLA"
+      ],
+      "error": null,
+      "inserted": [
+        "zCnpgIXvZvw",
+        "bvPUSWbczSw"
+      ]
+    },
+    {
+      "slug": "wrestling-cutback",
+      "query": "Wrestling Cutback takedown technique",
+      "candidates": [
+        {
+          "id": "IPYL9lXaoCo",
+          "title": "Cut Back Wrestling Technique by Andrew Howe",
+          "channel": "FANATIC WRESTLING",
+          "duration": 146,
+          "url": "https://www.youtube.com/watch?v=IPYL9lXaoCo"
+        },
+        {
+          "id": "kFF5FbNmjnY",
+          "title": "Finishing Cutback on Single Legs",
+          "channel": "Wrestling Rabbit Hole",
+          "duration": 450,
+          "url": "https://www.youtube.com/watch?v=kFF5FbNmjnY"
+        },
+        {
+          "id": "19MXbf0YmGE",
+          "title": "Single leg cutback!",
+          "channel": "Askren Wrestling Academy",
+          "duration": 80,
+          "url": "https://www.youtube.com/watch?v=19MXbf0YmGE"
+        },
+        {
+          "id": "QeHfXTFvw6w",
+          "title": "Cutback Knee Pull Single Leg Finish - The School of Wrestling Technique",
+          "channel": "The School of Wrestling",
+          "duration": 73,
+          "url": "https://www.youtube.com/watch?v=QeHfXTFvw6w"
+        }
+      ],
+      "ranked_ids": [
+        "QeHfXTFvw6w",
+        "IPYL9lXaoCo",
+        "kFF5FbNmjnY",
+        "19MXbf0YmGE"
+      ],
+      "error": null,
+      "inserted": [
+        "QeHfXTFvw6w",
+        "IPYL9lXaoCo"
+      ]
+    },
+    {
+      "slug": "wrestling-duck-under",
+      "query": "Wrestling Duck Under takedown technique",
+      "candidates": [
+        {
+          "id": "YG_TGrljpM4",
+          "title": "Duck Under Basics - Cary Kolat Wrestling Moves",
+          "channel": "Cary Kolat",
+          "duration": 52,
+          "url": "https://www.youtube.com/watch?v=YG_TGrljpM4"
+        },
+        {
+          "id": "f-j5vbsHwm4",
+          "title": "How the Best Wrestlers Hit Duck Unders | Duck Unders for Wrestling & BJJ",
+          "channel": "Systematic Wrestling",
+          "duration": 258,
+          "url": "https://www.youtube.com/watch?v=f-j5vbsHwm4"
+        },
+        {
+          "id": "AgHmuB9ortk",
+          "title": "Duck Under | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 1989,
+          "url": "https://www.youtube.com/watch?v=AgHmuB9ortk"
+        },
+        {
+          "id": "BRXaBhuJLsE",
+          "title": "Master THIS Duck Under Takedown to Score More In BJJ",
+          "channel": "Brandon Reed BJJ",
+          "duration": 347,
+          "url": "https://www.youtube.com/watch?v=BRXaBhuJLsE"
+        }
+      ],
+      "ranked_ids": [
+        "YG_TGrljpM4",
+        "f-j5vbsHwm4",
+        "AgHmuB9ortk",
+        "BRXaBhuJLsE"
+      ],
+      "error": null,
+      "inserted": [
+        "YG_TGrljpM4",
+        "f-j5vbsHwm4"
+      ]
+    },
+    {
+      "slug": "wrestling-far-ankle-pick",
+      "query": "Wrestling Far Ankle Pick takedown technique",
+      "candidates": [
+        {
+          "id": "IRaDpsPVVXY",
+          "title": "The World FAMOUS Ankle Pick TAKEDOWN!!",
+          "channel": "",
+          "duration": 483,
+          "url": "https://www.youtube.com/watch?v=IRaDpsPVVXY"
+        },
+        {
+          "id": "194gqX41S0Q",
+          "title": "David Taylor Technique: Outside Step Outside Reach Ankle Pick",
+          "channel": "",
+          "duration": 196,
+          "url": "https://www.youtube.com/watch?v=194gqX41S0Q"
+        },
+        {
+          "id": "RN5C2_bqWxQ",
+          "title": "2 on 1 Far Ankle Pick - Cary Kolat Wrestling Moves",
+          "channel": "",
+          "duration": 56,
+          "url": "https://www.youtube.com/watch?v=RN5C2_bqWxQ"
+        },
+        {
+          "id": "FfCZQXZ6eqY",
+          "title": "Ankle Pick from Collar Tie",
+          "channel": "",
+          "duration": 53,
+          "url": "https://www.youtube.com/watch?v=FfCZQXZ6eqY"
+        }
+      ],
+      "ranked_ids": [
+        "194gqX41S0Q",
+        "IRaDpsPVVXY",
+        "RN5C2_bqWxQ",
+        "FfCZQXZ6eqY"
+      ],
+      "error": null,
+      "inserted": [
+        "194gqX41S0Q",
+        "IRaDpsPVVXY"
+      ]
+    },
+    {
+      "slug": "wrestling-front-headlock-go-behind",
+      "query": "Wrestling Front Headlock Go-Behind takedown technique",
+      "candidates": [
+        {
+          "id": "9QCJFDsDQmk",
+          "title": "Front Headlock Snap Down To Spin Behind",
+          "channel": "Procel Brazilian Jiu-Jitsu",
+          "duration": 66,
+          "url": "https://www.youtube.com/watch?v=9QCJFDsDQmk"
+        },
+        {
+          "id": "ZviCDgHW9VM",
+          "title": "Top 5 Wrestling Moves *FRONT HEADLOCK*",
+          "channel": "Cayden Henschel",
+          "duration": 352,
+          "url": "https://www.youtube.com/watch?v=ZviCDgHW9VM"
+        },
+        {
+          "id": "W2WpiUZI7bI",
+          "title": "Beginner’s Guide to the Front Headlock for Wrestling  | Wrestling Fundamentals: Front Headlock",
+          "channel": "Systematic Wrestling",
+          "duration": 300,
+          "url": "https://www.youtube.com/watch?v=W2WpiUZI7bI"
+        },
+        {
+          "id": "7bucFLPj55k",
+          "title": "Secret Front Headlock Technique",
+          "channel": "Iron Faith Wrestling",
+          "duration": 162,
+          "url": "https://www.youtube.com/watch?v=7bucFLPj55k"
+        }
+      ],
+      "ranked_ids": [
+        "7bucFLPj55k",
+        "9QCJFDsDQmk",
+        "ZviCDgHW9VM",
+        "W2WpiUZI7bI"
+      ],
+      "error": null,
+      "inserted": [
+        "7bucFLPj55k",
+        "9QCJFDsDQmk"
+      ]
+    },
+    {
+      "slug": "wrestling-headlock-throw",
+      "query": "Wrestling Headlock Throw takedown technique",
+      "candidates": [
+        {
+          "id": "0MRi94zwJq8",
+          "title": "A Complete Throwing System | From a Greco-Roman Wrestling National Champion",
+          "channel": "Wrestling University - Takedowns for Jiu Jitsu",
+          "duration": 289,
+          "url": "https://www.youtube.com/watch?v=0MRi94zwJq8"
+        },
+        {
+          "id": "v7N6Z27vf1U",
+          "title": "Headlock Throw Wrestling Move by Katelyn Jarrell",
+          "channel": "FANATIC WRESTLING",
+          "duration": 118,
+          "url": "https://www.youtube.com/watch?v=v7N6Z27vf1U"
+        },
+        {
+          "id": "FObdOFxAQvc",
+          "title": "Front Headlock Takedown With Trip/Sweep",
+          "channel": "HeadHunterHiggins",
+          "duration": 66,
+          "url": "https://www.youtube.com/watch?v=FObdOFxAQvc"
+        },
+        {
+          "id": "3IH6yUY1OHk",
+          "title": "100 Takedowns In 5 Minutes",
+          "channel": "Iron Faith Wrestling",
+          "duration": 292,
+          "url": "https://www.youtube.com/watch?v=3IH6yUY1OHk"
+        }
+      ],
+      "ranked_ids": [
+        "0MRi94zwJq8",
+        "v7N6Z27vf1U",
+        "FObdOFxAQvc",
+        "3IH6yUY1OHk"
+      ],
+      "error": null,
+      "inserted": [
+        "0MRi94zwJq8",
+        "v7N6Z27vf1U"
+      ]
+    },
+    {
+      "slug": "wrestling-high-crotch",
+      "query": "Wrestling High Crotch takedown technique",
+      "candidates": [
+        {
+          "id": "Mz9Ze-OVvO8",
+          "title": "How to Shoot a High Crotch (Step-by-Step) | Wrestling Fundamentals: Techniques for Beginners",
+          "channel": "Systematic Wrestling",
+          "duration": 347,
+          "url": "https://www.youtube.com/watch?v=Mz9Ze-OVvO8"
+        },
+        {
+          "id": "u-DYRQ7uBI8",
+          "title": "Takedown (High Crotch)",
+          "channel": "Jarrod Goode",
+          "duration": 99,
+          "url": "https://www.youtube.com/watch?v=u-DYRQ7uBI8"
+        },
+        {
+          "id": "HhOh7ltiTlU",
+          "title": "High Crotch Take Down Basics",
+          "channel": "Iron Faith Wrestling",
+          "duration": 60,
+          "url": "https://www.youtube.com/watch?v=HhOh7ltiTlU"
+        },
+        {
+          "id": "RFadvGJq0nM",
+          "title": "High Crotch Lift to Dump Finish KOLAT.COM Wrestling Takedowns Techniques Instruction",
+          "channel": "Cary Kolat",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=RFadvGJq0nM"
+        }
+      ],
+      "ranked_ids": [
+        "Mz9Ze-OVvO8",
+        "RFadvGJq0nM",
+        "u-DYRQ7uBI8",
+        "HhOh7ltiTlU"
+      ],
+      "error": null,
+      "inserted": [
+        "Mz9Ze-OVvO8",
+        "RFadvGJq0nM"
+      ]
+    },
+    {
+      "slug": "wrestling-inside-trip",
+      "query": "Wrestling Inside Trip takedown technique",
+      "candidates": [
+        {
+          "id": "mgimNTnKY8k",
+          "title": "Outside Trip Takedown",
+          "channel": "NATURAL LAW",
+          "duration": 25,
+          "url": "https://www.youtube.com/watch?v=mgimNTnKY8k"
+        },
+        {
+          "id": "XlGVUgX7O68",
+          "title": "GABLE STEVESON -  Inside Trip",
+          "channel": "FANATIC WRESTLING",
+          "duration": 161,
+          "url": "https://www.youtube.com/watch?v=XlGVUgX7O68"
+        },
+        {
+          "id": "XrXBwDEtiC0",
+          "title": "Inside Trip Series - (Warning - Advanced Wrestling Takedown Technique)",
+          "channel": "Coach Lang",
+          "duration": 53,
+          "url": "https://www.youtube.com/watch?v=XrXBwDEtiC0"
+        },
+        {
+          "id": "bv_vcgIsX20",
+          "title": "FOOT SWEEPS & TRIPS | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 1851,
+          "url": "https://www.youtube.com/watch?v=bv_vcgIsX20"
+        }
+      ],
+      "ranked_ids": [
+        "XrXBwDEtiC0",
+        "XlGVUgX7O68",
+        "bv_vcgIsX20",
+        "mgimNTnKY8k"
+      ],
+      "error": null,
+      "inserted": [
+        "XrXBwDEtiC0",
+        "XlGVUgX7O68"
+      ]
+    },
+    {
+      "slug": "wrestling-knee-block",
+      "query": "Wrestling Knee Block takedown technique",
+      "candidates": [
+        {
+          "id": "sdyyLp1ewOA",
+          "title": "Explosive Knee Block Off the Wall Takedown (MMA Wrestling Hybrid Technique)",
+          "channel": "Joe Scioli",
+          "duration": 94,
+          "url": "https://www.youtube.com/watch?v=sdyyLp1ewOA"
+        },
+        {
+          "id": "rW7vvwWsufQ",
+          "title": "Anti-Wrestling Series | #3 - Intercepting Knees",
+          "channel": "MMA Reflections",
+          "duration": 326,
+          "url": "https://www.youtube.com/watch?v=rW7vvwWsufQ"
+        },
+        {
+          "id": "dhZgpDHCARw",
+          "title": "How to Do a Double Leg Takedown for MMA & BJJ",
+          "channel": "Gavin Boardman - Predators MMA and BJJ Manchester",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=dhZgpDHCARw"
+        },
+        {
+          "id": "RgFwY9poHgg",
+          "title": "How To Defend Takedowns Without Sprawling",
+          "channel": "Stay Safe Martial Arts",
+          "duration": 323,
+          "url": "https://www.youtube.com/watch?v=RgFwY9poHgg"
+        }
+      ],
+      "ranked_ids": [
+        "sdyyLp1ewOA",
+        "rW7vvwWsufQ",
+        "RgFwY9poHgg",
+        "dhZgpDHCARw"
+      ],
+      "error": null,
+      "inserted": [
+        "sdyyLp1ewOA",
+        "rW7vvwWsufQ"
+      ]
+    },
+    {
+      "slug": "wrestling-knee-tap",
+      "query": "Wrestling Knee Tap takedown technique",
+      "candidates": [
+        {
+          "id": "phKg556osOY",
+          "title": "Knee Tap by Michael Pixley",
+          "channel": "BJJ Fanatics",
+          "duration": 90,
+          "url": "https://www.youtube.com/watch?v=phKg556osOY"
+        },
+        {
+          "id": "NlXvLXHkmD4",
+          "title": "Knee Tap Under and Overhand Takedown",
+          "channel": "MOSS MMA",
+          "duration": 122,
+          "url": "https://www.youtube.com/watch?v=NlXvLXHkmD4"
+        },
+        {
+          "id": "dhZgpDHCARw",
+          "title": "How to Do a Double Leg Takedown for MMA & BJJ",
+          "channel": "Gavin Boardman - Predators MMA and BJJ Manchester",
+          "duration": 15,
+          "url": "https://www.youtube.com/watch?v=dhZgpDHCARw"
+        },
+        {
+          "id": "AaImfGwY6vQ",
+          "title": "Underhook Knee Tap by Jacob Kasper",
+          "channel": "FANATIC WRESTLING",
+          "duration": 539,
+          "url": "https://www.youtube.com/watch?v=AaImfGwY6vQ"
+        }
+      ],
+      "ranked_ids": [
+        "NlXvLXHkmD4",
+        "phKg556osOY",
+        "dhZgpDHCARw",
+        "AaImfGwY6vQ"
+      ],
+      "error": null,
+      "inserted": [
+        "NlXvLXHkmD4",
+        "phKg556osOY"
+      ]
+    },
+    {
+      "slug": "wrestling-lateral-drop",
+      "query": "Wrestling Lateral Drop takedown technique",
+      "candidates": [
+        {
+          "id": "0nuu9QYBFfI",
+          "title": "Be Careful with This No Gi Judo Lat Drop!",
+          "channel": "",
+          "duration": 187,
+          "url": "https://www.youtube.com/watch?v=0nuu9QYBFfI"
+        },
+        {
+          "id": "ShZ5tqtlSlI",
+          "title": "The ONLY Upper Body Throw You Need: LATERAL DROP",
+          "channel": "",
+          "duration": 810,
+          "url": "https://www.youtube.com/watch?v=ShZ5tqtlSlI"
+        },
+        {
+          "id": "tLNuUVveRZ8",
+          "title": "How to Make Your Lateral Drop UNSTOPPABLE with Nick Norton",
+          "channel": "",
+          "duration": 147,
+          "url": "https://www.youtube.com/watch?v=tLNuUVveRZ8"
+        },
+        {
+          "id": "UVHuo2TnuXg",
+          "title": "Lat Drop | Must Know Throw",
+          "channel": "",
+          "duration": 224,
+          "url": "https://www.youtube.com/watch?v=UVHuo2TnuXg"
+        }
+      ],
+      "ranked_ids": [
+        "tLNuUVveRZ8",
+        "ShZ5tqtlSlI",
+        "0nuu9QYBFfI",
+        "UVHuo2TnuXg"
+      ],
+      "error": null,
+      "inserted": [
+        "tLNuUVveRZ8",
+        "ShZ5tqtlSlI"
+      ]
+    },
+    {
+      "slug": "wrestling-low-single",
+      "query": "Wrestling Low Single takedown technique",
+      "candidates": [
+        {
+          "id": "aFbdUiJhRV0",
+          "title": "Brock Hardy Low Single Leg Attacks | Technique Tuesday",
+          "channel": "FloWrestling",
+          "duration": 427,
+          "url": "https://www.youtube.com/watch?v=aFbdUiJhRV0"
+        },
+        {
+          "id": "U533ArBT5tw",
+          "title": "Low Single | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 2152,
+          "url": "https://www.youtube.com/watch?v=U533ArBT5tw"
+        },
+        {
+          "id": "Vm6Sl-wxYcU",
+          "title": "Single leg to body lock takedown Khabib",
+          "channel": "Fight Vids",
+          "duration": 71,
+          "url": "https://www.youtube.com/watch?v=Vm6Sl-wxYcU"
+        },
+        {
+          "id": "2bEGb61bGpg",
+          "title": "Finishing The Low Single Takedown by John Smith",
+          "channel": "FANATIC WRESTLING",
+          "duration": 645,
+          "url": "https://www.youtube.com/watch?v=2bEGb61bGpg"
+        }
+      ],
+      "ranked_ids": [
+        "aFbdUiJhRV0",
+        "U533ArBT5tw",
+        "Vm6Sl-wxYcU",
+        "2bEGb61bGpg"
+      ],
+      "error": null,
+      "inserted": [
+        "aFbdUiJhRV0",
+        "aFbdUiJhRV0"
+      ],
+      "swaps": [
+        {
+          "removed": "U533ArBT5tw",
+          "added": "aFbdUiJhRV0",
+          "reason": "35-minute lecture replaced"
+        }
+      ]
+    },
+    {
+      "slug": "wrestling-outside-trip",
+      "query": "Wrestling Outside Trip takedown technique",
+      "candidates": [
+        {
+          "id": "mZN9sJhD0I4",
+          "title": "Outside Trip Arm Throw from 2 on 1 - Cary Kolat Wrestling Moves",
+          "channel": "Cary Kolat",
+          "duration": 62,
+          "url": "https://www.youtube.com/watch?v=mZN9sJhD0I4"
+        },
+        {
+          "id": "mgimNTnKY8k",
+          "title": "Outside Trip Takedown",
+          "channel": "NATURAL LAW",
+          "duration": 25,
+          "url": "https://www.youtube.com/watch?v=mgimNTnKY8k"
+        },
+        {
+          "id": "6d88WUp3ed8",
+          "title": "Learn Why Not to Outside Trip in 60 Seconds | Wrestling Moves",
+          "channel": "The Wrestling Coach",
+          "duration": 63,
+          "url": "https://www.youtube.com/watch?v=6d88WUp3ed8"
+        },
+        {
+          "id": "bv_vcgIsX20",
+          "title": "FOOT SWEEPS & TRIPS | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 1851,
+          "url": "https://www.youtube.com/watch?v=bv_vcgIsX20"
+        }
+      ],
+      "ranked_ids": [
+        "mZN9sJhD0I4",
+        "6d88WUp3ed8",
+        "mgimNTnKY8k",
+        "bv_vcgIsX20"
+      ],
+      "error": null,
+      "inserted": [
+        "mZN9sJhD0I4",
+        "6d88WUp3ed8"
+      ]
+    },
+    {
+      "slug": "wrestling-russian-tie",
+      "query": "Wrestling Russian Tie takedown technique",
+      "candidates": [
+        {
+          "id": "1PgqVMmy6Ww",
+          "title": "5 Attacks Off the Russian Tie",
+          "channel": "Shintaro Higashi",
+          "duration": 166,
+          "url": "https://www.youtube.com/watch?v=1PgqVMmy6Ww"
+        },
+        {
+          "id": "TKInBUpmWm0",
+          "title": "3 Russian Tie Throws (SAMBO Techniques)",
+          "channel": "Jeff Chan MMAShredded ",
+          "duration": 506,
+          "url": "https://www.youtube.com/watch?v=TKInBUpmWm0"
+        },
+        {
+          "id": "krMuiccy_dQ",
+          "title": "Islam Makhachev's Beautiful Russian Armtie Snapdown",
+          "channel": "Mixed Martial Arts Content",
+          "duration": 43,
+          "url": "https://www.youtube.com/watch?v=krMuiccy_dQ"
+        },
+        {
+          "id": "nbpma7aVE7M",
+          "title": "Russian Tie | Wrestling Moves",
+          "channel": "Iron Faith Wrestling",
+          "duration": 3421,
+          "url": "https://www.youtube.com/watch?v=nbpma7aVE7M"
+        }
+      ],
+      "ranked_ids": [
+        "TKInBUpmWm0",
+        "nbpma7aVE7M",
+        "1PgqVMmy6Ww",
+        "krMuiccy_dQ"
+      ],
+      "error": null,
+      "inserted": [
+        "TKInBUpmWm0",
+        "9Mf-8sa-yGU"
+      ],
+      "swaps": [
+        {
+          "removed": "nbpma7aVE7M",
+          "added": "9Mf-8sa-yGU",
+          "reason": "57-minute lecture replaced"
+        }
+      ]
+    },
+    {
+      "slug": "wrestling-sweep-single",
+      "query": "Wrestling Sweep Single takedown technique",
+      "candidates": [
+        {
+          "id": "uORanSvGpAE",
+          "title": "Sweep Single Takedown - Cary Kolat Wrestling Moves",
+          "channel": "Cary Kolat",
+          "duration": 298,
+          "url": "https://www.youtube.com/watch?v=uORanSvGpAE"
+        },
+        {
+          "id": "Fkj9X-bwZx4",
+          "title": "Sweep Single Penetration Step - Cary Kolat Wrestling Moves",
+          "channel": "Cary Kolat",
+          "duration": 51,
+          "url": "https://www.youtube.com/watch?v=Fkj9X-bwZx4"
+        },
+        {
+          "id": "YBG9LkoAMoo",
+          "title": "Takedown (Sweep Single)",
+          "channel": "Jarrod Goode",
+          "duration": 87,
+          "url": "https://www.youtube.com/watch?v=YBG9LkoAMoo"
+        },
+        {
+          "id": "xMIEchGZQo8",
+          "title": "Cary Kolat | Sweep Single | Wrestling Technique",
+          "channel": "RUDIS",
+          "duration": 529,
+          "url": "https://www.youtube.com/watch?v=xMIEchGZQo8"
+        }
+      ],
+      "ranked_ids": [
+        "xMIEchGZQo8",
+        "uORanSvGpAE",
+        "Fkj9X-bwZx4",
+        "YBG9LkoAMoo"
+      ],
+      "error": null,
+      "inserted": [
+        "xMIEchGZQo8",
+        "uORanSvGpAE"
+      ]
+    },
+    {
+      "slug": "wrestling-underhook-throw-by",
+      "query": "Wrestling Underhook Throw By takedown technique",
+      "candidates": [
+        {
+          "id": "tr2hX0QIV4w",
+          "title": "Chance Marsteller’s Underhooks | Technique Tuesday",
+          "channel": "FloWrestling",
+          "duration": 417,
+          "url": "https://www.youtube.com/watch?v=tr2hX0QIV4w"
+        },
+        {
+          "id": "CJBOv9lG4tw",
+          "title": "Antrell Taylor’s Underhook Attacks | Technique Tuesday",
+          "channel": "FloWrestling",
+          "duration": 312,
+          "url": "https://www.youtube.com/watch?v=CJBOv9lG4tw"
+        },
+        {
+          "id": "4ISPKwnt1Qc",
+          "title": "Underhook Throw By",
+          "channel": "Coach Lang",
+          "duration": 35,
+          "url": "https://www.youtube.com/watch?v=4ISPKwnt1Qc"
+        },
+        {
+          "id": "nkk96PMRqS8",
+          "title": "How to Hit a PERFECT Throw-By!! (Takedown)",
+          "channel": "TeachMeGrappling Coach Brian",
+          "duration": 516,
+          "url": "https://www.youtube.com/watch?v=nkk96PMRqS8"
+        }
+      ],
+      "ranked_ids": [
+        "tr2hX0QIV4w",
+        "CJBOv9lG4tw",
+        "nkk96PMRqS8",
+        "4ISPKwnt1Qc"
+      ],
+      "error": null,
+      "inserted": [
+        "tr2hX0QIV4w",
+        "CJBOv9lG4tw"
+      ]
+    },
+    {
+      "slug": "wrestling-whizzer-kick",
+      "query": "Wrestling Whizzer Kick takedown technique",
+      "candidates": [
+        {
+          "id": "FWA3NopVPz4",
+          "title": "Buvaisar Saitiev Whizzer Kick Study",
+          "channel": "DPS Breakdowns",
+          "duration": 395,
+          "url": "https://www.youtube.com/watch?v=FWA3NopVPz4"
+        },
+        {
+          "id": "0bIqI4ELsvY",
+          "title": "FREE LESSON: NO GI UCHIMATA - Whizzer T-Step Uchimata",
+          "channel": "JFLOJUDO",
+          "duration": 270,
+          "url": "https://www.youtube.com/watch?v=0bIqI4ELsvY"
+        },
+        {
+          "id": "_JF_TJ4zwwY",
+          "title": "Level 1 - Drills, Activities and Games - Whizzer",
+          "channel": "USA Wrestling",
+          "duration": 20,
+          "url": "https://www.youtube.com/watch?v=_JF_TJ4zwwY"
+        },
+        {
+          "id": "j_Uwc2kXwXo",
+          "title": "Learn How to Execute a Whizzer! - Wrestling 2015 #42",
+          "channel": "Championship Productions",
+          "duration": 150,
+          "url": "https://www.youtube.com/watch?v=j_Uwc2kXwXo"
+        }
+      ],
+      "ranked_ids": [
+        "j_Uwc2kXwXo",
+        "FWA3NopVPz4",
+        "0bIqI4ELsvY",
+        "_JF_TJ4zwwY"
+      ],
+      "error": null,
+      "inserted": [
+        "j_Uwc2kXwXo",
+        "FWA3NopVPz4"
+      ]
+    }
+  ],
+  "summary": {
+    "techniques": 106,
+    "inserted_references": 212,
+    "failed_searches": 0,
+    "curated_swaps": 4
+  },
+  "curation_pass": "Replaced long compilation/lecture videos and two mis-titled Ko-uchi-makikomi clips."
+}

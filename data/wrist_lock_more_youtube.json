@@ -1,0 +1,365 @@
+{
+  "generated_at": "2026-12-05T03:57:20Z",
+  "mode": "metadata-only",
+  "download": false,
+  "results_per_query": 5,
+  "max_inserted_per_technique": 2,
+  "delay_seconds": 3.0,
+  "searches": [
+    {
+      "slug": "wrist-lock-gooseneck",
+      "query": "gooseneck wrist lock BJJ technique",
+      "candidates": [
+        {
+          "id": "_3qMjvQJMK0",
+          "title": "Gooseneck Wrist-lock - Kyushin Ryu Jujitsu",
+          "channel": "Kyushin Ryu School of Jujitsu",
+          "duration": 41,
+          "url": "https://www.youtube.com/watch?v=_3qMjvQJMK0"
+        },
+        {
+          "id": "BZ8KtorWmrU",
+          "title": "Side Control Wrist Lock - ZombieProofBJJ (NoGi)",
+          "channel": "ZombieProofBJJ",
+          "duration": 38,
+          "url": "https://www.youtube.com/watch?v=BZ8KtorWmrU"
+        },
+        {
+          "id": "8eL7bta6sMQ",
+          "title": "Escort Wrist Lock",
+          "channel": "Kununurra Taekwondo",
+          "duration": 50,
+          "url": "https://www.youtube.com/watch?v=8eL7bta6sMQ"
+        },
+        {
+          "id": "AfiN_2mjZug",
+          "title": "Gooseneck Wrist Lock (Nikyo): Ultimate Self-Defense Technique #aikido #hapkido #martialarts",
+          "channel": "Weapons Defense Academy",
+          "duration": 281,
+          "url": "https://www.youtube.com/watch?v=AfiN_2mjZug"
+        },
+        {
+          "id": "lDqcKG6WxJY",
+          "title": "Escort Wrist Lock: Kamakubi, Chicken Wing or Goose Neck",
+          "channel": "Submissions101",
+          "duration": 117,
+          "url": "https://www.youtube.com/watch?v=lDqcKG6WxJY"
+        }
+      ],
+      "ranked_ids": [
+        "AfiN_2mjZug",
+        "_3qMjvQJMK0",
+        "8eL7bta6sMQ",
+        "lDqcKG6WxJY",
+        "BZ8KtorWmrU"
+      ],
+      "error": null,
+      "inserted": [
+        "AfiN_2mjZug",
+        "_3qMjvQJMK0"
+      ]
+    },
+    {
+      "slug": "wrist-lock-kote-gaeshi",
+      "query": "kote gaeshi wrist lock technique",
+      "candidates": [
+        {
+          "id": "ll1GCzl4Bxg",
+          "title": "How to Do Kotegaeshi | Aikido Lessons",
+          "channel": "Howcast",
+          "duration": 100,
+          "url": "https://www.youtube.com/watch?v=ll1GCzl4Bxg"
+        },
+        {
+          "id": "Taq2iuajWYQ",
+          "title": "Do Wrist Locks REALLY Work?! | Kote Gaeshi (Aikijutsu) for Self-Defense & Sport",
+          "channel": "TRITAC Martial Arts",
+          "duration": 674,
+          "url": "https://www.youtube.com/watch?v=Taq2iuajWYQ"
+        },
+        {
+          "id": "rOUlF8R67Dg",
+          "title": "KOTEGAESHI Japanese Jujutsu",
+          "channel": "Shintaro Higashi",
+          "duration": 67,
+          "url": "https://www.youtube.com/watch?v=rOUlF8R67Dg"
+        },
+        {
+          "id": "XbmRwLusm-s",
+          "title": "Using Kote Gaeshi Wrist Lock To Expose The Back - Aikido & BJJ",
+          "channel": "jamielovesmartialarts",
+          "duration": 57,
+          "url": "https://www.youtube.com/watch?v=XbmRwLusm-s"
+        },
+        {
+          "id": "0xir30jxBmU",
+          "title": "Wristlock Combinations for BJJ, MMA, and Aikido | How to do Kotegaeshi",
+          "channel": "ROYDEAN",
+          "duration": 599,
+          "url": "https://www.youtube.com/watch?v=0xir30jxBmU"
+        }
+      ],
+      "ranked_ids": [
+        "0xir30jxBmU",
+        "Taq2iuajWYQ",
+        "XbmRwLusm-s",
+        "ll1GCzl4Bxg",
+        "rOUlF8R67Dg"
+      ],
+      "error": null,
+      "inserted": [
+        "0xir30jxBmU",
+        "Taq2iuajWYQ"
+      ]
+    },
+    {
+      "slug": "wrist-lock-kote-hineri",
+      "query": "kote hineri sankyo wrist lock technique",
+      "candidates": [
+        {
+          "id": "wecAn42QMkI",
+          "title": "Kote-Hineri",
+          "channel": "Ki-Totejutsu",
+          "duration": 145,
+          "url": "https://www.youtube.com/watch?v=wecAn42QMkI"
+        },
+        {
+          "id": "tPXT9B2LQXY",
+          "title": "Aikido McLean: Technique, Kote-Hineri in Omote and Ura. Many ways for us to perform Sankyo.",
+          "channel": "Aikido McLean",
+          "duration": 185,
+          "url": "https://www.youtube.com/watch?v=tPXT9B2LQXY"
+        },
+        {
+          "id": "fBC5ZznBQto",
+          "title": "Vertical Wrist Lock (Tate Kote Hineri) • Body Dynamics Detail || JUKIDO JUJITSU",
+          "channel": "Jukido Academy",
+          "duration": 197,
+          "url": "https://www.youtube.com/watch?v=fBC5ZznBQto"
+        },
+        {
+          "id": "jwwJqur2LgM",
+          "title": "Kote Hineri Techniques (4) - Sakai Sensei & Findlay Sensei",
+          "channel": "Tanseikan Aikido Club",
+          "duration": 68,
+          "url": "https://www.youtube.com/watch?v=jwwJqur2LgM"
+        },
+        {
+          "id": "MGPEptY5jI8",
+          "title": "How To Use Aikido - Tenkai Kote Hineri - Wrist Lock!",
+          "channel": "jamielovesmartialarts",
+          "duration": 122,
+          "url": "https://www.youtube.com/watch?v=MGPEptY5jI8"
+        }
+      ],
+      "ranked_ids": [
+        "tPXT9B2LQXY",
+        "MGPEptY5jI8",
+        "fBC5ZznBQto",
+        "jwwJqur2LgM",
+        "wecAn42QMkI"
+      ],
+      "error": null,
+      "inserted": [
+        "tPXT9B2LQXY",
+        "MGPEptY5jI8"
+      ]
+    },
+    {
+      "slug": "wrist-lock-kote-mawashi",
+      "query": "kote mawashi nikyo wrist lock technique",
+      "candidates": [
+        {
+          "id": "IatAwEswxJw",
+          "title": "Powerful Wrist Lock of Japanese Jujutsu (Morote Kote Gime / Nikyo) - Part 2",
+          "channel": "Jukido Academy",
+          "duration": 124,
+          "url": "https://www.youtube.com/watch?v=IatAwEswxJw"
+        },
+        {
+          "id": "ummLn3M_Sk8",
+          "title": "How to Do Nikyo | Aikido Lessons",
+          "channel": "Howcast",
+          "duration": 150,
+          "url": "https://www.youtube.com/watch?v=ummLn3M_Sk8"
+        },
+        {
+          "id": "lDUGkBwX0iw",
+          "title": "Brutal Wrist Lock for Self Defense (Morote Kote Gime / Nikyo Explained) – Part 1",
+          "channel": "Jukido Academy",
+          "duration": 439,
+          "url": "https://www.youtube.com/watch?v=lDUGkBwX0iw"
+        },
+        {
+          "id": "4sdqbAdr6D0",
+          "title": "The Nikyo Wristlock will make your No-Gi BJJ  better. Get easy Underhooks with this Aikido technique",
+          "channel": "EffortlessJiuJitsu",
+          "duration": 310,
+          "url": "https://www.youtube.com/watch?v=4sdqbAdr6D0"
+        },
+        {
+          "id": "zrlBezTsX9Y",
+          "title": "Katadori (lapel grab)Nikyo Kote mawashi (wrist pinch) Sensen no Sen Hyoshi(early timing) immediate!!",
+          "channel": "SarpyAikidoClubMedia",
+          "duration": 122,
+          "url": "https://www.youtube.com/watch?v=zrlBezTsX9Y"
+        }
+      ],
+      "ranked_ids": [
+        "4sdqbAdr6D0",
+        "IatAwEswxJw",
+        "lDUGkBwX0iw",
+        "zrlBezTsX9Y",
+        "ummLn3M_Sk8"
+      ],
+      "error": null,
+      "inserted": [
+        "4sdqbAdr6D0",
+        "IatAwEswxJw"
+      ]
+    },
+    {
+      "slug": "wrist-lock-z-lock",
+      "query": "Z lock wrist lock BJJ technique hyperextension",
+      "candidates": [
+        {
+          "id": "jyJX58s0I4c",
+          "title": "37 Different Wrist Locks From Every Position by Pete The Greek",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 889,
+          "url": "https://www.youtube.com/watch?v=jyJX58s0I4c"
+        },
+        {
+          "id": "nStJPEXzfek",
+          "title": "3 New Figure 4 Wrist Locks for Jiu Jitsu by Pete the Greek",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 269,
+          "url": "https://www.youtube.com/watch?v=nStJPEXzfek"
+        },
+        {
+          "id": "vWwCaglYSrc",
+          "title": "9 Standing Arm Locks (BREAKS) in Jiu-Jitsu #jujitsu #armlock",
+          "channel": "TRITAC Martial Arts",
+          "duration": 975,
+          "url": "https://www.youtube.com/watch?v=vWwCaglYSrc"
+        },
+        {
+          "id": "pzjMS7-SBls",
+          "title": "Kimuras from Everywhere | The Double Wrist Lock Mini-Seminar",
+          "channel": "Knight Jiu-Jitsu",
+          "duration": 715,
+          "url": "https://www.youtube.com/watch?v=pzjMS7-SBls"
+        },
+        {
+          "id": "jCuZkXRJMPA",
+          "title": "Self Defense - Mastering Finger Locks And Wrist Locks",
+          "channel": "FightFast",
+          "duration": 579,
+          "url": "https://www.youtube.com/watch?v=jCuZkXRJMPA"
+        }
+      ],
+      "ranked_ids": [
+        "jyJX58s0I4c",
+        "nStJPEXzfek",
+        "pzjMS7-SBls",
+        "jCuZkXRJMPA",
+        "vWwCaglYSrc"
+      ],
+      "error": null,
+      "inserted": [
+        "jyJX58s0I4c",
+        "nStJPEXzfek"
+      ]
+    }
+  ],
+  "summary": {
+    "techniques": 5,
+    "inserted_references": 10,
+    "failed_searches": 0,
+    "curated_references": 10
+  },
+  "curated": {
+    "wrist-lock-gooseneck": [
+      {
+        "external_id": "MT2wdq5Gehw",
+        "title": "The \"Gooseneck Wristlock From The Triangle Choke Position",
+        "channel": "Bam Bam Martial Arts Houston",
+        "duration_seconds": 219,
+        "is_primary": true
+      },
+      {
+        "external_id": "YPE9zMJgM84",
+        "title": "Arm Triangle Deep Dive, Part 5: Inverted Gooseneck Wrist Lock",
+        "channel": "Cheat Code Jiu Jitsu",
+        "duration_seconds": 350,
+        "is_primary": false
+      }
+    ],
+    "wrist-lock-kote-gaeshi": [
+      {
+        "external_id": "rOUlF8R67Dg",
+        "title": "KOTEGAESHI Japanese Jujutsu",
+        "channel": "Shintaro Higashi",
+        "duration_seconds": 67,
+        "is_primary": true
+      },
+      {
+        "external_id": "Taq2iuajWYQ",
+        "title": "Do Wrist Locks REALLY Work?! | Kote Gaeshi (Aikijutsu) for Self-Defense & Sport",
+        "channel": "TRITAC Martial Arts",
+        "duration_seconds": 673,
+        "is_primary": false
+      }
+    ],
+    "wrist-lock-kote-mawashi": [
+      {
+        "external_id": "4sdqbAdr6D0",
+        "title": "The Nikyo Wristlock will make your No-Gi BJJ better. Get easy Underhooks",
+        "channel": "EffortlessJiuJitsu",
+        "duration_seconds": 309,
+        "is_primary": true
+      },
+      {
+        "external_id": "IatAwEswxJw",
+        "title": "Powerful Wrist Lock of Japanese Jujutsu (Morote Kote Gime / Nikyo) - Part 2",
+        "channel": "Jukido Academy",
+        "duration_seconds": 124,
+        "is_primary": false
+      }
+    ],
+    "wrist-lock-kote-hineri": [
+      {
+        "external_id": "tPXT9B2LQXY",
+        "title": "Aikido McLean: Technique, Kote-Hineri in Omote and Ura. Many ways to perform Sankyo",
+        "channel": "Aikido McLean",
+        "duration_seconds": 185,
+        "is_primary": true
+      },
+      {
+        "external_id": "fBC5ZznBQto",
+        "title": "Vertical Wrist Lock (Tate Kote Hineri) - Body Dynamics Detail | JUKIDO JUJITSU",
+        "channel": "Jukido Academy",
+        "duration_seconds": 197,
+        "is_primary": false
+      }
+    ],
+    "wrist-lock-z-lock": [
+      {
+        "external_id": "gooara7ckck",
+        "title": "Devastating Wrist Lock by Pete the Greek",
+        "channel": "Bernardo Faria BJJ Fanatics",
+        "duration_seconds": 226,
+        "is_primary": true
+      },
+      {
+        "external_id": "co4dUQT0GJ4",
+        "title": "Russian Tie to Hurricane Throw To Wristlock in the GI",
+        "channel": "Donny Blue",
+        "duration_seconds": 46,
+        "is_primary": false
+      }
+    ]
+  },
+  "curation_notes": "Z-Lock search returned only generic wrist-lock seminars; that entry was hand-replaced with a verified Pete the Greek wrist-lock clip and a standing two-on-one entry clip. Kote Gaeshi swapped the Howcast clip for Shintaro Higashi and TRITAC.",
+  "curated_at": "2026-12-05T04:04:24Z"
+}

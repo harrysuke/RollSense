@@ -1,0 +1,541 @@
+{
+  "generated_at": "2026-12-05T03:46:52Z",
+  "mode": "metadata-only",
+  "download": false,
+  "results_per_query": 5,
+  "max_inserted_per_technique": 2,
+  "delay_seconds": 3.0,
+  "searches": [
+    {
+      "slug": "aoki-lock",
+      "query": "aoki lock BJJ shoulder lock technique",
+      "candidates": [
+        {
+          "id": "6QP8Ldm5C4I",
+          "title": "The MIR LOCK Explained: A Brutal BJJ Shoulder Lock from Everywhere!",
+          "channel": "Energia Martial Arts",
+          "duration": 555,
+          "url": "https://www.youtube.com/watch?v=6QP8Ldm5C4I"
+        },
+        {
+          "id": "1tarceH_aV4",
+          "title": "BJJ Technique - Butterfly Guard to Kani Basami to Aoki Lock - Coach Zahabi",
+          "channel": "Tristar Gym",
+          "duration": 310,
+          "url": "https://www.youtube.com/watch?v=1tarceH_aV4"
+        },
+        {
+          "id": "deW6cPpzaEs",
+          "title": "Mir lock❌. Mussolini lock ✅",
+          "channel": "Morto BJJ",
+          "duration": 28,
+          "url": "https://www.youtube.com/watch?v=deW6cPpzaEs"
+        },
+        {
+          "id": "Ft10YRJSiWk",
+          "title": "Shoulder Lock Side Turtle",
+          "channel": "Grapple hub ",
+          "duration": 156,
+          "url": "https://www.youtube.com/watch?v=Ft10YRJSiWk"
+        },
+        {
+          "id": "WAvdMjs6488",
+          "title": "Standing Mir Lock",
+          "channel": "bjjtaro",
+          "duration": 20,
+          "url": "https://www.youtube.com/watch?v=WAvdMjs6488"
+        }
+      ],
+      "ranked_ids": [
+        "1tarceH_aV4",
+        "6QP8Ldm5C4I",
+        "Ft10YRJSiWk",
+        "deW6cPpzaEs",
+        "WAvdMjs6488"
+      ],
+      "error": null,
+      "inserted": [
+        "S2DMBU42Yl0",
+        "7UZ2nx0cyHs"
+      ],
+      "swaps": [
+        {
+          "added": [
+            "S2DMBU42Yl0",
+            "7UZ2nx0cyHs"
+          ],
+          "reason": "Original picks covered the Mir lock, a different shoulder lock; replaced."
+        }
+      ]
+    },
+    {
+      "slug": "banana-split",
+      "query": "banana split leg lock BJJ crotch ripper technique",
+      "candidates": [],
+      "ranked_ids": [],
+      "error": null,
+      "inserted": [
+        "MEvAjmuoQwg",
+        "_TPwJM8JCD4"
+      ],
+      "swaps": [
+        {
+          "added": [
+            "MEvAjmuoQwg",
+            "_TPwJM8JCD4"
+          ],
+          "reason": "First search returned zero candidates; re-searched as 'banana split BJJ technique'."
+        }
+      ]
+    },
+    {
+      "slug": "cross-ankle-lock",
+      "query": "cross ankle lock BJJ straight foot lock technique",
+      "candidates": [
+        {
+          "id": "x6mkAn6N5zk",
+          "title": "The Key Detail for an Unstoppable Achilles Lock | Gordon Ryan",
+          "channel": "Gordon Ryan",
+          "duration": 216,
+          "url": "https://www.youtube.com/watch?v=x6mkAn6N5zk"
+        },
+        {
+          "id": "W1SAJqqZFdI",
+          "title": "The IBJJF Legal Ankle Lock System",
+          "channel": "Brian Glick",
+          "duration": 540,
+          "url": "https://www.youtube.com/watch?v=W1SAJqqZFdI"
+        },
+        {
+          "id": "44tOqLxJ6fU",
+          "title": "Break Them with THIS Powerful Ankle Lock Variation With John Danaher",
+          "channel": "BJJ Fanatics",
+          "duration": 195,
+          "url": "https://www.youtube.com/watch?v=44tOqLxJ6fU"
+        },
+        {
+          "id": "5ZAqUQpsus8",
+          "title": "Straight Ankle Lock for White Belts (Powerful Details for More Finishes)",
+          "channel": "Chewjitsu",
+          "duration": 695,
+          "url": "https://www.youtube.com/watch?v=5ZAqUQpsus8"
+        },
+        {
+          "id": "sHCQT8l6jWY",
+          "title": "Killer Grappling Achilles Lock by Josh Barnett",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 274,
+          "url": "https://www.youtube.com/watch?v=sHCQT8l6jWY"
+        }
+      ],
+      "ranked_ids": [
+        "5ZAqUQpsus8",
+        "W1SAJqqZFdI",
+        "44tOqLxJ6fU",
+        "x6mkAn6N5zk",
+        "sHCQT8l6jWY"
+      ],
+      "error": null,
+      "inserted": [
+        "lQeaSWUCfvw",
+        "5ZAqUQpsus8"
+      ],
+      "swaps": [
+        {
+          "added": [
+            "lQeaSWUCfvw",
+            "5ZAqUQpsus8"
+          ],
+          "reason": "Original picks were generic ankle-lock tutorials; replaced with a cross-grip specific one."
+        }
+      ]
+    },
+    {
+      "slug": "electric-chair",
+      "query": "electric chair half guard sweep BJJ technique",
+      "candidates": [
+        {
+          "id": "7ysQ7U7KrWo",
+          "title": "Electric Chair Sweep • Half Guard",
+          "channel": "Gorilla BJJ Academy",
+          "duration": 140,
+          "url": "https://www.youtube.com/watch?v=7ysQ7U7KrWo"
+        },
+        {
+          "id": "d3YDJ6HfXYQ",
+          "title": "ELECTRIC CHAIR FROM HALF GUARD",
+          "channel": "Full Metal Jiu Jitsu",
+          "duration": 354,
+          "url": "https://www.youtube.com/watch?v=d3YDJ6HfXYQ"
+        },
+        {
+          "id": "5hgWmm9gUyY",
+          "title": "The electric chair sweep",
+          "channel": "JOEL BOUHEY",
+          "duration": 52,
+          "url": "https://www.youtube.com/watch?v=5hgWmm9gUyY"
+        },
+        {
+          "id": "CXBQ-_z8dsE",
+          "title": "Eddie Bravo   Electric Chair Sweep",
+          "channel": "JiuJitsuMag",
+          "duration": 269,
+          "url": "https://www.youtube.com/watch?v=CXBQ-_z8dsE"
+        },
+        {
+          "id": "3f2Qkpb98WI",
+          "title": "The Electric Chair Sweep from Lockdown - 10th Planet Jiu Jitsu",
+          "channel": "Brandon Mccaghren",
+          "duration": 487,
+          "url": "https://www.youtube.com/watch?v=3f2Qkpb98WI"
+        }
+      ],
+      "ranked_ids": [
+        "7ysQ7U7KrWo",
+        "5hgWmm9gUyY",
+        "CXBQ-_z8dsE",
+        "3f2Qkpb98WI",
+        "d3YDJ6HfXYQ"
+      ],
+      "error": null,
+      "inserted": [
+        "7ysQ7U7KrWo",
+        "5hgWmm9gUyY"
+      ]
+    },
+    {
+      "slug": "estima-lock",
+      "query": "Estima lock BJJ foot lock technique",
+      "candidates": [
+        {
+          "id": "nLDyhWFeS9U",
+          "title": "Victor Estima, Estima Lock/Footlock from DLR/Open Guard: Jiu-Jitsu Magazine, Issue #25.",
+          "channel": "JiuJitsuMag",
+          "duration": 128,
+          "url": "https://www.youtube.com/watch?v=nLDyhWFeS9U"
+        },
+        {
+          "id": "ICu-5B3u9fs",
+          "title": "BJJ Making Foot Locks more Effective Tutorial",
+          "channel": "Stuart Tomlinson",
+          "duration": 483,
+          "url": "https://www.youtube.com/watch?v=ICu-5B3u9fs"
+        },
+        {
+          "id": "lPyQnojQfKQ",
+          "title": "Estima Lock - Single Leg X  - Toe Hold by Braulio Estima",
+          "channel": "BJJ Fanatics",
+          "duration": 217,
+          "url": "https://www.youtube.com/watch?v=lPyQnojQfKQ"
+        },
+        {
+          "id": "iQvJKdaZqcE",
+          "title": "Estima Foot Lock | Jiu-Jitsu Submissions",
+          "channel": "Knight Jiu-Jitsu",
+          "duration": 75,
+          "url": "https://www.youtube.com/watch?v=iQvJKdaZqcE"
+        },
+        {
+          "id": "u7tKUYJuzvE",
+          "title": "Huge Detail on Estima Lock [aka Sock Lock] by bmac",
+          "channel": "Brandon Mccaghren",
+          "duration": 113,
+          "url": "https://www.youtube.com/watch?v=u7tKUYJuzvE"
+        }
+      ],
+      "ranked_ids": [
+        "nLDyhWFeS9U",
+        "ICu-5B3u9fs",
+        "iQvJKdaZqcE",
+        "lPyQnojQfKQ",
+        "u7tKUYJuzvE"
+      ],
+      "error": null,
+      "inserted": [
+        "nLDyhWFeS9U",
+        "lPyQnojQfKQ"
+      ]
+    },
+    {
+      "slug": "inside-heel-hook",
+      "query": "inside heel hook reverse heel hook BJJ technique",
+      "candidates": [
+        {
+          "id": "zQ-FNH5a01k",
+          "title": "How to Perfect the Outside Heel Hook Finish by Jason Rau",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 452,
+          "url": "https://www.youtube.com/watch?v=zQ-FNH5a01k"
+        },
+        {
+          "id": "Twkyo0A09Q8",
+          "title": "How to Properly Finish an Inside Heel Hook by Dan Manasoui",
+          "channel": "BJJ Fanatics",
+          "duration": 219,
+          "url": "https://www.youtube.com/watch?v=Twkyo0A09Q8"
+        },
+        {
+          "id": "wuAJcQsGHg8",
+          "title": "Getting to Backside Heel Hook from Reverse De La Riva by Jason Rau",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 388,
+          "url": "https://www.youtube.com/watch?v=wuAJcQsGHg8"
+        },
+        {
+          "id": "_J_isfR1y9E",
+          "title": "Inside Heel Hook Tip - 1 Minute Jiu Jitsu Hack - bmac",
+          "channel": "Brandon Mccaghren",
+          "duration": 60,
+          "url": "https://www.youtube.com/watch?v=_J_isfR1y9E"
+        },
+        {
+          "id": "fAe_d4gjNXY",
+          "title": "Jitzhacks 6: Heel Hook Entry from Z-Guard - the Reverse Shrimp Under",
+          "channel": "Game Theory Jiu Jitsu",
+          "duration": 201,
+          "url": "https://www.youtube.com/watch?v=fAe_d4gjNXY"
+        }
+      ],
+      "ranked_ids": [
+        "Twkyo0A09Q8",
+        "zQ-FNH5a01k",
+        "wuAJcQsGHg8",
+        "_J_isfR1y9E",
+        "fAe_d4gjNXY"
+      ],
+      "error": null,
+      "inserted": [
+        "Twkyo0A09Q8",
+        "w-W0ug7Edag"
+      ],
+      "swaps": [
+        {
+          "added": [
+            "Twkyo0A09Q8",
+            "w-W0ug7Edag"
+          ],
+          "reason": "Second pick was an outside heel hook finish; replaced with an inside-specific one."
+        }
+      ]
+    },
+    {
+      "slug": "outside-heel-hook",
+      "query": "outside heel hook BJJ technique tutorial",
+      "candidates": [
+        {
+          "id": "zQ-FNH5a01k",
+          "title": "How to Perfect the Outside Heel Hook Finish by Jason Rau",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 452,
+          "url": "https://www.youtube.com/watch?v=zQ-FNH5a01k"
+        },
+        {
+          "id": "2WGoiVMGvrQ",
+          "title": "Outside Heel Hook Mechanics with Dr Lachlan Giles",
+          "channel": "Absolute MMA St Kilda - Melbourne",
+          "duration": 365,
+          "url": "https://www.youtube.com/watch?v=2WGoiVMGvrQ"
+        },
+        {
+          "id": "2ASADVrhdzM",
+          "title": "Inside & Outside Heel Hook - Andre Galvao",
+          "channel": "Atos Jiu-Jitsu HQ | World's Best BJJ Academy - Home Page",
+          "duration": 563,
+          "url": "https://www.youtube.com/watch?v=2ASADVrhdzM"
+        },
+        {
+          "id": "SgTbKdH5xe8",
+          "title": "EASY OUTSIDE HEEL HOOK - Ross Nicholls",
+          "channel": "The Grapple Club",
+          "duration": 172,
+          "url": "https://www.youtube.com/watch?v=SgTbKdH5xe8"
+        },
+        {
+          "id": "0ebVXri6VmM",
+          "title": "THE BASIC OUTSIDE HEEL HOOK EXPLAINED - Ross Nicholls BJJ",
+          "channel": "The Grapple Club",
+          "duration": 172,
+          "url": "https://www.youtube.com/watch?v=0ebVXri6VmM"
+        }
+      ],
+      "ranked_ids": [
+        "zQ-FNH5a01k",
+        "2WGoiVMGvrQ",
+        "2ASADVrhdzM",
+        "SgTbKdH5xe8",
+        "0ebVXri6VmM"
+      ],
+      "error": null,
+      "inserted": [
+        "zQ-FNH5a01k",
+        "2WGoiVMGvrQ"
+      ]
+    },
+    {
+      "slug": "shotgun-ankle-lock",
+      "query": "shotgun ankle lock straight ankle lock BJJ technique",
+      "candidates": [
+        {
+          "id": "-6m7kyxrgRM",
+          "title": "Ankle locks BREAKING MECHANICS | Learn the best grips and variations",
+          "channel": "Energia Martial Arts",
+          "duration": 760,
+          "url": "https://www.youtube.com/watch?v=-6m7kyxrgRM"
+        },
+        {
+          "id": "EWwWb2Ibfsk",
+          "title": "Shotgun Ankle Aoki Locks with Mateusz Szczecinski",
+          "channel": "Learn Faster BJJ - Jiu Jitsu Breakdowns",
+          "duration": 406,
+          "url": "https://www.youtube.com/watch?v=EWwWb2Ibfsk"
+        },
+        {
+          "id": "nF301WIHEdw",
+          "title": "John Danaher Reveals His SECRET Detail For Unstoppable Ankle Locks",
+          "channel": "Bernardo Faria BJJ Fanatics",
+          "duration": 933,
+          "url": "https://www.youtube.com/watch?v=nF301WIHEdw"
+        },
+        {
+          "id": "dKY-ZMLr4kc",
+          "title": "How to do the “Shotgun” Ankle Lock in NOGI BJJ",
+          "channel": "Mads H. BJJ",
+          "duration": 918,
+          "url": "https://www.youtube.com/watch?v=dKY-ZMLr4kc"
+        },
+        {
+          "id": "0IdpKkzwJBc",
+          "title": "Half guard to straight ankle lock No gi Bjj",
+          "channel": "Vinicius Canabarro",
+          "duration": 17,
+          "url": "https://www.youtube.com/watch?v=0IdpKkzwJBc"
+        }
+      ],
+      "ranked_ids": [
+        "dKY-ZMLr4kc",
+        "EWwWb2Ibfsk",
+        "-6m7kyxrgRM",
+        "nF301WIHEdw",
+        "0IdpKkzwJBc"
+      ],
+      "error": null,
+      "inserted": [
+        "dKY-ZMLr4kc",
+        "EWwWb2Ibfsk"
+      ]
+    },
+    {
+      "slug": "texas-cloverleaf",
+      "query": "Texas cloverleaf wrestling submission technique",
+      "candidates": [
+        {
+          "id": "IjkIEOoUUlc",
+          "title": "BJJ technique:  Texas Cloverleaf Leglock!",
+          "channel": "Revolution BJJ",
+          "duration": 126,
+          "url": "https://www.youtube.com/watch?v=IjkIEOoUUlc"
+        },
+        {
+          "id": "r4W6fA8VGVw",
+          "title": "How to do the Texas Cloverleaf",
+          "channel": "Santino Bros. Wrestling",
+          "duration": 131,
+          "url": "https://www.youtube.com/watch?v=r4W6fA8VGVw"
+        },
+        {
+          "id": "P5KjFf2n6_4",
+          "title": "Submission hold Texas Cloverleaf",
+          "channel": "petterkarr",
+          "duration": 21,
+          "url": "https://www.youtube.com/watch?v=P5KjFf2n6_4"
+        },
+        {
+          "id": "VSpWWiLfxaw",
+          "title": "Texas Cloverleaf | WORLD-BEATER WRESTLING",
+          "channel": "Damian Slater (World-Beater Wrestling)",
+          "duration": 145,
+          "url": "https://www.youtube.com/watch?v=VSpWWiLfxaw"
+        },
+        {
+          "id": "b-cSJfcoumI",
+          "title": "Catch Wrestling Submissions: North South Chokes, Leg Locks & Knee Bar System",
+          "channel": "Scientific Wrestling",
+          "duration": 2204,
+          "url": "https://www.youtube.com/watch?v=b-cSJfcoumI"
+        }
+      ],
+      "ranked_ids": [
+        "IjkIEOoUUlc",
+        "r4W6fA8VGVw",
+        "VSpWWiLfxaw",
+        "P5KjFf2n6_4",
+        "b-cSJfcoumI"
+      ],
+      "error": null,
+      "inserted": [
+        "IjkIEOoUUlc",
+        "r4W6fA8VGVw"
+      ]
+    },
+    {
+      "slug": "z-lock",
+      "query": "Z lock leg lock BJJ technique",
+      "candidates": [
+        {
+          "id": "fA8YpiGEnPM",
+          "title": "The Exotic Z-Lock Submission - BJJ Leg Lock",
+          "channel": "MMA Leech",
+          "duration": 267,
+          "url": "https://www.youtube.com/watch?v=fA8YpiGEnPM"
+        },
+        {
+          "id": "DTa8eC5dYSU",
+          "title": "Junny Ocasio's Secret Z Lock From Single Leg X",
+          "channel": "BJJ Fanatics",
+          "duration": 140,
+          "url": "https://www.youtube.com/watch?v=DTa8eC5dYSU"
+        },
+        {
+          "id": "0xlaA6T1A14",
+          "title": "How to Enter Into Z Lock From Double Trouble by Pawel Jaworksi",
+          "channel": "BJJ Fanatics",
+          "duration": 159,
+          "url": "https://www.youtube.com/watch?v=0xlaA6T1A14"
+        },
+        {
+          "id": "bsjcPub88kA",
+          "title": "Aoki LOCK leglock",
+          "channel": "Energia Martial Arts",
+          "duration": 488,
+          "url": "https://www.youtube.com/watch?v=bsjcPub88kA"
+        },
+        {
+          "id": "tRJTWrJChtE",
+          "title": "How to do the Perfect Z Lock in Jiu Jitsu by Junny Ocasio",
+          "channel": "BJJ Fanatics",
+          "duration": 252,
+          "url": "https://www.youtube.com/watch?v=tRJTWrJChtE"
+        }
+      ],
+      "ranked_ids": [
+        "0xlaA6T1A14",
+        "tRJTWrJChtE",
+        "fA8YpiGEnPM",
+        "DTa8eC5dYSU",
+        "bsjcPub88kA"
+      ],
+      "error": null,
+      "inserted": [
+        "tRJTWrJChtE",
+        "0xlaA6T1A14"
+      ]
+    }
+  ],
+  "summary": {
+    "techniques": 10,
+    "inserted_references": 20,
+    "failed_searches": 0,
+    "curated_swaps": 4
+  },
+  "curation_pass": "Replaced Mir-lock, wrong-direction heel hook and generic ankle-lock clips."
+}
