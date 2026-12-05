@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose owns the real theme; this only covers the window before the
+         first frame. values-night/themes.xml mirrors it for dark mode. -->
+    <style name="Theme.RollSense" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ink_50</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,81 @@
+package dev.rollsense.app.feature.search
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dagger.hilt.android.lifecycle.HiltViewModel
+import dev.rollsense.app.core.data.CatalogueRepository
+import dev.rollsense.app.core.data.CatalogueSync
+import dev.rollsense.app.core.data.SearchSource
+import dev.rollsense.app.core.model.ApiError
+import dev.rollsense.app.core.model.SearchHit
+import dev.rollsense.app.core.model.TechniqueStub
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import javax.inject.Inject
+
+sealed interface SearchUiState {
+    data object Idle : SearchUiState
+    data object Loading : SearchUiState
+    data class Results(val hits: List<SearchHit>, val source: SearchSource) : SearchUiState
+    data class Empty(val query: String) : SearchUiState
+    data class Failed(val error: ApiError) : SearchUiState
+}
+
+@HiltViewModel
+class SearchViewModel @Inject constructor(
+    private val repository: CatalogueRepository,
+    private val sync: CatalogueSync,
+) : ViewModel() {
+
+    private val _query = MutableStateFlow("")
+    val query: StateFlow<String> = _query.asStateFlow()
+
+    private val _state = MutableStateFlow<SearchUiState>(SearchUiState.Idle)
+    val state: StateFlow<SearchUiState> = _state.asStateFlow()
+
+    private val _catalogue = MutableStateFlow<List<TechniqueStub>>(emptyList())
+    val catalogue: StateFlow<List<TechniqueStub>> = _catalogue.asStateFlow()
+
+    private var searchJob: Job? = null
+
+    init {
+        viewModelScope.launch {
+            repository.observeCatalogue().collect { _catalogue.value = it }
+        }
+        // Search is the home screen, so this is where the catalogue refreshes.
+        // Failures are silent: an offline first launch is a supported state.
+        viewModelScope.launch { sync.syncIfStale() }
+    }
+
+    fun onQueryChange(value: String, immediate: Boolean = false) {
+        _query.value = value
+        searchJob?.cancel()
+
+        if (value.isBlank()) {
+            _state.value = SearchUiState.Idle
+            return
+        }
+
+        searchJob = viewModelScope.launch {
+            // Debounce keystrokes; a retry after a failure must not wait.
+            if (!immediate) delay(250)
+            _state.value = SearchUiState.Loading
+            val outcome = repository.search(value)
+            _state.value = if (outcome.hits.isEmpty()) {
+                SearchUiState.Empty(value.trim())
+            } else {
+                SearchUiState.Results(outcome.hits, outcome.source)
+            }
+        }
+    }
+
+    fun clear() {
+        searchJob?.cancel()
+        _query.value = ""
+        _state.value = SearchUiState.Idle
+    }
+}

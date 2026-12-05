@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RollSense</string>
+    <string name="search_hint">Search a technique or alias</string>
+    <string name="action_back">Back</string>
+    <string name="action_retry">Retry</string>
+    <string name="label_offline">Offline copy</string>
+</resources>
