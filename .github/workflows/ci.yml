@@ -37,9 +37,15 @@ jobs:
                               "video_references", "technique_aliases")}
           conn.close()
           print(counts)
-          assert counts["techniques"] >= 200, "seed produced too few techniques"
-          assert counts["transitions"] >= 250, "seed produced too few transitions"
-          assert counts["video_references"] >= 400, "seed produced too few videos"
+          # Thresholds match the deterministic curated seed (234 techniques,
+          # 39 positions, 270 transitions, 378 videos, 561 aliases). Extra
+          # videos come from the live-search backfill scripts, which are
+          # intentionally not part of a reproducible fresh install.
+          assert counts["techniques"] >= 220, "seed produced too few techniques"
+          assert counts["positions"] >= 35, "seed produced too few positions"
+          assert counts["transitions"] >= 260, "seed produced too few transitions"
+          assert counts["video_references"] >= 350, "seed produced too few videos"
+          assert counts["technique_aliases"] >= 500, "seed produced too few aliases"
           print("fresh seed OK")
           PY
 
