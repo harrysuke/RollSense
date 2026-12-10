@@ -15,10 +15,14 @@ import androidx.room.RoomDatabase
         PositionEntity::class,
         TechniqueFtsEntity::class,
         SyncStateEntity::class,
+        BeltEntity::class,
+        TechniqueProgressEntity::class,
+        ProgressActivityEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = true,
 )
 abstract class RollSenseDatabase : RoomDatabase() {
     abstract fun catalogueDao(): CatalogueDao
+    abstract fun progressDao(): ProgressDao
 }

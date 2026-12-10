@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RollSense — Mobile Icon &amp; Splash Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ---------- page ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+:root{
+  --bg:#080B13; --panel:#0E1421; --panel2:#131B2B;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --tx:#EDF2FA; --mut:#8B99B0; --dim:#5F6D84;
+  --indigo:#6366F1; --indigo-deep:#4F46E5; --indigo-ink:#A5B4FC;
+  --mint:#34D399; --amber:#FBBF24;
+  --stripes:linear-gradient(90deg,#2563EB 0 25%,#7C3AED 25% 50%,#78350F 50% 75%,#111827 75% 100%);
+}
+html[data-theme="light"]{
+  --bg:#EEF0F6; --panel:#FFFFFF; --panel2:#F6F7FB;
+  --line:rgba(15,23,42,.09); --line2:rgba(15,23,42,.17);
+  --tx:#0F172A; --mut:#53617A; --dim:#7A889E;
+  --indigo:#4F46E5; --indigo-deep:#4338CA; --indigo-ink:#4F46E5;
+}
+body{
+  background:radial-gradient(1000px 620px at 10% -10%,rgba(99,102,241,.17),transparent 60%),var(--bg);
+  color:var(--tx);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:12px;height:62px}
+.tile{width:30px;height:30px;border-radius:9px;background:linear-gradient(145deg,#6366F1,#4338CA);display:grid;place-items:center;flex:0 0 auto}
+.tile svg{width:19px;height:19px}
+.tt{font:800 14px Manrope,sans-serif;letter-spacing:-.01em}
+.ts{font-size:10.5px;color:var(--mut);margin-top:2px}
+.sp{flex:1}
+.tbtn{height:32px;padding:0 11px;border-radius:9px;border:1px solid var(--line2);background:transparent;color:var(--tx);font:600 11.5px Inter,sans-serif;cursor:pointer;display:flex;align-items:center;gap:7px}
+.tbtn:hover{border-color:var(--indigo)}
+.tbtn svg{width:14px;height:14px}
+.chip{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:99px;border:1px solid var(--line2);font-size:10.5px;font-weight:600;color:var(--mut);letter-spacing:.02em}
+
+/* ---------- hero ---------- */
+.hero{padding:52px 0 8px;max-width:750px}
+h1{font:800 44px/1.06 Manrope,sans-serif;letter-spacing:-.038em;margin:0}
+h1 em{font-style:normal;color:var(--indigo-ink)}
+.hero p{font-size:14.5px;line-height:1.7;color:var(--mut);margin:15px 0 0;max-width:64ch}
+.hero p b{color:var(--tx);font-weight:600}
+.metas{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.sec{padding-top:58px}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sechead h2{font:800 27px Manrope,sans-serif;letter-spacing:-.03em;margin:0}
+.sechead p{font-size:13px;color:var(--mut);margin:7px 0 0;max-width:60ch;line-height:1.6}
+.hr{height:1px;background:var(--line);margin:22px 0 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.panel h3{font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--dim);margin:0 0 16px}
+
+/* ---------- svg sprite ---------- */
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.mk{display:block;width:100%;height:100%}
+.wm{display:block;width:100%;height:auto}
+
+/* ---------- anatomy ---------- */
+.anat{display:grid;grid-template-columns:330px minmax(0,1fr);gap:34px;align-items:center;margin-top:26px}
+.anatstage{
+  position:relative;width:300px;height:300px;border-radius:12px;
+  background:var(--stripes);margin:0 auto;
+  box-shadow:0 26px 60px -28px rgba(79,70,229,.9);
+}
+.anatstage .mark{position:absolute;inset:0;padding:12.5%}
+.anatstage .safe{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:61.1%;height:61.1%;border:1.5px dashed rgba(255,255,255,.72);border-radius:50%}
+.anatstage .safe::after{content:"66 dp safe circle";position:absolute;left:50%;transform:translateX(-50%);top:-19px;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#fff;white-space:nowrap;text-transform:uppercase}
+.anatstage .cross-h,.anatstage .cross-v{position:absolute;background:rgba(255,255,255,.35)}
+.anatstage .cross-h{left:12%;right:12%;top:50%;height:1px}
+.anatstage .cross-v{top:12%;bottom:12%;left:50%;width:1px}
+.anatstage .corner{position:absolute;width:14px;height:14px;border-color:rgba(255,255,255,.6);border-style:solid}
+.anatstage .c1{left:6%;top:6%;border-width:1.5px 0 0 1.5px}
+.anatstage .c2{right:6%;top:6%;border-width:1.5px 1.5px 0 0}
+.anatstage .c3{left:6%;bottom:6%;border-width:0 0 1.5px 1.5px}
+.anatstage .c4{right:6%;bottom:6%;border-width:0 1.5px 1.5px 0}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spec div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+.spec b{font:700 17px Manrope,sans-serif;display:block;letter-spacing:-.02em}
+.spec small{font-size:10.5px;color:var(--mut);display:block;margin-top:4px;line-height:1.45}
+
+/* ---------- icon previews ---------- */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.card .lab{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:15px}
+.card .lab b{font:700 13px Manrope,sans-serif;letter-spacing:-.01em}
+.card .lab span{font-size:10px;color:var(--dim);font-variant-numeric:tabular-nums}
+.showtile{position:relative;width:100%;aspect-ratio:1;max-width:186px;margin:0 auto;background:var(--stripes);display:grid;place-items:center;padding:12.5%}
+.showtile.squircle{border-radius:23.5%}
+.showtile{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.showtile.ios{border-radius:25%}
+.showtile .mark{width:100%;height:100%}
+.showtile.checker{background:repeating-conic-gradient(#CBD5E1 0 25%,#fff 0 50%) 50%/20px 20px;border:1px solid var(--line)}
+.showtile.checker .mark{color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))}
+.cap{font-size:11.5px;line-height:1.55;color:var(--mut);margin:14px 0 0}
+
+.masks{display:flex;gap:10px;justify-content:center;margin-top:4px}
+.mask{width:74px;text-align:center}
+.mask .box{width:74px;height:74px;background:var(--stripes);display:grid;place-items:center;padding:12.5%;overflow:hidden}
+.mask .box{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.mask .box.circle{border-radius:50%}
+.mask .box.sq{border-radius:23.5%}
+.mask .box.round{border-radius:17px}
+.mask small{display:block;font-size:9.5px;color:var(--dim);margin-top:7px}
+
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.sizebox{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:15px;display:flex;align-items:center;gap:14px}
+.sizebox .holder{flex:0 0 auto;background:var(--stripes);border-radius:23.5%;display:grid;place-items:center}
+.sizebox .holder .mk{width:100%;height:auto}
+/* Percentage padding resolves against the row, not the tile — use fixed values here. */
+.sizebox .holder{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.sizebox .holder.s48{width:48px;height:48px;padding:6px}
+.sizebox .holder.s60{width:60px;height:60px;padding:7.5px}
+.sizebox .holder.s72{width:72px;height:72px;padding:9px}
+.sizebox b{font:700 12px Manrope,sans-serif;display:block}
+.sizebox small{font-size:10px;color:var(--dim)}
+
+/* ---------- splash ---------- */
+.splashes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:26px}
+.splashwrap{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;gap:22px;align-items:center}
+.phone{
+  position:relative;flex:0 0 auto;width:212px;height:420px;border-radius:30px;padding:7px;
+  background:linear-gradient(160deg,#343A48,#0B0E15);box-shadow:0 22px 44px -22px rgba(0,0,0,.8);
+}
+.screen{position:relative;width:100%;height:100%;border-radius:24px;overflow:hidden;background:var(--stripes);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:64px;height:17px;border-radius:12px;background:#05070C;z-index:2}
+.splash-mark{width:92px;height:92px}
+.splash-wm{width:126px;margin-top:9px}
+.splash-tag{font-size:6.5px;letter-spacing:.16em;color:#C7D2FE;margin-top:12px;font-weight:600;text-align:center;padding:0 10px}
+.splash-info h4{font:700 15px Manrope,sans-serif;margin:0 0 9px;letter-spacing:-.015em}
+.splash-info p{font-size:11.5px;line-height:1.62;color:var(--mut);margin:0 0 12px}
+.splash-info ul{margin:0;padding-left:16px;font-size:11px;line-height:1.75;color:var(--mut)}
+.splash-info ul b{color:var(--tx);font-weight:600}
+
+/* ---------- tables ---------- */
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:12.5px}
+th{text-align:left;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:700;padding:0 12px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);color:var(--mut);line-height:1.5;vertical-align:top}
+td:first-child{color:var(--tx);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+code{font:500 11px ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--panel2);border:1px solid var(--line);padding:2px 5px;border-radius:5px;color:var(--indigo-ink)}
+
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.dd{border-radius:16px;padding:19px;border:1px solid var(--line);background:var(--panel)}
+.dd.good{border-color:rgba(52,211,153,.3)}
+.dd.bad{border-color:rgba(251,113,133,.28)}
+.dd h3{margin:0 0 13px;font-size:10.5px;letter-spacing:.11em;text-transform:uppercase}
+.dd.good h3{color:var(--mint)}
+.dd.bad h3{color:#FB7185}
+.dd ul{margin:0;padding-left:17px;font-size:12px;line-height:1.75;color:var(--mut)}
+.dd li+li{margin-top:5px}
+.foot{padding:66px 0 56px;color:var(--dim);font-size:11px;line-height:1.75}
+.foot b{color:var(--mut);font-weight:600}
+@media(max-width:980px){
+  .grid3,.splashes,.dodont{grid-template-columns:1fr}
+  .anat{grid-template-columns:1fr}
+  h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true">
+  <defs>
+    <symbol id="rs-mark" viewBox="0 0 512 512"><g transform="translate(44.47 379.806) scale(0.3537322)"><mask id="rsWeave"><rect x="-6000" y="-6000" width="12000" height="12000" fill="#fff"/><path d="M284.5 -11.5Q195.5 -11.5 130.38 15.88Q65.25 43.25 11 101.25L124.25 214.5Q160.75 176.25 203 155.75Q245.25 135.25 297.5 135.25Q342.75 135.25 367.12 150.62Q391.5 166 391.5 193Q391.5 218.25 373.5 234.62Q355.5 251 326 263.25Q296.5 275.5 261 287.38Q225.5 299.25 190.38 315.62Q155.25 332 125.75 355.88Q96.25 379.75 78.25 415.88Q60.25 452 60.25 505.25Q60.25 572.5 92.62 620.88Q125 669.25 183 694.88Q241 720.5 317.75 720.5Q395 720.5 460 694.62Q525 668.75 567.25 623L453.25 509.75Q421 542.25 388.12 558Q355.25 573.75 315.5 573.75Q279.25 573.75 258 561Q236.75 548.25 236.75 523.75Q236.75 500 254.75 485Q272.75 470 302.25 458.38Q331.75 446.75 367.25 434.75Q402.75 422.75 437.88 406.62Q473 390.5 502.5 365.5Q532 340.5 550 302.75Q568 265 568 210.5Q568 105.25 493.25 46.88Q418.5 -11.5 284.5 -11.5Z" fill="none" stroke="#000" stroke-width="36.463" stroke-linejoin="round" transform="translate(572.75 0) scale(0.9873061 -0.9873061)"/></mask><g mask="url(#rsWeave)"><path d="M204.5 287.25V414.5H339.5Q383.5 414.5 407 436.38Q430.5 458.25 430.5 495.25Q430.5 531 407.12 553.5Q383.75 576 339.75 576H204.5V709H365Q437 709 491.5 682.12Q546 655.25 576.88 607.88Q607.75 560.5 607.75 498Q607.75 434.75 576.5 387.5Q545.25 340.25 489.25 313.75Q433.25 287.25 357.5 287.25ZM63.25 0V709H242V0ZM447.25 0 240.5 304 402.25 343 653.75 0Z" fill="#ffffff"  transform="translate(0.0 0.0) scale(0.987306 -0.987306)"/></g><path d="M284.5 -11.5Q195.5 -11.5 130.38 15.88Q65.25 43.25 11 101.25L124.25 214.5Q160.75 176.25 203 155.75Q245.25 135.25 297.5 135.25Q342.75 135.25 367.12 150.62Q391.5 166 391.5 193Q391.5 218.25 373.5 234.62Q355.5 251 326 263.25Q296.5 275.5 261 287.38Q225.5 299.25 190.38 315.62Q155.25 332 125.75 355.88Q96.25 379.75 78.25 415.88Q60.25 452 60.25 505.25Q60.25 572.5 92.62 620.88Q125 669.25 183 694.88Q241 720.5 317.75 720.5Q395 720.5 460 694.62Q525 668.75 567.25 623L453.25 509.75Q421 542.25 388.12 558Q355.25 573.75 315.5 573.75Q279.25 573.75 258 561Q236.75 548.25 236.75 523.75Q236.75 500 254.75 485Q272.75 470 302.25 458.38Q331.75 446.75 367.25 434.75Q402.75 422.75 437.88 406.62Q473 390.5 502.5 365.5Q532 340.5 550 302.75Q568 265 568 210.5Q568 105.25 493.25 46.88Q418.5 -11.5 284.5 -11.5Z" fill="#ffffff"  transform="translate(572.75 0.0) scale(0.987306 -0.987306)"/></g></symbol>
+    <symbol id="rs-word" viewBox="-24 -735.35 5430.98 772.02"><g transform="translate(1269.028 0)"><path d="M140 0V1440H748Q769 1440 804.5 1438.5Q840 1437 868 1432Q997 1412 1079.5 1347Q1162 1282 1201 1183.5Q1240 1085 1240 964Q1240 783 1150 654.5Q1060 526 868 496L748 488H412V0ZM952 0 668 586 948 640 1260 0ZM412 742H736Q757 742 782 744Q807 746 828 752Q883 767 913 802.5Q943 838 954.5 881.5Q966 925 966 964Q966 1003 954.5 1046.5Q943 1090 913 1125.5Q883 1161 828 1176Q807 1182 782 1184Q757 1186 736 1186H412Z M1954 -30Q1791 -30 1668 43Q1545 116 1476.5 244.5Q1408 373 1408 540Q1408 709 1478 837.5Q1548 966 1671 1038Q1794 1110 1954 1110Q2117 1110 2240.5 1037Q2364 964 2433 835.5Q2502 707 2502 540Q2502 372 2432.5 243.5Q2363 115 2239.5 42.5Q2116 -30 1954 -30ZM1954 224Q2085 224 2149.5 312.5Q2214 401 2214 540Q2214 684 2148.5 770Q2083 856 1954 856Q1865 856 1808 816Q1751 776 1723.5 705Q1696 634 1696 540Q1696 395 1761.5 309.5Q1827 224 1954 224Z M2730 0V1470H3002V0Z M3310 0V1470H3582V0Z M4414 -30Q4254 -30 4125.5 26.5Q3997 83 3914.5 188.5Q3832 294 3810 440L4094 482Q4124 358 4218 291Q4312 224 4432 224Q4499 224 4562 245Q4625 266 4665.5 307Q4706 348 4706 408Q4706 430 4699.5 450.5Q4693 471 4678 489Q4663 507 4635.5 523Q4608 539 4566 552L4192 662Q4150 674 4094.5 696Q4039 718 3987 759Q3935 800 3900.5 867.5Q3866 935 3866 1038Q3866 1183 3939 1279Q4012 1375 4134 1422Q4256 1469 4404 1468Q4553 1466 4670 1417Q4787 1368 4866 1274.5Q4945 1181 4980 1046L4686 996Q4670 1066 4627 1114Q4584 1162 4524.5 1187Q4465 1212 4400 1214Q4336 1216 4279.5 1196.5Q4223 1177 4187.5 1140Q4152 1103 4152 1052Q4152 1005 4181 975.5Q4210 946 4254 928Q4298 910 4344 898L4594 830Q4650 815 4718 790.5Q4786 766 4848.5 722.5Q4911 679 4951.5 608Q4992 537 4992 428Q4992 312 4943.5 225.5Q4895 139 4813 82.5Q4731 26 4627.5 -2Q4524 -30 4414 -30Z M5702 -30Q5536 -30 5409.5 41.5Q5283 113 5211.5 238.5Q5140 364 5140 526Q5140 703 5210 834Q5280 965 5403 1037.5Q5526 1110 5686 1110Q5856 1110 5975 1030Q6094 950 6151 805Q6208 660 6191 464H5922V564Q5922 729 5869.5 801.5Q5817 874 5698 874Q5559 874 5493.5 789.5Q5428 705 5428 540Q5428 389 5493.5 306.5Q5559 224 5686 224Q5766 224 5823 259Q5880 294 5910 360L6182 282Q6121 134 5989.5 52Q5858 -30 5702 -30ZM5344 464V666H6060V464Z M7140 0V510Q7140 547 7136 604.5Q7132 662 7111 720Q7090 778 7042.5 817Q6995 856 6908 856Q6873 856 6833 845Q6793 834 6758 802.5Q6723 771 6700.5 710Q6678 649 6678 548L6522 622Q6522 750 6574 862Q6626 974 6730.5 1043Q6835 1112 6994 1112Q7121 1112 7201 1069Q7281 1026 7325.5 960Q7370 894 7389 822.5Q7408 751 7412 692Q7416 633 7416 606V0ZM6402 0V1080H6644V722H6678V0Z M8086 -30Q7882 -30 7756.5 62.5Q7631 155 7604 324L7882 366Q7899 290 7957.5 247Q8016 204 8106 204Q8180 204 8220 232.5Q8260 261 8260 312Q8260 344 8244 363.5Q8228 383 8172.5 402Q8117 421 8000 452Q7868 486 7789 528Q7710 570 7675 628.5Q7640 687 7640 770Q7640 874 7693 950.5Q7746 1027 7842.5 1068.5Q7939 1110 8070 1110Q8197 1110 8295 1071Q8393 1032 8453.5 960Q8514 888 8528 790L8250 740Q8243 800 8198 835Q8153 870 8076 876Q8001 881 7955.5 856Q7910 831 7910 784Q7910 756 7929.5 737Q7949 718 8010.5 698Q8072 678 8198 646Q8321 614 8395.5 571.5Q8470 529 8504 469.5Q8538 410 8538 326Q8538 160 8418 65Q8298 -30 8086 -30Z M9248 -30Q9082 -30 8955.5 41.5Q8829 113 8757.5 238.5Q8686 364 8686 526Q8686 703 8756 834Q8826 965 8949 1037.5Q9072 1110 9232 1110Q9402 1110 9521 1030Q9640 950 9697 805Q9754 660 9737 464H9468V564Q9468 729 9415.5 801.5Q9363 874 9244 874Q9105 874 9039.5 789.5Q8974 705 8974 540Q8974 389 9039.5 306.5Q9105 224 9232 224Q9312 224 9369 259Q9426 294 9456 360L9728 282Q9667 134 9535.5 52Q9404 -30 9248 -30ZM8890 464V666H9606V464Z" fill="#ffffff"  transform="translate(0.0 0.0) scale(0.422337 -0.422337)"/></g></symbol>
+  </defs>
+</svg>
+
+<div class="topbar"><div class="wrap topin">
+  <span class="tile"><svg viewBox="0 0 512 512"><use href="#rs-mark"/></svg></span>
+  <div><div class="tt">RollSense — Mobile Branding</div><div class="ts">App icon &amp; splash · v1.0</div></div>
+  <div class="sp"></div>
+  <span class="chip">Striped edition</span>
+  <button class="tbtn" id="themeBtn"><svg id="ti"><use href="#i-moon"/></svg><span id="tl">Dark</span></button>
+</div></div>
+
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.2A8.2 8.2 0 1 1 10.4 4a6.6 6.6 0 0 0 9.6 10.2z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+</svg>
+
+<div class="wrap">
+
+  <header class="hero">
+    <h1>The mark, <em>at every size.</em></h1>
+    <p>
+      The mobile icon is not a new logo — it is the RS ligature from the brand kit, re-cut for
+      the two things a launcher does differently: <b>masking</b> and <b>small sizes</b>. The splash
+      is the same mark over the same four bands, held for the shortest time the platform allows.
+    </p>
+    <div class="metas">
+      <span class="chip">RS ligature · Outfit ExtraBold</span>
+      <span class="chip">Blue · Purple · Brown · Black</span>
+      <span class="chip">66 dp safe circle</span>
+      <span class="chip">Belt palette</span>
+    </div>
+  </header>
+
+  <!-- ANATOMY -->
+  <section class="sec">
+    <div class="sechead">
+      <div>
+        <h2>Icon anatomy</h2>
+        <p>The launcher scales and masks the asset. Everything meaningful has to survive inside the 66 dp safe circle.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="anat">
+      <div class="anatstage">
+        <div class="cross-h"></div><div class="cross-v"></div>
+        <div class="safe"></div>
+        <div class="mark"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div>
+        <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+      </div>
+      <div class="spec">
+        <div><b>108 dp</b><small>Adaptive canvas. The launcher crops this to its own mask.</small></div>
+        <div><b>66 dp</b><small>Safe circle. Nothing may be clipped here by any mask.</small></div>
+        <div><b>60 dp</b><small>Actual mark width. Leaves 3 dp of clearance inside the safe circle.</small></div>
+        <div><b>23.5 %</b><small>Brand squircle radius (120.32 on a 512 tile). Only used where we control the shape.</small></div>
+        <div><b>#FFFFFF</b><small>Mark colour on every platform. Never tinted in the foreground layer.</small></div>
+        <div><b>4 bands</b><small>Equal-width blue, purple, brown and black — the belt colours already used by the Belts screen.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ICON VARIANTS -->
+  <section class="sec">
+    <div class="sechead">
+      <div>
+        <h2>One mark, three deliveries</h2>
+        <p>We control the tile on iOS and in the store listing. On Android we hand the launcher two layers and let it decide the shape.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="grid3">
+      <article class="card">
+        <div class="lab"><b>iOS · 1024</b><span>opaque square</span></div>
+        <div class="showtile ios"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div>
+        <p class="cap">Full-bleed vertical bands. No rounded corners in the source — the home screen applies its own superellipse. Any transparent pixel here renders black on iOS.</p>
+      </article>
+
+      <article class="card">
+        <div class="lab"><b>Store · 512</b><span>squircle</span></div>
+        <div class="showtile squircle"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div>
+        <p class="cap">Google Play and web sharing keep our 23.5 % squircle. Transparent corners are fine in this context, not in the iOS source.</p>
+      </article>
+
+      <article class="card">
+        <div class="lab"><b>Adaptive · 108 dp</b><span>2 layers</span></div>
+        <div class="masks">
+          <div class="mask"><div class="box circle"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><small>Circle</small></div>
+          <div class="mask"><div class="box sq"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><small>Squircle</small></div>
+          <div class="mask"><div class="box round"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><small>Rounded</small></div>
+        </div>
+        <p class="cap">Foreground is a transparent white mark over the four-band background. The third layer is monochrome for Android 13 themed icons — it is tinted by the system, so only its alpha matters.</p>
+      </article>
+    </div>
+
+    <div class="sizes">
+      <div class="sizebox"><div class="holder s48"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><div><b>48 px</b><small>Notification / settings</small></div></div>
+      <div class="sizebox"><div class="holder s60"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><div><b>60 px</b><small>iPhone home screen</small></div></div>
+      <div class="sizebox"><div class="holder s72"><svg class="mk" viewBox="0 0 512 512"><use href="#rs-mark"/></svg></div><div><b>72 px</b><small>Android launcher</small></div></div>
+    </div>
+  </section>
+
+  <!-- SPLASH -->
+  <section class="sec">
+    <div class="sechead">
+      <div>
+        <h2>Splash screens</h2>
+        <p>Instant, static, and on-brand. No animation and no network call — the splash ends when the bundled snapshot is ready.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="splashes">
+      <div class="splashwrap">
+        <div class="phone">
+          <div class="screen">
+            <span class="island"></span>
+            <svg class="splash-mark" viewBox="0 0 512 512"><use href="#rs-mark"/></svg>
+            <svg class="splash-wm" viewBox="1328 -621.35 4055 634"><use href="#rs-word" x="-24" y="-735.35" width="5430.98" height="772.02"/></svg>
+            <div class="splash-tag">SUBMISSION GRAPPLING, MAPPED</div>
+          </div>
+        </div>
+        <div class="splash-info">
+          <h4>Android 12+</h4>
+          <p>Same artwork as iOS. <b>MainActivity</b> paints the four bands as its window background before Compose starts, then holds the identical artwork in Compose for 850 ms. No second activity, so there is no black window handoff.</p>
+          <ul>
+            <li>Four <b>full-bleed bands</b> and the same centred lockup</li>
+            <li>Artwork is both the window background and a Compose overlay</li>
+            <li>Platform splash uses the leading blue with <b>no icon or branding</b></li>
+            <li>850 ms hold inside the same activity</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="splashwrap">
+        <div class="phone">
+          <div class="screen">
+            <span class="island"></span>
+            <svg class="splash-mark" viewBox="0 0 512 512"><use href="#rs-mark"/></svg>
+            <svg class="splash-wm" viewBox="1328 -621.35 4055 634"><g transform="translate(1269.028 0)"><path d="M140 0V1440H748Q769 1440 804.5 1438.5Q840 1437 868 1432Q997 1412 1079.5 1347Q1162 1282 1201 1183.5Q1240 1085 1240 964Q1240 783 1150 654.5Q1060 526 868 496L748 488H412V0ZM952 0 668 586 948 640 1260 0ZM412 742H736Q757 742 782 744Q807 746 828 752Q883 767 913 802.5Q943 838 954.5 881.5Q966 925 966 964Q966 1003 954.5 1046.5Q943 1090 913 1125.5Q883 1161 828 1176Q807 1182 782 1184Q757 1186 736 1186H412Z M1954 -30Q1791 -30 1668 43Q1545 116 1476.5 244.5Q1408 373 1408 540Q1408 709 1478 837.5Q1548 966 1671 1038Q1794 1110 1954 1110Q2117 1110 2240.5 1037Q2364 964 2433 835.5Q2502 707 2502 540Q2502 372 2432.5 243.5Q2363 115 2239.5 42.5Q2116 -30 1954 -30ZM1954 224Q2085 224 2149.5 312.5Q2214 401 2214 540Q2214 684 2148.5 770Q2083 856 1954 856Q1865 856 1808 816Q1751 776 1723.5 705Q1696 634 1696 540Q1696 395 1761.5 309.5Q1827 224 1954 224Z M2730 0V1470H3002V0Z M3310 0V1470H3582V0Z M4414 -30Q4254 -30 4125.5 26.5Q3997 83 3914.5 188.5Q3832 294 3810 440L4094 482Q4124 358 4218 291Q4312 224 4432 224Q4499 224 4562 245Q4625 266 4665.5 307Q4706 348 4706 408Q4706 430 4699.5 450.5Q4693 471 4678 489Q4663 507 4635.5 523Q4608 539 4566 552L4192 662Q4150 674 4094.5 696Q4039 718 3987 759Q3935 800 3900.5 867.5Q3866 935 3866 1038Q3866 1183 3939 1279Q4012 1375 4134 1422Q4256 1469 4404 1468Q4553 1466 4670 1417Q4787 1368 4866 1274.5Q4945 1181 4980 1046L4686 996Q4670 1066 4627 1114Q4584 1162 4524.5 1187Q4465 1212 4400 1214Q4336 1216 4279.5 1196.5Q4223 1177 4187.5 1140Q4152 1103 4152 1052Q4152 1005 4181 975.5Q4210 946 4254 928Q4298 910 4344 898L4594 830Q4650 815 4718 790.5Q4786 766 4848.5 722.5Q4911 679 4951.5 608Q4992 537 4992 428Q4992 312 4943.5 225.5Q4895 139 4813 82.5Q4731 26 4627.5 -2Q4524 -30 4414 -30Z M5702 -30Q5536 -30 5409.5 41.5Q5283 113 5211.5 238.5Q5140 364 5140 526Q5140 703 5210 834Q5280 965 5403 1037.5Q5526 1110 5686 1110Q5856 1110 5975 1030Q6094 950 6151 805Q6208 660 6191 464H5922V564Q5922 729 5869.5 801.5Q5817 874 5698 874Q5559 874 5493.5 789.5Q5428 705 5428 540Q5428 389 5493.5 306.5Q5559 224 5686 224Q5766 224 5823 259Q5880 294 5910 360L6182 282Q6121 134 5989.5 52Q5858 -30 5702 -30ZM5344 464V666H6060V464Z M7140 0V510Q7140 547 7136 604.5Q7132 662 7111 720Q7090 778 7042.5 817Q6995 856 6908 856Q6873 856 6833 845Q6793 834 6758 802.5Q6723 771 6700.5 710Q6678 649 6678 548L6522 622Q6522 750 6574 862Q6626 974 6730.5 1043Q6835 1112 6994 1112Q7121 1112 7201 1069Q7281 1026 7325.5 960Q7370 894 7389 822.5Q7408 751 7412 692Q7416 633 7416 606V0ZM6402 0V1080H6644V722H6678V0Z M8086 -30Q7882 -30 7756.5 62.5Q7631 155 7604 324L7882 366Q7899 290 7957.5 247Q8016 204 8106 204Q8180 204 8220 232.5Q8260 261 8260 312Q8260 344 8244 363.5Q8228 383 8172.5 402Q8117 421 8000 452Q7868 486 7789 528Q7710 570 7675 628.5Q7640 687 7640 770Q7640 874 7693 950.5Q7746 1027 7842.5 1068.5Q7939 1110 8070 1110Q8197 1110 8295 1071Q8393 1032 8453.5 960Q8514 888 8528 790L8250 740Q8243 800 8198 835Q8153 870 8076 876Q8001 881 7955.5 856Q7910 831 7910 784Q7910 756 7929.5 737Q7949 718 8010.5 698Q8072 678 8198 646Q8321 614 8395.5 571.5Q8470 529 8504 469.5Q8538 410 8538 326Q8538 160 8418 65Q8298 -30 8086 -30Z M9248 -30Q9082 -30 8955.5 41.5Q8829 113 8757.5 238.5Q8686 364 8686 526Q8686 703 8756 834Q8826 965 8949 1037.5Q9072 1110 9232 1110Q9402 1110 9521 1030Q9640 950 9697 805Q9754 660 9737 464H9468V564Q9468 729 9415.5 801.5Q9363 874 9244 874Q9105 874 9039.5 789.5Q8974 705 8974 540Q8974 389 9039.5 306.5Q9105 224 9232 224Q9312 224 9369 259Q9426 294 9456 360L9728 282Q9667 134 9535.5 52Q9404 -30 9248 -30ZM8890 464V666H9606V464Z" fill="#ffffff"  transform="translate(0.0 0.0) scale(0.422337 -0.422337)"/></g></svg>
+            <div class="splash-tag">SUBMISSION GRAPPLING, MAPPED</div>
+          </div>
+        </div>
+        <div class="splash-info">
+          <h4>iOS</h4>
+          <p>We control the launch screen, so it carries the full lockup. The wordmark is the outlined brand asset — never system text.</p>
+          <ul>
+            <li><b>Four full-bleed bands</b>, identical in light and dark</li>
+            <li>Mark 350 px on a 1290 px canvas, centred above the wordmark</li>
+            <li>79 px of optical space between mark and wordmark</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HANDOFF -->
+  <section class="sec">
+    <div class="sechead">
+      <div>
+        <h2>Handoff</h2>
+        <p>Sources live in <b style="color:var(--tx);font-weight:600">brand/out/mobile/</b>. Regenerate everything with <code>node brand/src/mobile_assets.js</code>.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <table>
+      <thead><tr><th style="width:33%">File</th><th style="width:19%">Size</th><th>Use</th></tr></thead>
+      <tbody>
+        <tr><td>icon-ios-1024.png</td><td>1024 × 1024</td><td>App Store source. Opaque full-bleed bands, no pre-masked corners.</td></tr>
+        <tr><td>icon-android-store-512.png</td><td>512 × 512</td><td>Google Play listing and share previews. Brand squircle on transparency.</td></tr>
+        <tr><td>ic_launcher_foreground-*.png</td><td>108 / 162 / 216 / 324 / 432</td><td>Android adaptive foreground, mdpi → xxxhdpi. Transparent, white mark.</td></tr>
+        <tr><td>splash_icon_striped-*.png</td><td>108 / 162 / 216 / 324 / 432</td><td>Android 12+ splash icon: four bands with the white mark, mdpi → xxxhdpi.</td></tr>
+        <tr><td>splash-branding-600x150.png</td><td>600 × 150</td><td>Transparent wordmark + tagline. Retained as the earlier system-splash option; not used by the full-bleed launch.</td></tr>
+        <tr><td>splash-full-1080x1920.png</td><td>1080 × 1920</td><td>Full-bleed artwork behind SplashActivity and MainActivity; the whole Android launch.</td></tr>
+        <tr><td>splash-android-1080x1920.png</td><td>1080 × 1920</td><td>Design reference; the implementation uses splash-full as a window background.</td></tr>
+        <tr><td>splash-ios-1290x2796.png</td><td>1290 × 2796</td><td>Design reference for the launch screen. Implementation should be a storyboard with vector assets.</td></tr>
+        <tr><td>svg/*.svg</td><td>vector</td><td>Editable sources for every asset above, generated from the brand mark.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- RULES -->
+  <section class="sec">
+    <div class="sechead"><div><h2>Rules</h2><p>The mark is an interlace. Most icon mistakes come from treating it as two adjacent letters.</p></div></div>
+    <div class="hr"></div>
+    <div class="dodont">
+      <div class="dd good">
+        <h3>Do</h3>
+        <ul>
+          <li>Keep the whole mark inside the 66 dp safe circle on every mask.</li>
+          <li>Keep the four bands equal width; the knocked-out S channel picks up the band underneath it.</li>
+          <li>Ship the iOS source as an opaque square and let the OS mask it.</li>
+          <li>Re-export from <code>mobile_assets.js</code> when the brand mark changes.</li>
+        </ul>
+      </div>
+      <div class="dd bad">
+        <h3>Don't</h3>
+        <ul>
+          <li>Don't put the wordmark inside the adaptive foreground — it becomes unreadable at launcher size.</li>
+          <li>Don't put bands in the foreground layer; the knockout needs a flat backdrop with the bands behind it.</li>
+          <li>Don't re-typeset "RS" in another font. The interlace is the identity.</li>
+          <li>Don't add shadows, strokes or a second colour to the mark.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <b>RollSense Mobile — Icon &amp; Splash v1.0.</b> Generated from the RS ligature in <b>brand/out/favicon.svg</b>
+    and the outlined wordmark in <b>brand/out/logo-light.svg</b>. No new hues, no runtime font dependency.
+  </footer>
+</div>
+
+<script>
+const root = document.documentElement;
+function setTheme(t){
+  root.dataset.theme = t;
+  document.getElementById('tl').textContent = t === 'dark' ? 'Dark' : 'Light';
+  document.getElementById('ti').innerHTML = '<use href="#' + (t === 'dark' ? 'i-moon' : 'i-sun') + '"/>';
+}
+document.getElementById('themeBtn').addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+</script>
+</body>
+</html>

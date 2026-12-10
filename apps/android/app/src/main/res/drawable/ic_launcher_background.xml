@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Four equal vertical bands: the BJJ belt colours already used by the Belts
+     screen. Vector so every launcher mask gets crisp edges at any density. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h27v108H0z" android:fillColor="#2563EB" />
+    <path android:pathData="M27,0h27v108H27z" android:fillColor="#7C3AED" />
+    <path android:pathData="M54,0h27v108H54z" android:fillColor="#78350F" />
+    <path android:pathData="M81,0h27v108H81z" android:fillColor="#111827" />
+</vector>

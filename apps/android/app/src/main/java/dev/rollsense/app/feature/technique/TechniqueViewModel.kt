@@ -5,7 +5,11 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dev.rollsense.app.core.data.CatalogueRepository
+import dev.rollsense.app.core.data.ProgressRepository
+import dev.rollsense.app.core.data.RecentStore
 import dev.rollsense.app.core.model.ApiError
+import dev.rollsense.app.core.model.Belt
+import dev.rollsense.app.core.model.LearningState
 import dev.rollsense.app.core.model.Technique
 import dev.rollsense.app.core.network.ApiException
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -35,6 +39,8 @@ sealed interface TechniqueUiState {
 @HiltViewModel
 class TechniqueViewModel @Inject constructor(
     private val repository: CatalogueRepository,
+    private val recentStore: RecentStore,
+    private val progressRepository: ProgressRepository,
     savedStateHandle: SavedStateHandle,
 ) : ViewModel() {
 
@@ -42,6 +48,13 @@ class TechniqueViewModel @Inject constructor(
 
     private val refreshing = MutableStateFlow(false)
     private val lastError = MutableStateFlow<ApiError?>(null)
+
+    /**
+     * The belt as the server last reported it, captured when the technique is
+     * marked so a later rule-set correction cannot move the history.
+     */
+    @Volatile
+    private var currentBelt: Belt = Belt.UNKNOWN
 
     val state: StateFlow<TechniqueUiState> =
         combine(repository.observeTechnique(slug), refreshing, lastError) { technique, isRefreshing, error ->
@@ -58,8 +71,39 @@ class TechniqueViewModel @Inject constructor(
             initialValue = TechniqueUiState.Loading,
         )
 
+    /** The learner's state for this technique. Local, instant, reversible. */
+    val learningState: StateFlow<LearningState> = progressRepository.observeState(slug)
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5_000),
+            initialValue = LearningState.NEW,
+        )
+
     init {
+        // Home offers the last opened record back as "pick up where you left
+        // off". Recording it from the *observed* technique rather than from a
+        // successful refresh means the card still updates for a learner in a
+        // basement with no signal (review finding F9).
+        viewModelScope.launch {
+            repository.observeTechnique(slug).collect { technique ->
+                if (technique == null) return@collect
+                currentBelt = technique.beltCategory
+                recentStore.record(technique.slug, technique.name)
+            }
+        }
         refresh()
+    }
+
+    /**
+     * Sets the learner's state for this technique.
+     *
+     * The write is local and immediate — no network round trip, because there
+     * is no server to write to (principle G1). Marking must work in a basement.
+     */
+    fun mark(state: LearningState) {
+        viewModelScope.launch {
+            progressRepository.setState(slug, state, currentBelt)
+        }
     }
 
     fun refresh() {

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 192">
+<defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0.0000" stop-color="#2563EB"/><stop offset="0.2500" stop-color="#2563EB"/><stop offset="0.2500" stop-color="#7C3AED"/><stop offset="0.5000" stop-color="#7C3AED"/><stop offset="0.5000" stop-color="#78350F"/><stop offset="0.7500" stop-color="#78350F"/><stop offset="0.7500" stop-color="#111827"/><stop offset="1.0000" stop-color="#111827"/>
+</linearGradient></defs><rect width="108" height="192" fill="url(#tile)"/></svg>

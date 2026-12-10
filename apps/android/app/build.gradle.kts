@@ -18,6 +18,9 @@ val localProperties = Properties().apply {
 }
 val debugApiBaseUrl: String = localProperties.getProperty("rollsense.api.debug") ?: "http://10.0.2.2:8000/"
 val releaseApiBaseUrl: String = localProperties.getProperty("rollsense.api.release") ?: "https://api.rollsense.app/"
+// Google Cloud Web OAuth client ID, shared by Credential Manager and the API's
+// ID-token verification. Empty means sign-in is disabled with a clear message.
+val googleWebClientId: String = localProperties.getProperty("rollsense.google.webClientId") ?: ""
 
 android {
     namespace = "dev.rollsense.app"
@@ -37,12 +40,14 @@ android {
             applicationIdSuffix = ".debug"
             isMinifyEnabled = false
             buildConfigField("String", "API_BASE_URL", "\"$debugApiBaseUrl\"")
+            buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"$googleWebClientId\"")
         }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             buildConfigField("String", "API_BASE_URL", "\"$releaseApiBaseUrl\"")
+            buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"$googleWebClientId\"")
         }
     }
 
@@ -63,6 +68,16 @@ android {
     packaging {
         resources.excludes += setOf("/META-INF/{AL2.0,LGPL2.1}", "/META-INF/LICENSE*")
     }
+
+    sourceSets {
+        // MigrationTestHelper reads the exported schemas from the test
+        // APK's assets, at <database class path>/<version>.json. The schema
+        // directory is already the Room export target, so it is reused here
+        // rather than copied.
+        getByName("androidTest") {
+            assets.srcDirs(files("$projectDir/schemas"))
+        }
+    }
 }
 
 ksp {
@@ -76,6 +91,12 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.credentials)
+    implementation(libs.androidx.credentials.play.services)
+    implementation(libs.googleid)
+
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
 
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.ui)
@@ -109,5 +130,6 @@ dependencies {
     testImplementation(libs.okhttp.mockwebserver)
     androidTestImplementation(libs.androidx.test.junit)
     androidTestImplementation(libs.espresso.core)
+    androidTestImplementation(libs.room.testing)
     androidTestImplementation(platform(libs.compose.bom))
 }

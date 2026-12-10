@@ -3,4 +3,10 @@
     <color name="ink_50">#F8FAFC</color>
     <color name="ink_900">#0F172A</color>
     <color name="brand_600">#4F46E5</color>
+    <!-- field behind the Android 12+ striped splash icon: brand indigo,
+         chosen so the black band does not disappear into the background -->
+    <color name="splash_field">#4F46E5</color>
+    <!-- Android 12+ system splash for the full-bleed launch activity. It must
+         match the first band so the neutral system frame blends away. -->
+    <color name="splash_lead">#2563EB</color>
 </resources>

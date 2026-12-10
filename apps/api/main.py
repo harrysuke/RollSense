@@ -6,6 +6,7 @@ import base64
 import json
 import os
 import re
+import uuid
 from contextlib import asynccontextmanager
 from typing import Any
 
@@ -15,7 +16,15 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, PlainTextResponse
 from pydantic import BaseModel, Field
 
-from auth import COOKIE_NAME, SESSION_TTL, create_session, optional_user, require_role
+from auth import (
+    COOKIE_NAME,
+    SESSION_TTL,
+    create_session,
+    optional_user,
+    require_role,
+    revoke_session,
+    verify_google_id_token,
+)
 from belts import BELT_METHOD, belt_definitions, derive_belt_categories
 from dashboard import compute_dashboard
 from database import alias_key, audit, db, enqueue_outbox, initialize, utcnow
@@ -300,8 +309,66 @@ def demo_login(payload: DemoLogin, response: Response):
     return result
 
 
+class GoogleLogin(BaseModel):
+    id_token: str = Field(..., min_length=10)
+
+
+@app.post("/v1/auth/google")
+def google_login(payload: GoogleLogin, response: Response):
+    """Exchange a verified Google ID token for a RollSense session.
+
+    The Android app gets the token from Credential Manager. Verification is
+    server-side: audience, issuer, expiry and signature all come from the
+    signed token, not from anything the client asserts about itself.
+    """
+    claims = verify_google_id_token(payload.id_token)
+    email = claims["email"].strip().lower()
+
+    with db() as conn:
+        user = conn.execute(
+            "SELECT id, email, display_name, role FROM users "
+            "WHERE email = ? AND banned_at IS NULL",
+            (email,),
+        ).fetchone()
+        if not user:
+            # First Google sign-in becomes a READER. Elevated roles still come
+            # from the existing moderation flow, never from the IdP claims.
+            uid = f"user-google-{uuid.uuid4().hex[:16]}"
+            name = str(claims.get("name") or email.split("@")[0]).strip()[:80]
+            conn.execute(
+                "INSERT INTO users(id, email, display_name, password_hash, role, created_at) "
+                "VALUES (?,?,?,?,?,?)",
+                (uid, email, name, None, "READER", utcnow()),
+            )
+            user = conn.execute(
+                "SELECT id, email, display_name, role FROM users WHERE id = ?",
+                (uid,),
+            ).fetchone()
+        result = dict(user)
+
+    token = create_session(result["email"], result["role"])
+    response.set_cookie(
+        COOKIE_NAME, token,
+        max_age=SESSION_TTL, httponly=True, samesite="lax", secure=False, path="/",
+    )
+    return {
+        "access_token": token,
+        "token_type": "Bearer",
+        "expires_in": SESSION_TTL,
+        "user": result,
+    }
+
+
 @app.post("/v1/auth/logout")
-def logout(response: Response):
+def logout(request: Request, response: Response):
+    # Revoke the credential the caller presents, so sign-out kills the bearer
+    # token the Android client copied off the login response. The cookie wins
+    # when present: the Android interceptor attaches a bearer to every request,
+    # and a stale token must not be able to revoke an unrelated live session.
+    cookie = request.cookies.get(COOKIE_NAME)
+    authorization = request.headers.get("Authorization", "")
+    bearer = authorization[7:].strip() if authorization.lower().startswith("bearer ") else None
+    revoke_session(cookie or bearer)
     response.delete_cookie(COOKIE_NAME, path="/")
     return {"ok": True}
 

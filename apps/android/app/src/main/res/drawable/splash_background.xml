@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-bleed splash artwork, shared by every API level. It is MainActivity's
+     window background, so the pixels exist before any view is inflated, and
+     the same drawable is drawn by Compose for the short hold. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap
+            android:src="@drawable/splash_full"
+            android:gravity="fill" />
+    </item>
+</layer-list>

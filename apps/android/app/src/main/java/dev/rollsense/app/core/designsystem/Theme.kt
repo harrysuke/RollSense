@@ -11,95 +11,150 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
 /**
- * Colours Material 3 has no slot for. `cta` exists because the web app keeps
- * solid call-to-action buttons on indigo-600 in both themes — the dark theme
- * lightens `primary` for text contrast, and a filled button inheriting that
- * light indigo would stop reading as the brand.
+ * Tokens Material 3 has no slot for.
+ *
+ * Material's scheme covers primary/surface/outline, but this design leans on a
+ * four-step surface ramp, a three-step text ramp and a hairline pair. Squeezing
+ * those into `surfaceVariant`/`outline` would make the light theme fight the
+ * dark one, so they get their own bag.
  */
 @Immutable
 data class ExtendedColors(
-    val cta: Color,
-    val onCta: Color,
-    val legal: Color,
-    val restricted: Color,
-    val illegal: Color,
-    val stale: Color,
-)
-
-private val LightExtended = ExtendedColors(
-    cta = Brand600,
-    onCta = Color.White,
-    legal = Emerald700,
-    restricted = Amber700,
-    illegal = Rose700,
-    stale = Amber700,
+    val surface2: Color,
+    val surface3: Color,
+    val line: Color,
+    val line2: Color,
+    val text: Color,
+    val text2: Color,
+    val text3: Color,
+    val brand: Color,
+    val brandSolid: Color,
+    val brandSoft: Color,
+    val onBrandSolid: Color,
+    val emerald: Color,
+    val amber: Color,
+    val rose: Color,
+    val sky: Color,
+    val violet: Color,
+    val teal: Color,
+    val tabBar: Color,
 )
 
 private val DarkExtended = ExtendedColors(
-    cta = Brand600,
-    onCta = Color.White,
-    legal = Color(0xFF6EE7B7),
-    restricted = Color(0xFFFCD34D),
-    illegal = Color(0xFFFDA4AF),
-    stale = Color(0xFFFCD34D),
+    surface2 = MatSurface2,
+    surface3 = MatSurface3,
+    line = MatLine,
+    line2 = MatLine2,
+    text = MatText,
+    text2 = MatText2,
+    text3 = MatText3,
+    brand = Brand300,
+    brandSolid = Brand600,
+    brandSoft = Color(0x2E6366F1),
+    onBrandSolid = Color.White,
+    emerald = EmeraldDark,
+    amber = AmberDark,
+    rose = RoseDark,
+    sky = SkyDark,
+    violet = VioletDark,
+    teal = TealDark,
+    tabBar = MatTabBar,
 )
 
-val LocalExtendedColors = staticCompositionLocalOf { LightExtended }
+private val LightExtended = ExtendedColors(
+    surface2 = DaySurface2,
+    surface3 = DaySurface3,
+    line = DayLine,
+    line2 = DayLine2,
+    text = DayText,
+    text2 = DayText2,
+    text3 = DayText3,
+    brand = Brand600,
+    brandSolid = Brand600,
+    brandSoft = Color(0x1A4F46E5),
+    onBrandSolid = Color.White,
+    emerald = EmeraldLight,
+    amber = AmberLight,
+    rose = RoseLight,
+    sky = SkyLight,
+    violet = VioletLight,
+    teal = TealLight,
+    tabBar = DayTabBar,
+)
+
+val LocalExtendedColors = staticCompositionLocalOf { DarkExtended }
+
+/** Auto / Light / Dark, as the Profile screen's Appearance row exposes it. */
+enum class ThemeMode { AUTO, LIGHT, DARK }
+
+@Immutable
+data class ThemeController(
+    val mode: ThemeMode,
+    val setMode: (ThemeMode) -> Unit,
+)
+
+val LocalThemeController = staticCompositionLocalOf {
+    ThemeController(ThemeMode.AUTO) {}
+}
+
+private val DarkScheme = darkColorScheme(
+    primary = Brand300,
+    onPrimary = MatBg,
+    primaryContainer = Color(0xFF27235E),
+    onPrimaryContainer = Brand200,
+    secondary = EmeraldDark,
+    onSecondary = Color(0xFF062E24),
+    secondaryContainer = Color(0xFF064E3B),
+    onSecondaryContainer = Color(0xFFA7F3D0),
+    tertiary = AmberDark,
+    onTertiary = Color(0xFF451A03),
+    tertiaryContainer = Color(0xFF451A03),
+    onTertiaryContainer = Color(0xFFFCD34D),
+    error = RoseDark,
+    onError = Color(0xFF4C0519),
+    errorContainer = Color(0xFF4C0519),
+    onErrorContainer = Color(0xFFFFE4E6),
+    background = MatBg,
+    onBackground = MatText,
+    surface = MatSurface,
+    onSurface = MatText,
+    surfaceVariant = MatSurface2,
+    onSurfaceVariant = MatText2,
+    outline = Color(0xFF2A3448),
+    outlineVariant = MatSurface3,
+)
 
 private val LightScheme = lightColorScheme(
     primary = Brand600,
     onPrimary = Color.White,
     primaryContainer = Brand50,
     onPrimaryContainer = Brand900,
-    secondary = Emerald500,
+    secondary = EmeraldLight,
     onSecondary = Color.White,
     secondaryContainer = Color(0xFFECFDF5),
-    onSecondaryContainer = Emerald700,
-    tertiary = Amber500,
-    onTertiary = Ink900,
+    onSecondaryContainer = Color(0xFF047857),
+    tertiary = AmberLight,
+    onTertiary = Color.White,
     tertiaryContainer = Color(0xFFFFFBEB),
-    onTertiaryContainer = Amber700,
-    error = Rose700,
+    onTertiaryContainer = Color(0xFFB45309),
+    error = RoseLight,
     onError = Color.White,
-    background = Ink50,
-    onBackground = Ink900,
-    surface = Color.White,
-    onSurface = Ink900,
-    surfaceVariant = Ink100,
-    onSurfaceVariant = Ink600,
-    outline = Ink200,
-    outlineVariant = Ink100,
-)
-
-private val DarkScheme = darkColorScheme(
-    primary = Brand300,
-    onPrimary = Brand900,
-    primaryContainer = Color(0xFF27235E),
-    onPrimaryContainer = Brand200,
-    secondary = Color(0xFF34D399),
-    onSecondary = Color(0xFF062E24),
-    secondaryContainer = Color(0xFF064E3B),
-    onSecondaryContainer = Color(0xFFA7F3D0),
-    tertiary = Color(0xFFFBBF24),
-    onTertiary = Color(0xFF451A03),
-    tertiaryContainer = Color(0xFF451A03),
-    onTertiaryContainer = Color(0xFFFCD34D),
-    error = Color(0xFFFDA4AF),
-    onError = Color(0xFF4C0519),
-    background = DarkBackground,
-    onBackground = DarkOnSurface,
-    surface = DarkSurface,
-    onSurface = DarkOnSurface,
-    surfaceVariant = DarkSurfaceVariant,
-    onSurfaceVariant = Color(0xFFBAC5D5),
-    outline = DarkOutline,
-    outlineVariant = DarkSurfaceVariant,
+    errorContainer = Color(0xFFFFE4E6),
+    onErrorContainer = Color(0xFF9F1239),
+    background = DayBg,
+    onBackground = DayText,
+    surface = DaySurface,
+    onSurface = DayText,
+    surfaceVariant = DaySurface2,
+    onSurfaceVariant = DayText2,
+    outline = Color(0xFFCBD5E1),
+    outlineVariant = DaySurface3,
 )
 
 /**
- * Dynamic colour is intentionally not supported: Material You would repaint the
+ * Dynamic colour is deliberately not supported: Material You would repaint the
  * brand indigo with the user's wallpaper, and indigo-vs-emerald carries meaning
- * (brand vs legal). Light / dark / system only.
+ * (brand vs legal). Auto / Light / Dark only.
  */
 @Composable
 fun RollSenseTheme(
@@ -116,3 +171,8 @@ fun RollSenseTheme(
         )
     }
 }
+
+/** Shortcut for the extended tokens, matching how `MaterialTheme` is read. */
+val MaterialTheme.extended: ExtendedColors
+    @Composable
+    get() = LocalExtendedColors.current

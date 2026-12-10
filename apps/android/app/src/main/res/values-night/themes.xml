@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Pre-Compose window on a dark-mode device. Matches DarkBackground in
-         core/designsystem/Color.kt so there is no flash before first frame. -->
+    <!-- Pre-Compose window on a dark-mode device. The splash is brand indigo in
+         both themes; Compose takes over with DarkBackground on the first frame. -->
     <style name="Theme.RollSense" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/ink_900</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">false</item>

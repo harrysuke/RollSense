@@ -9,13 +9,16 @@ import dev.rollsense.app.core.model.Graph
 import dev.rollsense.app.core.model.GraphEdge
 import dev.rollsense.app.core.model.GraphNode
 import dev.rollsense.app.core.model.Position
+import dev.rollsense.app.core.model.Route
 import dev.rollsense.app.core.model.SearchHit
 import dev.rollsense.app.core.model.Technique
+import dev.rollsense.app.core.model.TechniqueLink
 import dev.rollsense.app.core.model.TechniqueStub
 import dev.rollsense.app.core.model.TransitionType
 import dev.rollsense.app.core.network.RollSenseApi
 import dev.rollsense.app.core.network.apiCall
 import dev.rollsense.app.core.network.toDomain
+import dev.rollsense.app.core.network.toRoutes
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
@@ -62,7 +65,51 @@ class CatalogueRepository @Inject constructor(
             }
         }
 
+    /** One position, or null when the slug is unknown to this device. */
+    fun observePosition(slug: String): Flow<Position?> =
+        dao.observePosition(slug).map { entity ->
+            entity?.let {
+                Position(
+                    id = it.id,
+                    slug = it.slug,
+                    name = it.name,
+                    category = it.category,
+                    context = it.context,
+                    description = it.description,
+                    incoming = it.incoming,
+                    outgoing = it.outgoing,
+                )
+            }
+        }
+
+    /**
+     * The techniques that can be reached *from* one position.
+     *
+     * Built from the cached transitions, so it is a subset by design — a
+     * technique whose detail has never been fetched contributes no edges.
+     * The screen labels that rather than pretending the list is complete.
+     */
+    suspend fun transitionsFrom(slug: String): List<TechniqueLink> {
+        val byId = dao.techniques().associateBy { it.id }
+        return dao.transitionsFrom(slug).mapNotNull { transition ->
+            val owner = byId[transition.techniqueId] ?: return@mapNotNull null
+            TechniqueLink(
+                slug = owner.slug,
+                name = owner.name,
+                relation = transition.type,
+                weight = 1.0,
+            )
+        }
+    }
+
     suspend fun techniqueCount(): Int = dao.techniqueCount()
+
+    /** How many techniques can be opened in full without a network. */
+    fun observeDetailedCount(): Flow<Int> = dao.observeDetailedCount()
+
+    /** Catalogue rows still missing their detail payload. */
+    fun observeUncached(limit: Int = 3): Flow<List<TechniqueStub>> =
+        dao.observeUncached(limit).map { rows -> rows.map(TechniqueEntity::toStub) }
 
     // --- writes -------------------------------------------------------------
 
@@ -189,6 +236,18 @@ class CatalogueRepository @Inject constructor(
         return Result.success(localGraph(fromSlug, depth))
     }
 
+    // --- routes -------------------------------------------------------------
+
+    /**
+     * Reviewed routes between two positions, shortest first. Unlike the graph
+     * this has no offline fallback: a locally assembled path would be a guess
+     * over a partial edge set, and a wrong route is worse than no route.
+     */
+    suspend fun paths(fromSlug: String, toSlug: String, maxHops: Int = 3): Result<List<Route>> {
+        val remote = apiCall { api.paths(from = fromSlug, to = toSlug, maxHops = maxHops.coerceIn(1, 5)) }
+        return remote.map { it.toRoutes() }
+    }
+
     /**
      * Offline graph built from cached transitions. It is intentionally a subset:
      * only edges belonging to techniques whose detail has been fetched exist
@@ -196,6 +255,10 @@ class CatalogueRepository @Inject constructor(
      */
     private suspend fun localGraph(fromSlug: String, depth: Int): Graph {
         val positions = dao.positions().associateBy { it.slug }
+        // The server's graph payload names each edge with the technique that
+        // produced it. Resolving that from the local cache keeps the offline
+        // graph just as linkable as the online one (review finding F7).
+        val techniqueById = dao.techniques().associateBy { it.id }
         val bySource = dao.allTransitions().groupBy { it.fromSlug }
 
         val nodes = LinkedHashMap<String, GraphNode>()
@@ -219,13 +282,14 @@ class CatalogueRepository @Inject constructor(
             val next = mutableListOf<String>()
             for (slug in frontier) {
                 for (transition in bySource[slug].orEmpty()) {
+                    val owner = techniqueById[transition.techniqueId]
                     edges[transition.id] = GraphEdge(
                         id = transition.id,
                         source = transition.fromSlug,
                         target = transition.toSlug,
                         type = TransitionType.parse(transition.type),
-                        techniqueSlug = "",
-                        label = transition.fromName,
+                        techniqueSlug = owner?.slug ?: "",
+                        label = owner?.name ?: transition.fromName,
                     )
                     nodeFor(transition.fromSlug)
                     nodeFor(transition.toSlug)

@@ -1,26 +1,32 @@
 package dev.rollsense.app.core.data
 
 import dev.rollsense.app.core.database.AliasEntity
+import dev.rollsense.app.core.database.BeltEntity
 import dev.rollsense.app.core.database.LinkEntity
 import dev.rollsense.app.core.database.RuleSetEntity
 import dev.rollsense.app.core.database.StepEntity
 import dev.rollsense.app.core.database.TechniqueEntity
 import dev.rollsense.app.core.database.TechniqueFtsEntity
+import dev.rollsense.app.core.database.TechniqueProgressEntity
 import dev.rollsense.app.core.database.TransitionEntity
 import dev.rollsense.app.core.database.VideoEntity
 import dev.rollsense.app.core.model.Alias
 import dev.rollsense.app.core.model.Belt
+import dev.rollsense.app.core.model.BeltTotal
 import dev.rollsense.app.core.model.Difficulty
+import dev.rollsense.app.core.model.LearningState
 import dev.rollsense.app.core.model.Legality
 import dev.rollsense.app.core.model.RiskLevel
 import dev.rollsense.app.core.model.RuleSetLegality
 import dev.rollsense.app.core.model.Step
 import dev.rollsense.app.core.model.Technique
 import dev.rollsense.app.core.model.TechniqueLink
+import dev.rollsense.app.core.model.TechniqueProgress
 import dev.rollsense.app.core.model.TechniqueStub
 import dev.rollsense.app.core.model.Transition
 import dev.rollsense.app.core.model.TransitionType
 import dev.rollsense.app.core.model.VideoRef
+import dev.rollsense.app.core.network.BeltDto
 import java.text.Normalizer
 import java.util.Locale
 
@@ -125,11 +131,48 @@ fun Technique.toRuleSetEntities(): List<RuleSetEntity> = ruleSets.map {
     RuleSetEntity(id, it.code, it.legality.name, it.minBelt.name, it.notes)
 }
 
+/**
+ * The FTS row for one technique.
+ *
+ * The text is **folded** on the way in, not just on the way out. The FTS4
+ * tokenizer is `simple`, which lowercases ASCII but keeps diacritics, so an
+ * index holding "Jūji-gatame" would never match the folded query "juji" that
+ * [SearchText.ftsQuery] produces. Folding at write time makes the two sides
+ * agree regardless of the tokenizer, and the row is never displayed — it is
+ * only ever matched against — so pre-normalising it costs nothing.
+ *
+ * Review finding F4.
+ */
 fun Technique.toFtsEntity(): TechniqueFtsEntity = TechniqueFtsEntity(
     techniqueId = id,
+    name = SearchText.fold(name),
+    aliases = SearchText.fold(aliases.joinToString(" ") { it.text }),
+    summary = SearchText.fold(summary),
+)
+
+/** A belt row as the server publishes it. */
+fun BeltDto.toEntity(): BeltEntity = BeltEntity(
+    code = code.uppercase(),
+    name = code.lowercase().replaceFirstChar { it.uppercase() },
+    orderIndex = order,
+    count = count,
+)
+
+/** A belt row as the engine consumes it. */
+fun BeltEntity.toTotal(): BeltTotal = BeltTotal(
+    code = Belt.parse(code),
     name = name,
-    aliases = aliases.joinToString(" ") { it.text },
-    summary = summary,
+    orderIndex = orderIndex,
+    count = count,
+)
+
+/** A progress row as the engine consumes it. */
+fun TechniqueProgressEntity.toProgress(): TechniqueProgress = TechniqueProgress(
+    slug = slug,
+    state = LearningState.parse(state),
+    belt = Belt.parse(belt),
+    markedDay = markedAt,
+    updatedAt = updatedAt,
 )
 
 fun TechniqueEntity.assemble(

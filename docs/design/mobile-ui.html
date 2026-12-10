@@ -1,0 +1,2129 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RollSense Mobile — Interface Design v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PAGE CHROME
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+:root{
+  --page-bg:#070A12;
+  --page-panel:#0C111C;
+  --page-panel-2:#101725;
+  --page-line:rgba(255,255,255,.08);
+  --page-line-2:rgba(255,255,255,.14);
+  --page-text:#E9EEF8;
+  --page-muted:#7E8CA3;
+  --page-dim:#5A677D;
+  --accent:#8B8BFF;
+  --accent-soft:rgba(123,123,255,.14);
+  --ok:#34D399;
+
+  /* component-demo tokens: mirror the in-app surface ramp so the samples
+     in the design-system section render exactly as they do on the phone */
+  --surface:#0F1524;
+  --surface-2:#161E2F;
+  --surface-3:#1E2740;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --text:#F1F5FB;
+  --text-2:#9BA9BF;
+  --text-3:#67748B;
+  --brand:#A5B4FC;
+  --brand-solid:#4F46E5;
+  --brand-soft:rgba(99,102,241,.18);
+  --emerald:#34D399;
+  --amber:#FBBF24;
+  --rose:#FB7185;
+}
+html[data-theme="light"]{
+  --page-bg:#EEF0F6;
+  --page-panel:#FFFFFF;
+  --page-panel-2:#F7F8FC;
+  --page-line:rgba(15,23,42,.09);
+  --page-line-2:rgba(15,23,42,.16);
+  --page-text:#0E1626;
+  --page-muted:#5C6A80;
+  --page-dim:#8494AB;
+  --accent:#4F46E5;
+  --accent-soft:rgba(79,70,229,.10);
+  --ok:#059669;
+  --surface:#FFFFFF;
+  --surface-2:#F1F3F9;
+  --surface-3:#E7EBF4;
+  --line:rgba(15,23,42,.09);
+  --line-2:rgba(15,23,42,.16);
+  --text:#0F172A;
+  --text-2:#52607A;
+  --text-3:#6B7A92;
+  --brand:#4F46E5;
+  --brand-solid:#4F46E5;
+  --brand-soft:rgba(79,70,229,.10);
+  --emerald:#059669;
+  --amber:#B45309;
+  --rose:#BE123C;
+}
+body{
+  background:
+    radial-gradient(900px 600px at 12% -8%, rgba(99,102,241,.16), transparent 60%),
+    radial-gradient(700px 500px at 96% 4%, rgba(45,212,191,.08), transparent 55%),
+    var(--page-bg);
+  color:var(--page-text);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.topbar{
+  position:sticky;top:0;z-index:80;
+  backdrop-filter:blur(18px) saturate(1.4);
+  background:color-mix(in srgb, var(--page-bg) 78%, transparent);
+  border-bottom:1px solid var(--page-line);
+}
+.topbar-in{display:flex;align-items:center;gap:14px;height:64px}
+.tb-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(145deg,#6366F1,#4338CA);
+  display:grid;place-items:center;
+  box-shadow:0 6px 16px -6px rgba(79,70,229,.9);
+}
+.tb-mark svg{width:19px;height:14px}
+.tb-title{font-family:Manrope,sans-serif;font-weight:800;font-size:15px;letter-spacing:-.01em;line-height:1.1}
+.tb-sub{font-size:11px;color:var(--page-muted);letter-spacing:.02em;margin-top:2px}
+.tb-spacer{flex:1}
+.tb-chip{
+  display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:99px;
+  border:1px solid var(--page-line-2);font-size:11px;font-weight:600;color:var(--page-muted);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.dot-live{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(52,211,153,.16)}
+.theme-btn{
+  display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 12px;border-radius:10px;
+  border:1px solid var(--page-line-2);background:transparent;color:var(--page-text);
+  font:600 12px Inter,sans-serif;cursor:pointer;transition:.18s;
+}
+.theme-btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.theme-btn svg{width:15px;height:15px}
+
+/* hero */
+.page-head{padding:38px 0 6px;max-width:760px}
+.page-head h1{
+  font-family:Manrope,sans-serif;font-weight:800;font-size:40px;line-height:1.06;
+  letter-spacing:-.032em;margin:0;
+}
+.page-head h1 em{font-style:normal;color:var(--accent)}
+.page-head p{color:var(--page-muted);font-size:14.5px;line-height:1.65;margin:14px 0 0;max-width:620px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+
+/* stage */
+.stage{
+  display:grid;grid-template-columns:412px minmax(0,1fr);gap:52px;
+  align-items:start;padding:34px 0 10px;
+}
+.phone-col{position:sticky;top:88px}
+.device{
+  width:412px;padding:11px;border-radius:56px;
+  background:linear-gradient(165deg,#2A2F3C 0%,#15181F 38%,#0A0C11 100%);
+  box-shadow:
+    0 50px 100px -32px rgba(0,0,0,.85),
+    0 0 0 1px rgba(255,255,255,.09),
+    inset 0 1px 0 rgba(255,255,255,.16);
+}
+html[data-theme="light"] .device{
+  background:linear-gradient(165deg,#E6E9F1 0%,#CBD1DE 40%,#AEB6C7 100%);
+  box-shadow:0 50px 90px -34px rgba(23,32,54,.45),0 0 0 1px rgba(15,23,42,.14),inset 0 1px 0 rgba(255,255,255,.9);
+}
+.viewport{
+  position:relative;width:390px;height:844px;border-radius:45px;overflow:hidden;
+  /* ---- app tokens: dark ---- */
+  --bg:#0A0E17;
+  --surface:#121826;
+  --surface-2:#182032;
+  --surface-3:#1E2740;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --text:#F1F5FB;
+  --text-2:#9BA9BF;
+  --text-3:#67748B;
+  --brand:#A5B4FC;
+  --brand-solid:#4F46E5;
+  --brand-soft:rgba(99,102,241,.18);
+  --emerald:#34D399;
+  --amber:#FBBF24;
+  --rose:#FB7185;
+  --sky:#38BDF8;
+  --violet:#A78BFA;
+  --teal:#2DD4BF;
+  --t-sub:#FB7185;
+  --t-swp:#34D399;
+  --t-pas:#38BDF8;
+  --t-esc:#FBBF24;
+  --t-td:#A78BFA;
+  --t-tra:#2DD4BF;
+  --tab-bg:rgba(12,17,27,.86);
+  background:var(--bg);color:var(--text);
+  font-family:Inter,sans-serif;font-size:15px;line-height:1.4;
+  isolation:isolate;
+}
+html[data-theme="light"] .viewport{
+  --bg:#F4F6FB;
+  --surface:#FFFFFF;
+  --surface-2:#F8FAFD;
+  --surface-3:#EEF1F8;
+  --line:rgba(15,23,42,.085);
+  --line-2:rgba(15,23,42,.16);
+  --text:#0F172A;
+  --text-2:#52607A;
+  --text-3:#6B7A92;
+  --brand:#4F46E5;
+  --brand-solid:#4F46E5;
+  --brand-soft:rgba(79,70,229,.10);
+  --emerald:#059669;
+  --amber:#B45309;
+  --rose:#BE123C;
+  --sky:#0369A1;
+  --violet:#6D28D9;
+  --teal:#0F766E;
+  --t-sub:#E11D48;
+  --t-swp:#059669;
+  --t-pas:#0284C7;
+  --t-esc:#D97706;
+  --t-td:#7C3AED;
+  --t-tra:#0D9488;
+  --tab-bg:rgba(255,255,255,.9);
+  box-shadow:inset 0 0 0 1px rgba(15,23,42,.06);
+}
+
+/* ---- device chrome ---- */
+.island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:116px;height:33px;background:#000;border-radius:20px;z-index:70}
+html[data-theme="light"] .island{background:#0B0E14}
+.homebar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:128px;height:4.5px;border-radius:3px;background:var(--text);opacity:.28;z-index:60}
+.statusbar{
+  position:relative;z-index:65;height:46px;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 26px 0 30px;font-size:12.5px;font-weight:650;letter-spacing:.01em;
+}
+.sb-right{display:flex;align-items:center;gap:6px;opacity:.95}
+.sb-right svg{display:block}
+
+/* ---- screens ---- */
+.screen{position:absolute;inset:0;display:none;flex-direction:column;overflow:hidden}
+.screen.is-active{display:flex;animation:screenIn .32s cubic-bezier(.22,1,.36,1)}
+@keyframes screenIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 18px 24px;scrollbar-width:none}
+.body::-webkit-scrollbar{display:none}
+.body.flush{padding-left:0;padding-right:0}
+
+/* ---- app bar ---- */
+.appbar{flex:0 0 auto;height:50px;display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:9px}
+.brand-tile{
+  width:27px;height:27px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(90deg,#2563EB 0 25%,#7C3AED 25% 50%,#78350F 50% 75%,#111827 75% 100%);
+  box-shadow:0 4px 10px -4px rgba(17,24,39,.35);
+  overflow:hidden;
+}
+.brand-tile svg{width:17px;height:12px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.brand-name{font-family:Manrope,sans-serif;font-weight:800;font-size:14px;letter-spacing:-.01em}
+.appbar .spacer{flex:1}
+.icon-btn{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:transparent;border:0;color:var(--text-2);cursor:pointer;transition:.16s;
+}
+.icon-btn:hover{background:var(--surface-2);color:var(--text)}
+.icon-btn svg{width:19px;height:19px}
+
+/* ---- type ---- */
+.display{font-family:Manrope,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.03em;margin:0}
+.title{font-family:Manrope,sans-serif;font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.02em;margin:0}
+.micro{font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--text-3)}
+.lede{font-size:13.5px;line-height:1.55;color:var(--text-2);margin:0}
+
+/* ---- primitives ---- */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.pill{
+  display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:99px;
+  font-size:10.5px;font-weight:700;letter-spacing:.04em;white-space:nowrap;
+  background:var(--surface-2);color:var(--text-2);border:1px solid var(--line);
+}
+.pill-brand{background:var(--brand-soft);color:var(--brand);border-color:transparent}
+.pill-ok{background:rgba(52,211,153,.14);color:var(--emerald);border-color:transparent}
+.pill-warn{background:rgba(251,191,36,.14);color:var(--amber);border-color:transparent}
+.pill-sub{background:rgba(251,113,133,.14);color:var(--rose);border-color:transparent}
+html[data-theme="light"] .pill-ok{background:rgba(5,150,105,.10)}
+html[data-theme="light"] .pill-warn{background:rgba(180,83,9,.10)}
+html[data-theme="light"] .pill-sub{background:rgba(190,18,60,.09)}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:46px;padding:0 18px;border-radius:14px;border:1px solid transparent;
+  font:650 14px Inter,sans-serif;letter-spacing:-.005em;cursor:pointer;transition:.16s;white-space:nowrap;
+}
+.btn svg{width:17px;height:17px}
+.btn-primary{background:var(--brand-solid);color:#fff;box-shadow:0 8px 20px -10px rgba(79,70,229,.9)}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost{background:var(--surface-2);color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{background:var(--surface-3)}
+.btn-sm{height:38px;font-size:13px;border-radius:11px;padding:0 14px}
+
+.seg{display:flex;gap:3px;padding:3px;background:var(--surface-2);border:1px solid var(--line);border-radius:13px}
+.seg button{
+  flex:1;height:34px;border:0;border-radius:10px;background:transparent;color:var(--text-2);
+  font:650 12.5px Inter,sans-serif;cursor:pointer;transition:.18s;letter-spacing:-.005em;
+}
+.seg button.is-on{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+html[data-theme="dark"] .seg button.is-on{background:var(--surface-3);box-shadow:none}
+
+.chip{
+  display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:99px;
+  border:1px solid var(--line);background:transparent;color:var(--text-2);
+  font:600 12.5px Inter,sans-serif;white-space:nowrap;cursor:pointer;transition:.16s;
+}
+.chip.is-on{background:var(--text);color:var(--bg);border-color:transparent}
+html[data-theme="light"] .chip.is-on{background:#0F172A;color:#fff}
+
+.row{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:15px;transition:.16s;cursor:pointer}
+.row:hover{background:var(--surface-2)}
+.row + .row{border-top:1px solid var(--line);border-radius:0}
+.row-t{font-size:14.5px;font-weight:650;letter-spacing:-.012em;margin:0}
+.row-s{font-size:12px;color:var(--text-3);margin:3px 0 0}
+.chev{width:16px;height:16px;color:var(--text-3);flex:0 0 auto}
+
+/* ---- tab bar ---- */
+.tabbar{
+  flex:0 0 auto;height:82px;padding:9px 6px 20px;
+  display:flex;align-items:flex-start;
+  background:var(--tab-bg);backdrop-filter:blur(22px) saturate(1.6);
+  border-top:1px solid var(--line);position:relative;z-index:40;
+}
+.tab{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;
+  background:none;border:0;color:var(--text-3);cursor:pointer;padding:3px 0;
+  font:600 9.5px Inter,sans-serif;letter-spacing:.005em;transition:.18s;
+}
+.tab svg{width:21px;height:21px;transition:.18s}
+.tab.is-active{color:var(--brand)}
+.tab.is-active svg{transform:translateY(-1px)}
+.tab:hover{color:var(--text-2)}
+
+/* ---- status/offline ---- */
+.syncbar{
+  display:flex;align-items:center;gap:7px;margin:0 0 14px;padding:8px 11px;border-radius:11px;
+  background:rgba(52,211,153,.09);color:var(--emerald);font-size:11.5px;font-weight:600;
+}
+.syncbar svg{width:13px;height:13px}
+
+/* ============================================================
+   SCREEN: HOME
+   ============================================================ */
+.home-greet{padding:6px 0 0}
+.home-greet h1{font-family:Manrope,sans-serif;font-weight:800;font-size:29px;line-height:1.08;letter-spacing:-.032em;margin:8px 0 0}
+.home-greet .sub{font-size:12.5px;color:var(--text-3);margin-top:6px;display:flex;align-items:center;gap:7px}
+
+.searchfield{
+  display:flex;align-items:center;gap:10px;height:48px;padding:0 14px;margin-top:16px;
+  background:var(--surface);border:1px solid var(--line-2);border-radius:15px;cursor:text;
+}
+.searchfield svg{width:18px;height:18px;color:var(--text-3);flex:0 0 auto}
+.searchfield span{flex:1;font-size:13.5px;color:var(--text-3)}
+.searchfield kbd{
+  font:600 10px Inter,sans-serif;color:var(--text-3);border:1px solid var(--line-2);
+  border-radius:5px;padding:2px 5px;letter-spacing:.04em;
+}
+
+.resume{
+  position:relative;margin-top:16px;padding:16px;border-radius:22px;overflow:hidden;
+  background:
+    radial-gradient(120% 130% at 88% -10%, rgba(99,102,241,.34), transparent 62%),
+    linear-gradient(160deg,#1B2140,#121728 70%);
+  border:1px solid rgba(129,140,248,.22);
+}
+html[data-theme="light"] .resume{
+  background:
+    radial-gradient(120% 130% at 88% -10%, rgba(99,102,241,.18), transparent 62%),
+    linear-gradient(160deg,#EEF0FF,#F8F9FF 70%);
+  border-color:rgba(79,70,229,.18);
+}
+.resume-top{display:flex;align-items:center;justify-content:space-between}
+.resume h3{font-family:Manrope,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em;margin:11px 0 0;line-height:1.25}
+.resume h3 .arw{color:var(--brand);padding:0 2px}
+.resume-meta{display:flex;align-items:center;gap:8px;margin-top:7px;font-size:11.5px;color:var(--text-3)}
+.steps-mini{display:flex;align-items:center;gap:0;margin:14px 0 15px}
+.sm-dot{width:7px;height:7px;border-radius:50%;background:var(--line-2);flex:0 0 auto}
+.sm-dot.done{background:var(--brand)}
+.sm-dot.now{background:var(--brand);box-shadow:0 0 0 4px rgba(129,140,248,.22)}
+.sm-line{height:2px;flex:1;background:var(--line-2)}
+.sm-line.done{background:var(--brand)}
+.resume-actions{display:flex;gap:8px}
+.resume-actions .btn{flex:1}
+
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin:22px 0 11px}
+.section-head h2{font-family:Manrope,sans-serif;font-weight:700;font-size:15px;letter-spacing:-.01em;margin:0}
+.section-head a{font-size:11.5px;font-weight:650;color:var(--brand);text-decoration:none}
+
+.hscroll{display:flex;gap:10px;overflow-x:auto;padding:1px 18px 4px;margin:0 -18px;scrollbar-width:none}
+.hscroll::-webkit-scrollbar{display:none}
+.postile{
+  flex:0 0 auto;width:106px;padding:12px;border-radius:17px;
+  background:var(--surface);border:1px solid var(--line);cursor:pointer;transition:.16s;
+}
+.postile:hover{border-color:var(--brand);transform:translateY(-2px)}
+.postile .cat{display:flex;align-items:center;gap:5px;font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+.postile .cat i{width:6px;height:6px;border-radius:2px;background:currentColor}
+.postile b{display:block;font-size:13px;font-weight:650;letter-spacing:-.01em;margin:9px 0 0;line-height:1.25}
+.postile small{display:block;font-size:10.5px;color:var(--text-3);margin-top:5px}
+
+.beltcard{margin-top:18px;padding:15px 16px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.beltcard-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+.beltcard-top b{font-size:13.5px;font-weight:650}
+.beltcard-top span{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.bar{height:6px;border-radius:99px;background:var(--surface-3);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#6366F1,#A5B4FC)}
+html[data-theme="light"] .bar i{background:linear-gradient(90deg,#4F46E5,#818CF8)}
+
+/* ============================================================
+   SCREEN: SEARCH
+   ============================================================ */
+.searchbar{display:flex;align-items:center;gap:10px;padding:4px 0 0}
+.sinput{
+  flex:1;display:flex;align-items:center;gap:9px;height:44px;padding:0 12px;
+  background:var(--surface);border:1px solid var(--brand);border-radius:13px;
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.sinput svg{width:17px;height:17px;color:var(--text-3);flex:0 0 auto}
+.sinput b{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+.sinput .caret{width:1.5px;height:17px;background:var(--brand);animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.cancel{font-size:13.5px;font-weight:600;color:var(--brand);background:none;border:0;cursor:pointer;padding:0 2px}
+
+.aliases{display:flex;align-items:center;gap:7px;margin:14px 0 4px;flex-wrap:wrap}
+.aliases .micro{margin-right:2px}
+.alias{
+  display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 10px;border-radius:8px;
+  background:var(--brand-soft);color:var(--brand);font-size:11.5px;font-weight:600;
+}
+.alias em{font-style:normal;opacity:.55;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase}
+.res-group{margin-top:18px}
+.res-group .micro{display:block;margin-bottom:8px}
+.res{
+  display:flex;gap:11px;padding:12px;border-radius:14px;cursor:pointer;transition:.16s;
+  border:1px solid transparent;
+}
+.res:hover{background:var(--surface-2)}
+.res.best{background:var(--surface);border-color:var(--line)}
+.res-ic{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);
+}
+.res-ic svg{width:16px;height:16px}
+.res b{display:block;font-size:14px;font-weight:650;letter-spacing:-.012em}
+.res p{font-size:11.5px;color:var(--text-3);line-height:1.45;margin:3px 0 0}
+.res .tags{display:flex;gap:5px;margin-top:7px}
+
+/* ============================================================
+   SCREEN: TECHNIQUES
+   ============================================================ */
+.listhead{display:flex;align-items:flex-end;justify-content:space-between;padding:4px 0 14px}
+.listhead h1{font-family:Manrope,sans-serif;font-weight:800;font-size:25px;letter-spacing:-.028em;margin:0}
+.listhead .count{font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:7px;overflow-x:auto;padding:0 18px 12px;margin:0 -18px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.grouphead{
+  position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;
+  padding:11px 2px 7px;background:linear-gradient(var(--bg) 72%,transparent);
+  font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);
+}
+.grouphead i{flex:1;height:1px;background:var(--line)}
+.tech{display:flex;align-items:center;gap:11px;padding:11px 2px;cursor:pointer}
+.tech:hover .tech-b{color:var(--brand)}
+.tech-sq{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--surface-2);border:1px solid var(--line);color:var(--text-2);
+}
+.tech-sq svg{width:15px;height:15px}
+.tech-b{font-size:13.5px;font-weight:650;letter-spacing:-.012em;transition:.16s}
+.tech-m{font-size:11px;color:var(--text-3);margin-top:3px;display:flex;align-items:center;gap:6px}
+.diff{width:5px;height:5px;border-radius:50%;flex:0 0 auto}
+.diff.b{background:var(--emerald)}
+.diff.i{background:var(--amber)}
+.diff.a{background:var(--rose)}
+
+/* ============================================================
+   SCREEN: EXPLORE
+   ============================================================ */
+.views{flex:1 1 auto;min-height:0;position:relative}
+.view{position:absolute;inset:0;display:none;overflow-y:auto;scrollbar-width:none;padding:0 18px 16px}
+.view::-webkit-scrollbar{display:none}
+.view.is-on{display:block;animation:screenIn .26s ease}
+.view.map{padding:0;overflow:hidden;display:none;flex-direction:column}
+.view.map.is-on{display:flex}
+
+.legend{display:flex;gap:6px;overflow-x:auto;padding:2px 18px 8px;scrollbar-width:none}
+.legend::-webkit-scrollbar{display:none}
+.lg{
+  display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 9px;border-radius:8px;
+  background:var(--surface-2);border:1px solid var(--line);
+  font-size:10px;font-weight:650;letter-spacing:.02em;color:var(--text-2);white-space:nowrap;
+}
+.dash{width:16px;height:2px;border-radius:2px;background:currentColor}
+.dash.dashed{background:repeating-linear-gradient(90deg,currentColor 0 5px,transparent 5px 8px)}
+.dash.dotted{background:repeating-linear-gradient(90deg,currentColor 0 1.5px,transparent 1.5px 4.5px)}
+.dash.dashdot{background:repeating-linear-gradient(90deg,currentColor 0 7px,transparent 7px 10px,currentColor 10px 11.5px,transparent 11.5px 14px)}
+.dash.long{background:repeating-linear-gradient(90deg,currentColor 0 9px,transparent 9px 13px)}
+
+.mapcanvas{flex:1 1 auto;min-height:0;position:relative}
+.mapcanvas svg{display:block;width:100%;height:100%}
+.mapcanvas .hint{
+  position:absolute;left:50%;top:8px;transform:translateX(-50%);
+  font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-weight:650;
+}
+
+.sheet{
+  flex:0 0 auto;padding:8px 16px 16px;border-radius:24px 24px 0 0;
+  background:var(--surface);border-top:1px solid var(--line-2);
+  box-shadow:0 -18px 40px -24px rgba(0,0,0,.6);
+}
+.sheet-grip{width:36px;height:4px;border-radius:3px;background:var(--line-2);margin:0 auto 12px}
+.sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.sheet-head h3{font-family:Manrope,sans-serif;font-weight:800;font-size:18px;letter-spacing:-.02em;margin:4px 0 0}
+.sheet-list{margin-top:10px;display:flex;flex-direction:column;gap:1px}
+.sheet-row{display:flex;align-items:center;gap:9px;padding:8px 0;font-size:12.5px;cursor:pointer}
+.sheet-row .nm{flex:1;font-weight:600;color:var(--text)}
+.sheet-row .ty{display:inline-flex;align-items:center;gap:5px;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.sheet-actions{display:flex;gap:8px;margin-top:12px}
+.sheet-actions .btn{flex:1;height:42px;font-size:13px;border-radius:12px}
+
+/* routes */
+.pickers{display:flex;gap:9px;margin-top:6px}
+.picker{flex:1;padding:11px 12px;border-radius:14px;background:var(--surface);border:1px solid var(--line);cursor:pointer}
+.picker .micro{display:block;margin-bottom:6px;font-size:9px}
+.picker b{font-size:13px;font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.picker b svg{width:13px;height:13px;color:var(--text-3)}
+.picker .sw{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand);margin:0 auto}
+.picker .sw svg{width:13px;height:13px}
+.routecard{margin-top:12px;padding:13px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);cursor:pointer}
+.routecard:hover{border-color:var(--brand)}
+.rc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+.rc-top b{font-size:13px;font-weight:700}
+.rc-top span{font-size:10.5px;color:var(--text-3)}
+.chain{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.chain .n{font-size:10.5px;font-weight:650;padding:4px 7px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);color:var(--text-2)}
+.chain .n.end{background:var(--brand-soft);border-color:transparent;color:var(--brand)}
+.chain .a{font-size:9px;color:var(--text-3);font-weight:700;letter-spacing:.04em}
+
+/* ============================================================
+   SCREEN: TECHNIQUE
+   ============================================================ */
+.navbar{flex:0 0 auto;height:48px;display:flex;align-items:center;gap:6px;padding:0 12px}
+.navbar .t{flex:1;font-size:12.5px;font-weight:650;color:var(--text-2);letter-spacing:.01em}
+.navbar .icon-btn{background:var(--surface-2);border:1px solid var(--line)}
+.hero{
+  position:relative;margin:0 0 0;height:206px;flex:0 0 auto;overflow:hidden;
+  background:
+    radial-gradient(90% 90% at 18% 12%, #3B2E8F 0%, transparent 58%),
+    radial-gradient(80% 80% at 88% 30%, #0E4F5C 0%, transparent 55%),
+    linear-gradient(158deg,#171D33 0%,#0C111D 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.055) 0 1px,transparent 1px 13px);
+  mask-image:radial-gradient(80% 80% at 50% 50%,#000,transparent);
+}
+.hero-play{
+  position:absolute;inset:0;display:grid;place-items:center;z-index:2;
+}
+.hero-play i{
+  width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  backdrop-filter:blur(8px);color:#fff;
+}
+.hero-play svg{width:20px;height:20px;margin-left:2px}
+.hero-tag{position:absolute;left:16px;bottom:13px;z-index:2;display:flex;align-items:center;gap:7px}
+.hero-tag .pill{background:rgba(8,11,18,.62);border-color:rgba(255,255,255,.16);color:#E9EEF8;backdrop-filter:blur(8px)}
+.hero-badge{
+  position:absolute;right:14px;top:12px;z-index:3;display:inline-flex;align-items:center;gap:5px;
+  height:24px;padding:0 9px;border-radius:99px;background:rgba(8,11,18,.6);
+  border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);
+  font-size:10px;font-weight:700;letter-spacing:.05em;color:#C9F7E4;
+}
+.hero-badge svg{width:11px;height:11px}
+
+.tech-head{padding:15px 0 0}
+.tech-head h1{font-family:Manrope,sans-serif;font-weight:800;font-size:24px;line-height:1.12;letter-spacing:-.03em;margin:0}
+.alias-line{font-size:11.5px;color:var(--text-3);margin-top:6px;line-height:1.5}
+.alias-line b{color:var(--text-2);font-weight:600}
+.pillrow{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+
+.legal{margin-top:16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.legal-head{padding:11px 13px 0;font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3)}
+.legal-grid{display:grid;grid-template-columns:1fr 1fr 1fr;padding:9px 5px 11px}
+.legal-cell{padding:2px 9px;text-align:center}
+.legal-cell + .legal-cell{border-left:1px solid var(--line)}
+.legal-cell b{display:block;font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--text-3);margin-bottom:5px}
+.legal-cell span{font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:4px}
+.legal-cell span svg{width:11px;height:11px}
+.lg-ok{color:var(--emerald)}
+.lg-warn{color:var(--amber)}
+.lg-no{color:var(--rose)}
+
+.steps{margin-top:8px}
+.step{position:relative;display:flex;gap:12px;padding:12px 0 14px}
+.step:not(:last-child)::before{
+  content:"";position:absolute;left:11px;top:34px;bottom:-2px;width:1.5px;
+  background:linear-gradient(var(--line-2),var(--line-2)) ;
+}
+.step-n{
+  width:23px;height:23px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--surface-2);border:1px solid var(--line-2);
+  font-size:10.5px;font-weight:700;color:var(--text-2);z-index:1;
+}
+.step.now .step-n{background:var(--brand-solid);border-color:transparent;color:#fff}
+.step-b b{font-size:13.5px;font-weight:650;letter-spacing:-.01em;display:block}
+.step-b p{font-size:11.5px;color:var(--text-3);line-height:1.5;margin:4px 0 0}
+.step-b .pill{margin-top:7px}
+
+.cta-bar{
+  flex:0 0 auto;display:flex;gap:9px;padding:11px 16px 26px;
+  background:var(--tab-bg);backdrop-filter:blur(20px);border-top:1px solid var(--line);
+}
+.cta-bar .btn{flex:1}
+
+/* ============================================================
+   SCREEN: BELTS
+   ============================================================ */
+.ladder{position:relative;padding:6px 0 4px}
+.lrow{display:flex;align-items:center;gap:12px;padding:9px 0;cursor:pointer}
+.lrow .belt{width:40px;height:12px;border-radius:3px;flex:0 0 auto;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.26),0 1px 3px rgba(0,0,0,.35)}
+.lrow .belt::after{content:"";position:absolute;right:7px;top:-2px;bottom:-2px;width:6px;background:inherit;filter:brightness(.82);border-radius:1px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.lrow .nm{flex:1}
+.lrow .nm b{font-size:13.5px;font-weight:650;display:block;letter-spacing:-.01em}
+.lrow .nm small{font-size:10.5px;color:var(--text-3)}
+.lrow.cur .nm b{color:var(--brand)}
+.lrow .pct{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.lrow.locked{opacity:.62}
+
+/* ============================================================
+   SCREEN: PROFILE
+   ============================================================ */
+.prof{display:flex;align-items:center;gap:13px;padding:8px 0 18px}
+.avatar{
+  width:56px;height:56px;border-radius:18px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(145deg,#6366F1,#312E81);color:#fff;
+  font-family:Manrope,sans-serif;font-weight:800;font-size:18px;letter-spacing:-.02em;
+  box-shadow:0 10px 22px -12px rgba(79,70,229,.9);
+}
+.prof b{font-size:16px;font-weight:700;letter-spacing:-.02em;display:block}
+.prof small{font-size:11.5px;color:var(--text-3);display:flex;align-items:center;gap:6px;margin-top:4px}
+.prof .bchip{width:16px;height:5px;border-radius:2px;background:#2563EB}
+.statgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:16px}
+.stat{padding:12px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.stat b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:19px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat small{font-size:10px;color:var(--text-3);letter-spacing:.02em}
+.settings{border-radius:16px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.srow{display:flex;align-items:center;gap:11px;padding:13px 13px;cursor:pointer}
+.srow + .srow{border-top:1px solid var(--line)}
+.srow .ic{width:29px;height:29px;border-radius:9px;display:grid;place-items:center;background:var(--surface-2);color:var(--text-2);flex:0 0 auto}
+.srow .ic svg{width:15px;height:15px}
+.srow .tx{flex:1}
+.srow .tx b{font-size:13px;font-weight:600;display:block;letter-spacing:-.01em}
+.srow .tx small{font-size:10.5px;color:var(--text-3)}
+.miniseg{display:flex;gap:2px;padding:2px;background:var(--surface-2);border-radius:8px;border:1px solid var(--line)}
+.miniseg button{
+  border:0;background:transparent;color:var(--text-3);font:650 10px Inter,sans-serif;
+  padding:4px 7px;border-radius:6px;cursor:pointer;
+}
+.miniseg button.on{background:var(--surface);color:var(--text)}
+html[data-theme="dark"] .miniseg button.on{background:var(--surface-3)}
+
+/* ============================================================
+   NOTES PANEL
+   ============================================================ */
+.notes{position:relative;padding-top:8px;min-height:560px}
+.note{display:none}
+.note.is-active{display:block;animation:noteIn .34s cubic-bezier(.22,1,.36,1)}
+@keyframes noteIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.note-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+}
+.note-eyebrow::before{content:"";width:22px;height:1px;background:currentColor;opacity:.5}
+.note h2{
+  font-family:Manrope,sans-serif;font-weight:800;font-size:27px;line-height:1.14;
+  letter-spacing:-.03em;margin:12px 0 0;max-width:15ch;
+}
+.note .intent{font-size:14px;line-height:1.7;color:var(--page-muted);margin:13px 0 0;max-width:46ch}
+.note .intent strong{color:var(--page-text);font-weight:600}
+.bullets{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:13px;max-width:52ch}
+.bullets li{position:relative;display:block;padding-left:17px;font-size:13.5px;line-height:1.62;color:var(--page-muted)}
+.bullets li b{color:var(--page-text);font-weight:600}
+.bullets li::before{
+  content:"";position:absolute;left:0;top:8.5px;width:5px;height:5px;border-radius:50%;
+  background:var(--accent);opacity:.8;
+}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}
+.tag{
+  font-size:10.5px;font-weight:600;letter-spacing:.03em;padding:5px 10px;border-radius:7px;
+  background:var(--page-panel);border:1px solid var(--page-line);color:var(--page-muted);
+}
+.note .deviation{
+  margin-top:22px;padding:13px 15px;border-radius:12px;max-width:52ch;
+  background:var(--accent-soft);border:1px solid color-mix(in srgb, var(--accent) 34%, transparent);
+}
+.note .deviation b{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px}
+.note .deviation p{margin:0;font-size:12.5px;line-height:1.6;color:var(--page-muted)}
+
+/* thumb rail */
+.rail{display:flex;gap:9px;margin-top:20px;flex-wrap:wrap}
+.thumb{
+  display:flex;align-items:center;gap:7px;height:32px;padding:0 11px;border-radius:9px;
+  background:var(--page-panel);border:1px solid var(--page-line);color:var(--page-muted);
+  font:600 11.5px Inter,sans-serif;cursor:pointer;transition:.16s;
+}
+.thumb:hover{border-color:var(--page-line-2);color:var(--page-text)}
+.thumb.is-active{background:var(--accent);border-color:transparent;color:#0A0E17}
+html[data-theme="light"] .thumb.is-active{color:#fff}
+.thumb span{font-size:9.5px;opacity:.55;font-variant-numeric:tabular-nums}
+
+/* ============================================================
+   SYSTEM SECTION
+   ============================================================ */
+.section{padding:74px 0 0}
+.section-head-big{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.section-head-big h2{
+  font-family:Manrope,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.03em;margin:0;
+}
+.section-head-big p{margin:8px 0 0;font-size:14px;color:var(--page-muted);max-width:56ch;line-height:1.6}
+.hr{height:1px;background:var(--page-line);margin:26px 0 0}
+
+.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin-top:26px}
+.panel{background:var(--page-panel);border:1px solid var(--page-line);border-radius:18px;padding:22px}
+.panel h3{font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--page-dim);margin:0 0 16px}
+
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sw{border-radius:12px;overflow:hidden;border:1px solid var(--page-line)}
+.sw i{display:block;height:46px}
+.sw div{padding:7px 9px;background:var(--page-panel-2)}
+.sw b{display:block;font-size:10.5px;font-weight:650;letter-spacing:-.005em}
+.sw small{display:block;font-size:9.5px;color:var(--page-dim);font-variant-numeric:tabular-nums;margin-top:2px}
+
+.typescale{display:flex;flex-direction:column;gap:16px}
+.ts{display:flex;align-items:baseline;gap:14px}
+.ts .s{padding-bottom:12px;border-bottom:1px solid var(--page-line);flex:1}
+.ts .lbl{font-size:9.5px;color:var(--page-dim);font-variant-numeric:tabular-nums;width:74px;flex:0 0 auto;letter-spacing:.04em}
+
+.comp{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.comp-stack{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.demo-row{background:var(--page-panel-2);border-radius:12px;padding:4px}
+
+.habits{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px}
+.habits th{
+  text-align:left;font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--page-dim);font-weight:700;padding:0 14px 10px;border-bottom:1px solid var(--page-line);
+}
+.habits td{padding:14px;border-bottom:1px solid var(--page-line);color:var(--page-muted);vertical-align:top;line-height:1.55}
+.habits td:first-child{color:var(--page-text);font-weight:600;white-space:nowrap}
+.habits tr:last-child td{border-bottom:0}
+
+.foot{padding:70px 0 60px;color:var(--page-dim);font-size:11.5px;line-height:1.7}
+.foot b{color:var(--page-muted);font-weight:600}
+
+@media (max-width:1080px){
+  .stage{grid-template-columns:1fr;justify-items:center;gap:34px}
+  .phone-col{position:static}
+  .notes{max-width:560px;padding-top:0}
+  .grid2{grid-template-columns:1fr}
+  .page-head h1{font-size:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001s!important;transition-duration:.001s!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== icon + brand sprite ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rs" viewBox="38.45 -735.35 1119.09 770.71"><mask id="rsWeave"><rect x="-6000" y="-6000" width="12000" height="12000" fill="#fff"/><path d="M284.5 -11.5Q195.5 -11.5 130.38 15.88Q65.25 43.25 11 101.25L124.25 214.5Q160.75 176.25 203 155.75Q245.25 135.25 297.5 135.25Q342.75 135.25 367.12 150.62Q391.5 166 391.5 193Q391.5 218.25 373.5 234.62Q355.5 251 326 263.25Q296.5 275.5 261 287.38Q225.5 299.25 190.38 315.62Q155.25 332 125.75 355.88Q96.25 379.75 78.25 415.88Q60.25 452 60.25 505.25Q60.25 572.5 92.62 620.88Q125 669.25 183 694.88Q241 720.5 317.75 720.5Q395 720.5 460 694.62Q525 668.75 567.25 623L453.25 509.75Q421 542.25 388.12 558Q355.25 573.75 315.5 573.75Q279.25 573.75 258 561Q236.75 548.25 236.75 523.75Q236.75 500 254.75 485Q272.75 470 302.25 458.38Q331.75 446.75 367.25 434.75Q402.75 422.75 437.88 406.62Q473 390.5 502.5 365.5Q532 340.5 550 302.75Q568 265 568 210.5Q568 105.25 493.25 46.88Q418.5 -11.5 284.5 -11.5Z" fill="none" stroke="#000" stroke-width="36.463" stroke-linejoin="round" transform="translate(572.75 0) scale(0.9873061 -0.9873061)"/></mask><g mask="url(#rsWeave)"><path d="M204.5 287.25V414.5H339.5Q383.5 414.5 407 436.38Q430.5 458.25 430.5 495.25Q430.5 531 407.12 553.5Q383.75 576 339.75 576H204.5V709H365Q437 709 491.5 682.12Q546 655.25 576.88 607.88Q607.75 560.5 607.75 498Q607.75 434.75 576.5 387.5Q545.25 340.25 489.25 313.75Q433.25 287.25 357.5 287.25ZM63.25 0V709H242V0ZM447.25 0 240.5 304 402.25 343 653.75 0Z" fill="#ffffff"  transform="translate(0.0 0.0) scale(0.987306 -0.987306)"/></g><path d="M284.5 -11.5Q195.5 -11.5 130.38 15.88Q65.25 43.25 11 101.25L124.25 214.5Q160.75 176.25 203 155.75Q245.25 135.25 297.5 135.25Q342.75 135.25 367.12 150.62Q391.5 166 391.5 193Q391.5 218.25 373.5 234.62Q355.5 251 326 263.25Q296.5 275.5 261 287.38Q225.5 299.25 190.38 315.62Q155.25 332 125.75 355.88Q96.25 379.75 78.25 415.88Q60.25 452 60.25 505.25Q60.25 572.5 92.62 620.88Q125 669.25 183 694.88Q241 720.5 317.75 720.5Q395 720.5 460 694.62Q525 668.75 567.25 623L453.25 509.75Q421 542.25 388.12 558Q355.25 573.75 315.5 573.75Q279.25 573.75 258 561Q236.75 548.25 236.75 523.75Q236.75 500 254.75 485Q272.75 470 302.25 458.38Q331.75 446.75 367.25 434.75Q402.75 422.75 437.88 406.62Q473 390.5 502.5 365.5Q532 340.5 550 302.75Q568 265 568 210.5Q568 105.25 493.25 46.88Q418.5 -11.5 284.5 -11.5Z" fill="#ffffff"  transform="translate(572.75 0.0) scale(0.987306 -0.987306)"/></symbol>
+  </defs>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.6 12 3l9 7.6V20a1 1 0 0 1-1 1h-4.6v-6.6H8.6V21H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H10a3 3 0 0 1 2 5.2V21a3 3 0 0 0-2-4.9H4z"/><path d="M20 4.5A1.5 1.5 0 0 0 18.5 3H14a3 3 0 0 0-2 5.2V21a3 3 0 0 1 2-4.9h6z"/></symbol>
+  <symbol id="i-graph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 7.2v9.6"/><path d="M18 10.2v1.6a4 4 0 0 1-4 4H8.2"/></symbol>
+  <symbol id="i-belt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v6H3z"/><path d="M14 9v6"/><path d="M16.5 15l-1 6 1.5-1 1.5 1-1-6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 21c0-3.9 3.4-6.2 7.5-6.2s7.5 2.3 7.5 6.2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.4 16.4 21 21"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2 19 12 8 18.8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v5.6c0 4.8-3.4 8.2-8 9.4-4.6-1.2-8-4.6-8-9.4V6z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.2-6 4.2z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.2A8.2 8.2 0 1 1 10.4 4a6.6 6.6 0 0 0 9.6 10.2z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3.5 6h17M6.5 12h11M10 18h4"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9.5a3.5 3.5 0 0 0 .4-7 5.5 5.5 0 0 0-10.6-1.3A4 4 0 0 0 7 18z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v13M4 14l3 3 3-3"/><path d="M17 20V7M14 10l3-3 3 3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h14M13 6.5l5.5 5.5L13 17.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 8l-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3 1.9"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.8" y="6" width="13" height="12" rx="3"/><path d="M15.8 11l5.4-3v8l-5.4-3z"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 9.5a5.5 5.5 0 0 1 11 0c0 4 1.5 5.5 1.5 5.5H5s1.5-1.5 1.5-5.5z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 11v5.5M12 7.8v.4"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+</svg>
+
+<!-- ===== top bar ===== -->
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="tb-mark"><svg><use href="#rs"/></svg></span>
+    <div>
+      <div class="tb-title">RollSense Mobile</div>
+      <div class="tb-sub">Interface design — v1.0</div>
+    </div>
+    <div class="tb-spacer"></div>
+    <span class="tb-chip"><span class="dot-live"></span>Interactive prototype</span>
+    <button class="theme-btn" id="themeBtn">
+      <svg id="themeIcon"><use href="#i-moon"/></svg>
+      <span id="themeLabel">Dark</span>
+    </button>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="page-head">
+    <h1>The mat, in <em>one thumb.</em></h1>
+    <p>
+      A ground-up mobile interface for RollSense. It keeps the product's real idea — a typed
+      transition graph — but rebuilds it around how a phone is actually held in a gym: dark,
+      one-handed, half-distracted, often offline. Built to the information architecture in
+      <b style="color:var(--page-text);font-weight:600">docs/mobile/android-solution.md</b>.
+    </p>
+    <div class="meta-row">
+      <span class="tb-chip">234 techniques</span>
+      <span class="tb-chip">39 positions</span>
+      <span class="tb-chip">270 typed transitions</span>
+      <span class="tb-chip">5 destinations</span>
+    </div>
+  </header>
+
+  <section class="stage">
+    <div class="phone-col">
+      <div class="device">
+        <div class="viewport" id="vp">
+          <div class="island"></div>
+          <div class="homebar"></div>
+
+          <!-- ================= HOME ================= -->
+          <div class="screen is-active" id="home">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="appbar">
+              <div class="brand">
+                <span class="brand-tile"><svg><use href="#rs"/></svg></span>
+                <span class="brand-name">RollSense</span>
+              </div>
+              <div class="spacer"></div>
+              <button class="icon-btn" onclick="go('search')"><svg><use href="#i-search"/></svg></button>
+              <button class="icon-btn" onclick="toggleTheme()"><svg><use href="#i-moon"/></svg></button>
+            </div>
+
+            <div class="body">
+              <div class="home-greet">
+                <span class="micro">Wednesday · 9 Dec</span>
+                <h1>Evening, Alex.</h1>
+                <div class="sub">
+                  <span class="pill pill-brand" style="height:19px;padding:0 7px;font-size:9.5px">BLUE</span>
+                  2 stripes · 42% of syllabus mapped
+                </div>
+              </div>
+
+              <div class="syncbar">
+                <svg><use href="#i-check"/></svg>
+                Offline library ready — 234 techniques on device
+              </div>
+
+              <div class="searchfield" onclick="go('search')">
+                <svg><use href="#i-search"/></svg>
+                <span>Technique, position or alias</span>
+                <kbd>EN · PT · JA</kbd>
+              </div>
+
+              <div class="resume">
+                <div class="resume-top">
+                  <span class="pill pill-brand" style="height:24px">RESUME ROUTE</span>
+                  <span style="font-size:10.5px;color:var(--text-3);font-variant-numeric:tabular-nums">2 of 4 steps</span>
+                </div>
+                <h3>Closed Guard <span class="arw">→</span> Armbar</h3>
+                <div class="resume-meta">
+                  <svg width="12" height="12" style="color:var(--text-3)"><use href="#i-clock"/></svg>
+                  12 min left · Gi &amp; No-Gi
+                </div>
+                <div class="steps-mini">
+                  <span class="sm-dot done"></span><span class="sm-line done"></span>
+                  <span class="sm-dot done"></span><span class="sm-line"></span>
+                  <span class="sm-dot now"></span><span class="sm-line"></span>
+                  <span class="sm-dot"></span>
+                </div>
+                <div class="resume-actions">
+                  <button class="btn btn-primary" onclick="go('technique')">Resume<svg><use href="#i-arrow"/></svg></button>
+                  <button class="btn btn-ghost" style="flex:0 0 46px;padding:0"><svg><use href="#i-bookmark"/></svg></button>
+                </div>
+              </div>
+
+              <div class="section-head">
+                <h2>Start from where you are</h2>
+                <a onclick="go('explore')">Map</a>
+              </div>
+              <div class="hscroll">
+                <div class="postile" onclick="go('explore')">
+                  <div class="cat" style="color:var(--emerald)"><i></i>Guard</div>
+                  <b>Closed Guard</b><small>18 techniques</small>
+                </div>
+                <div class="postile" onclick="go('explore')">
+                  <div class="cat" style="color:var(--sky)"><i></i>Half guard</div>
+                  <b>Half Guard</b><small>11 techniques</small>
+                </div>
+                <div class="postile" onclick="go('explore')">
+                  <div class="cat" style="color:var(--violet)"><i></i>Mount</div>
+                  <b>Mount</b><small>14 techniques</small>
+                </div>
+                <div class="postile" onclick="go('explore')">
+                  <div class="cat" style="color:var(--amber)"><i></i>Side control</div>
+                  <b>Side Control</b><small>12 techniques</small>
+                </div>
+              </div>
+
+              <div class="beltcard">
+                <div class="beltcard-top">
+                  <b>Blue belt syllabus</b>
+                  <span>58 / 138</span>
+                </div>
+                <div class="bar"><i style="width:42%"></i></div>
+                <div style="display:flex;justify-content:space-between;margin-top:9px">
+                  <small style="font-size:10.5px;color:var(--text-3)">Next: Triangle Choke</small>
+                  <small style="font-size:10.5px;color:var(--brand);font-weight:650">Open belts</small>
+                </div>
+              </div>
+            </div>
+
+            <nav class="tabbar">
+              <button class="tab is-active" data-tab="home"><svg><use href="#i-home"/></svg>Home</button>
+              <button class="tab" data-tab="techniques"><svg><use href="#i-book"/></svg>Techniques</button>
+              <button class="tab" data-tab="explore"><svg><use href="#i-graph"/></svg>Explore</button>
+              <button class="tab" data-tab="belts"><svg><use href="#i-belt"/></svg>Belts</button>
+              <button class="tab" data-tab="profile"><svg><use href="#i-user"/></svg>Profile</button>
+            </nav>
+          </div>
+
+          <!-- ================= SEARCH ================= -->
+          <div class="screen" id="search">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="body">
+              <div class="searchbar">
+                <div class="sinput">
+                  <svg><use href="#i-search"/></svg>
+                  <b>armbar</b><span class="caret"></span>
+                </div>
+                <button class="cancel" onclick="go('home')">Cancel</button>
+              </div>
+
+              <div class="aliases">
+                <span class="micro">Searched as</span>
+                <span class="alias">Armbar</span>
+                <span class="alias">Juji gatame <em>ja</em></span>
+                <span class="alias">Arm lock</span>
+              </div>
+
+              <div class="res-group">
+                <span class="micro">Techniques · 3</span>
+
+                <div class="res best" onclick="go('technique')">
+                  <span class="res-ic"><svg><use href="#i-target"/></svg></span>
+                  <div style="flex:1">
+                    <b>Closed Guard Armbar</b>
+                    <p>Break posture, clamp the wrist, pivot the hips.</p>
+                    <div class="tags">
+                      <span class="pill" style="height:19px;font-size:9.5px"><i class="diff b" style="width:5px;height:5px;border-radius:50%;background:var(--emerald)"></i>Beginner</span>
+                      <span class="pill pill-brand" style="height:19px;font-size:9.5px">Best match</span>
+                    </div>
+                  </div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+
+                <div class="res" onclick="go('technique')">
+                  <span class="res-ic" style="background:rgba(251,113,133,.13);color:var(--rose)"><svg><use href="#i-layers"/></svg></span>
+                  <div style="flex:1">
+                    <b>Armbar</b>
+                    <p>Hyperextends the elbow from a dominant position.</p>
+                    <div class="tags">
+                      <span class="pill" style="height:19px;font-size:9.5px"><i class="diff b" style="width:5px;height:5px;border-radius:50%;background:var(--emerald)"></i>Beginner</span>
+                      <span class="pill" style="height:19px;font-size:9.5px">12 aliases</span>
+                    </div>
+                  </div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+
+                <div class="res" onclick="go('technique')">
+                  <span class="res-ic" style="background:rgba(251,113,133,.13);color:var(--rose)"><svg><use href="#i-layers"/></svg></span>
+                  <div style="flex:1">
+                    <b>Cross-Body Armbar</b>
+                    <p>Mounted armbar, chest as a crossbar over the hips.</p>
+                    <div class="tags">
+                      <span class="pill" style="height:19px;font-size:9.5px"><i class="diff b" style="width:5px;height:5px;border-radius:50%;background:var(--emerald)"></i>Beginner</span>
+                    </div>
+                  </div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+
+              <div class="res-group">
+                <span class="micro">Positions · 1</span>
+                <div class="res" onclick="go('explore')">
+                  <span class="res-ic" style="background:rgba(56,189,248,.13);color:var(--sky)"><svg><use href="#i-graph"/></svg></span>
+                  <div style="flex:1">
+                    <b>Armbar Finish</b>
+                    <p>Submission · 6 transitions in</p>
+                  </div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+
+              <div style="margin-top:22px">
+                <span class="micro">Recent</span>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:9px">
+                  <span class="chip" style="height:29px;font-size:11.5px">scissor sweep</span>
+                  <span class="chip" style="height:29px;font-size:11.5px">kesa gatame</span>
+                  <span class="chip" style="height:29px;font-size:11.5px">de la riva</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= TECHNIQUES ================= -->
+          <div class="screen" id="techniques">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="appbar">
+              <div class="brand"><span class="brand-name" style="font-size:15px">Techniques</span></div>
+              <div class="spacer"></div>
+              <button class="icon-btn" onclick="go('search')"><svg><use href="#i-search"/></svg></button>
+              <button class="icon-btn"><svg><use href="#i-filter"/></svg></button>
+            </div>
+
+            <div class="body" style="padding-top:2px">
+              <div class="seg" style="margin-bottom:12px">
+                <button class="is-on">All</button>
+                <button>Beginner</button>
+                <button>Inter.</button>
+                <button>Adv.</button>
+              </div>
+
+              <div class="filters">
+                <span class="chip is-on">234 total</span>
+                <span class="chip">Gi</span>
+                <span class="chip">No-Gi</span>
+                <span class="chip">With video</span>
+              </div>
+
+              <div class="grouphead">Guard <i></i> 42</div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Closed Guard Armbar</div>
+                  <div class="tech-m"><i class="diff b"></i>Beginner · 4 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(52,211,153,.12);color:var(--emerald);border-color:transparent"><svg><use href="#i-swap"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Scissor Sweep</div>
+                  <div class="tech-m"><i class="diff b"></i>Beginner · 2 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Triangle Choke</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · 6 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(56,189,248,.12);color:var(--sky);border-color:transparent"><svg><use href="#i-graph"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Pendulum Sweep</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · 1 alias</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="grouphead">Mount <i></i> 28</div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Cross-Body Armbar</div>
+                  <div class="tech-m"><i class="diff b"></i>Beginner · 3 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Americana</div>
+                  <div class="tech-m"><i class="diff b"></i>Beginner · 5 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Arm Triangle</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · 2 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+
+              <div class="grouphead">Side Control <i></i> 24</div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">North-South Choke</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · 2 aliases</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+            </div>
+
+            <nav class="tabbar">
+              <button class="tab" data-tab="home"><svg><use href="#i-home"/></svg>Home</button>
+              <button class="tab is-active" data-tab="techniques"><svg><use href="#i-book"/></svg>Techniques</button>
+              <button class="tab" data-tab="explore"><svg><use href="#i-graph"/></svg>Explore</button>
+              <button class="tab" data-tab="belts"><svg><use href="#i-belt"/></svg>Belts</button>
+              <button class="tab" data-tab="profile"><svg><use href="#i-user"/></svg>Profile</button>
+            </nav>
+          </div>
+
+          <!-- ================= EXPLORE ================= -->
+          <div class="screen" id="explore">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="appbar">
+              <div class="brand"><span class="brand-name" style="font-size:15px">Explore</span></div>
+              <div class="spacer"></div>
+              <span class="pill" style="height:24px;font-size:9.5px">270 EDGES</span>
+            </div>
+
+            <div style="padding:2px 18px 10px">
+              <div class="seg seg3" data-seg="explore">
+                <button data-view="map" class="is-on">Map</button>
+                <button data-view="list">List</button>
+                <button data-view="routes">Routes</button>
+              </div>
+            </div>
+
+            <div class="views">
+              <!-- MAP -->
+              <div class="view map is-on" data-view="map">
+                <div class="legend">
+                  <span class="lg" style="color:var(--t-sub)"><i class="dash"></i>Submission</span>
+                  <span class="lg" style="color:var(--t-swp)"><i class="dash dashed"></i>Sweep</span>
+                  <span class="lg" style="color:var(--t-esc)"><i class="dash dashdot"></i>Escape</span>
+                  <span class="lg" style="color:var(--t-tra)"><i class="dash"></i>Transition</span>
+                </div>
+                <div class="mapcanvas">
+                  <span class="hint">1 hop · tap a node to re-root</span>
+                  <svg id="mapSvg" viewBox="0 0 354 336" preserveAspectRatio="xMidYMid meet"></svg>
+                </div>
+                <div class="sheet">
+                  <div class="sheet-grip"></div>
+                  <div class="sheet-head">
+                    <div>
+                      <span class="micro" id="shCat">Guard · focus</span>
+                      <h3 id="shName">Closed Guard</h3>
+                    </div>
+                    <span class="pill pill-brand" id="shCount">18 out</span>
+                  </div>
+                  <div class="sheet-list" id="shList"></div>
+                  <div class="sheet-actions">
+                    <button class="btn btn-primary" id="shRoot">Re-root here</button>
+                    <button class="btn btn-ghost" onclick="go('technique')">Open technique</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LIST -->
+              <div class="view" data-view="list">
+                <div style="display:flex;align-items:baseline;justify-content:space-between;margin:2px 0 10px">
+                  <span class="micro">From Closed Guard</span>
+                  <span class="micro" style="color:var(--brand)">1 hop</span>
+                </div>
+                <div class="res" style="padding:11px 0" onclick="go('technique')">
+                  <span class="res-ic" style="background:rgba(251,113,133,.13);color:var(--rose)"><svg><use href="#i-layers"/></svg></span>
+                  <div style="flex:1">
+                    <b>Armbar</b>
+                    <p>Submission · 6 transitions in</p>
+                  </div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(251,113,133,.13);color:var(--rose)"><svg><use href="#i-layers"/></svg></span>
+                  <div style="flex:1"><b>Triangle Choke</b><p>Submission · 4 transitions in</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(52,211,153,.13);color:var(--emerald)"><svg><use href="#i-swap"/></svg></span>
+                  <div style="flex:1"><b>Mount</b><p>Sweep · 2 transitions in</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(45,212,191,.13);color:var(--teal)"><svg><use href="#i-graph"/></svg></span>
+                  <div style="flex:1"><b>Open Guard</b><p>Transition · 3 transitions in</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(251,191,36,.13);color:var(--amber)"><svg><use href="#i-arrow"/></svg></span>
+                  <div style="flex:1"><b>Standing</b><p>Escape · 2 transitions in</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+
+                <div style="margin-top:20px" class="grouphead">2 hops <i></i> 9</div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(251,113,133,.13);color:var(--rose)"><svg><use href="#i-layers"/></svg></span>
+                  <div style="flex:1"><b>Armbar Finish</b><p>2 hops · via Armbar</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(167,139,250,.13);color:var(--violet)"><svg><use href="#i-swap"/></svg></span>
+                  <div style="flex:1"><b>Back Control</b><p>2 hops · via Mount</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="res" style="padding:11px 0">
+                  <span class="res-ic" style="background:rgba(56,189,248,.13);color:var(--sky)"><svg><use href="#i-graph"/></svg></span>
+                  <div style="flex:1"><b>Half Guard</b><p>2 hops · via Open Guard</p></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+
+              <!-- ROUTES -->
+              <div class="view" data-view="routes">
+                <p class="lede" style="margin:2px 0 14px">Pick two positions. RollSense returns every reviewed route, shortest first.</p>
+                <div class="pickers">
+                  <div class="picker">
+                    <span class="micro">From</span>
+                    <b>Side Control<svg><use href="#i-chev"/></svg></b>
+                  </div>
+                  <div class="picker" style="flex:0 0 42px;display:grid;place-items:center;padding:0">
+                    <span class="sw"><svg><use href="#i-swap"/></svg></span>
+                  </div>
+                  <div class="picker">
+                    <span class="micro">To</span>
+                    <b>Back Control<svg><use href="#i-chev"/></svg></b>
+                  </div>
+                </div>
+
+                <div style="display:flex;align-items:baseline;justify-content:space-between;margin:20px 0 2px">
+                  <span class="micro">3 routes · max 5 hops</span>
+                  <span class="micro" style="color:var(--brand)">Shortest first</span>
+                </div>
+
+                <div class="routecard">
+                  <div class="rc-top"><b>2 hops</b><span>~40 s read</span></div>
+                  <div class="chain">
+                    <span class="n">Side Control</span><span class="a">PIN</span>
+                    <span class="n">North South</span><span class="a">TAKEDOWN</span>
+                    <span class="n end">Back Control</span>
+                  </div>
+                </div>
+
+                <div class="routecard">
+                  <div class="rc-top"><b>3 hops</b><span>~1 min read</span></div>
+                  <div class="chain">
+                    <span class="n">Side Control</span><span class="a">TRANS</span>
+                    <span class="n">Turtle</span><span class="a">TAKEDOWN</span>
+                    <span class="n">Back Body Lock</span><span class="a">TRANS</span>
+                    <span class="n end">Back Control</span>
+                  </div>
+                </div>
+
+                <div class="routecard">
+                  <div class="rc-top"><b>3 hops</b><span>~1 min read</span></div>
+                  <div class="chain">
+                    <span class="n">Side Control</span><span class="a">PIN</span>
+                    <span class="n">Mount</span><span class="a">TRANS</span>
+                    <span class="n">Turtle</span><span class="a">TAKEDOWN</span>
+                    <span class="n end">Back Control</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <nav class="tabbar">
+              <button class="tab" data-tab="home"><svg><use href="#i-home"/></svg>Home</button>
+              <button class="tab" data-tab="techniques"><svg><use href="#i-book"/></svg>Techniques</button>
+              <button class="tab is-active" data-tab="explore"><svg><use href="#i-graph"/></svg>Explore</button>
+              <button class="tab" data-tab="belts"><svg><use href="#i-belt"/></svg>Belts</button>
+              <button class="tab" data-tab="profile"><svg><use href="#i-user"/></svg>Profile</button>
+            </nav>
+          </div>
+
+          <!-- ================= TECHNIQUE ================= -->
+          <div class="screen" id="technique">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="navbar">
+              <button class="icon-btn" onclick="go(activeTab)"><svg><use href="#i-back"/></svg></button>
+              <span class="t">Closed Guard</span>
+              <button class="icon-btn"><svg><use href="#i-bookmark"/></svg></button>
+            </div>
+
+            <div class="body flush">
+              <div class="hero">
+                <span class="hero-badge"><svg><use href="#i-check"/></svg>REVIEWED</span>
+                <div class="hero-play"><i><svg><use href="#i-play"/></svg></i></div>
+                <div class="hero-tag">
+                  <span class="pill">4:12</span>
+                  <span class="pill">Gordon Ryan · YouTube</span>
+                </div>
+              </div>
+
+              <div style="padding:0 18px">
+                <div class="tech-head">
+                  <h1>Closed Guard Armbar</h1>
+                  <div class="alias-line">
+                    Also known as <b>Armbar · Juji gatame · Arm lock</b>
+                  </div>
+                  <div class="pillrow">
+                    <span class="pill"><i class="diff b"></i>Beginner</span>
+                    <span class="pill pill-warn">Medium risk</span>
+                    <span class="pill">Gi &amp; No-Gi</span>
+                  </div>
+                </div>
+
+                <div class="legal">
+                  <div class="legal-head">Legality</div>
+                  <div class="legal-grid">
+                    <div class="legal-cell"><b>IBJJF</b><span class="lg-ok"><svg><use href="#i-check"/></svg>Legal</span></div>
+                    <div class="legal-cell"><b>ADCC</b><span class="lg-ok"><svg><use href="#i-check"/></svg>Legal</span></div>
+                    <div class="legal-cell"><b>JUDO</b><span class="lg-warn"><svg><use href="#i-shield"/></svg>Restricted</span></div>
+                  </div>
+                </div>
+
+                <div class="section-head" style="margin-bottom:2px">
+                  <h2>The route</h2>
+                  <span style="font-size:10.5px;color:var(--text-3)">4 steps · 2 min</span>
+                </div>
+
+                <div class="steps">
+                  <div class="step">
+                    <span class="step-n">1</span>
+                    <div class="step-b">
+                      <b>Break the posture</b>
+                      <p>Pull the collar or the back of the head until the chest is on yours.</p>
+                      <span class="pill">FROM CLOSED GUARD</span>
+                    </div>
+                  </div>
+                  <div class="step">
+                    <span class="step-n">2</span>
+                    <div class="step-b">
+                      <b>Clamp the wrist</b>
+                      <p>Pin it to your sternum before the legs move. The arm must be locked before the hips turn.</p>
+                    </div>
+                  </div>
+                  <div class="step now">
+                    <span class="step-n">3</span>
+                    <div class="step-b">
+                      <b>Pivot the hips</b>
+                      <p>Turn ninety degrees so the elbow line points at your own chest, not across it.</p>
+                    </div>
+                  </div>
+                  <div class="step">
+                    <span class="step-n">4</span>
+                    <div class="step-b">
+                      <b>Extend the elbow</b>
+                      <p>Lift the hips, not the arms. Thumb up. If they stack you, change the angle.</p>
+                      <span class="pill pill-sub">TO ARMBAR FINISH</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-head">
+                  <h2>More video</h2>
+                  <span style="font-size:10.5px;color:var(--text-3)">2 references</span>
+                </div>
+                <div style="display:flex;gap:9px;padding-bottom:10px">
+                  <div style="flex:1;border-radius:12px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line)">
+                    <div style="height:62px;background:linear-gradient(140deg,#2B2456,#101426)"></div>
+                    <div style="padding:8px 9px">
+                      <div style="font-size:10.5px;font-weight:650;line-height:1.3">Armbar from closed guard</div>
+                      <div style="font-size:9.5px;color:var(--text-3);margin-top:3px">6:04 · YouTube</div>
+                    </div>
+                  </div>
+                  <div style="flex:1;border-radius:12px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line)">
+                    <div style="height:62px;background:linear-gradient(140deg,#143B3F,#0E141F)"></div>
+                    <div style="padding:8px 9px">
+                      <div style="font-size:10.5px;font-weight:650;line-height:1.3">Fixing the hip pivot</div>
+                      <div style="font-size:9.5px;color:var(--text-3);margin-top:3px">3:38 · YouTube</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cta-bar">
+              <button class="btn btn-primary"><svg><use href="#i-plus"/></svg>Add to my route</button>
+              <button class="btn btn-ghost" style="flex:0 0 52px;padding:0"><svg><use href="#i-bookmark"/></svg></button>
+            </div>
+          </div>
+
+          <!-- ================= BELTS ================= -->
+          <div class="screen" id="belts">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="appbar">
+              <div class="brand"><span class="brand-name" style="font-size:15px">Belts</span></div>
+              <div class="spacer"></div>
+              <button class="icon-btn"><svg><use href="#i-info"/></svg></button>
+            </div>
+
+            <div class="body">
+              <p class="lede" style="margin-bottom:16px">What should I learn next? Each belt lists the reviewed techniques a coach would expect you to know.</p>
+
+              <div class="card" style="padding:16px;margin-bottom:20px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                  <div>
+                    <span class="micro">Current · Blue</span>
+                    <div class="title" style="margin-top:4px">58 of 138 mapped</div>
+                  </div>
+                  <div style="text-align:right">
+                    <div style="font-family:Manrope,sans-serif;font-weight:800;font-size:22px;color:var(--brand)">42%</div>
+                  </div>
+                </div>
+                <div class="bar"><i style="width:42%"></i></div>
+              </div>
+
+              <div class="ladder">
+                <div class="lrow">
+                  <span class="belt" style="background:#F1F5F9"></span>
+                  <div class="nm"><b>White</b><small>Foundations · 0–6 months</small></div>
+                  <span class="pct">96%</span>
+                </div>
+                <div class="lrow cur">
+                  <span class="belt" style="background:#2563EB"></span>
+                  <div class="nm"><b>Blue</b><small>Escapes and chains · 1–2 years</small></div>
+                  <span class="pct">42%</span>
+                </div>
+                <div class="lrow">
+                  <span class="belt" style="background:#7C3AED"></span>
+                  <div class="nm"><b>Purple</b><small>Systems · 3–5 years</small></div>
+                  <span class="pct">11%</span>
+                </div>
+                <div class="lrow locked">
+                  <span class="belt" style="background:#78350F"></span>
+                  <div class="nm"><b>Brown</b><small>Refinement</small></div>
+                  <span class="pct">0%</span>
+                </div>
+                <div class="lrow locked">
+                  <span class="belt" style="background:#111827"></span>
+                  <div class="nm"><b>Black</b><small>Teaching and depth</small></div>
+                  <span class="pct">0%</span>
+                </div>
+              </div>
+
+              <div class="section-head" style="margin-top:20px">
+                <h2>Next for you</h2>
+                <a>See all 80</a>
+              </div>
+
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,113,133,.12);color:var(--rose);border-color:transparent"><svg><use href="#i-layers"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Triangle Choke</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · guard</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(52,211,153,.12);color:var(--emerald);border-color:transparent"><svg><use href="#i-swap"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Pendulum Sweep</div>
+                  <div class="tech-m"><i class="diff i"></i>Intermediate · guard</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+              <div class="tech" onclick="go('technique')">
+                <span class="tech-sq" style="background:rgba(251,191,36,.12);color:var(--amber);border-color:transparent"><svg><use href="#i-back"/></svg></span>
+                <div style="flex:1">
+                  <div class="tech-b">Upa Escape</div>
+                  <div class="tech-m"><i class="diff b"></i>Beginner · mount</div>
+                </div>
+                <svg class="chev"><use href="#i-chev"/></svg>
+              </div>
+            </div>
+
+            <nav class="tabbar">
+              <button class="tab" data-tab="home"><svg><use href="#i-home"/></svg>Home</button>
+              <button class="tab" data-tab="techniques"><svg><use href="#i-book"/></svg>Techniques</button>
+              <button class="tab" data-tab="explore"><svg><use href="#i-graph"/></svg>Explore</button>
+              <button class="tab is-active" data-tab="belts"><svg><use href="#i-belt"/></svg>Belts</button>
+              <button class="tab" data-tab="profile"><svg><use href="#i-user"/></svg>Profile</button>
+            </nav>
+          </div>
+
+          <!-- ================= PROFILE ================= -->
+          <div class="screen" id="profile">
+            <div class="statusbar">
+              <span>9:41</span>
+              <div class="sb-right">
+                <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.6" y="4.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="2.4" width="3" height="8.6" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/></svg>
+                <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.2 3.7a9.6 9.6 0 0 1 13.6 0"/><path d="M3.9 6.5a5.8 5.8 0 0 1 8.2 0"/><path d="M6.6 9.2a2.1 2.1 0 0 1 2.8 0"/></svg>
+                <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".6" y=".6" width="20" height="10.8" rx="3" stroke="currentColor" opacity=".45"/><rect x="2.3" y="2.3" width="13.6" height="7.4" rx="1.8" fill="currentColor"/><path d="M22.3 4.3v3.4a2 2 0 0 0 0-3.4z" fill="currentColor" opacity=".45"/></svg>
+              </div>
+            </div>
+
+            <div class="appbar">
+              <div class="brand"><span class="brand-name" style="font-size:15px">Profile</span></div>
+              <div class="spacer"></div>
+              <button class="icon-btn"><svg><use href="#i-bell"/></svg></button>
+            </div>
+
+            <div class="body">
+              <div class="prof">
+                <div class="avatar">AR</div>
+                <div style="flex:1">
+                  <b>Alex Rivera</b>
+                  <small><span class="bchip"></span>Blue belt · 2 stripes</small>
+                </div>
+                <span class="pill pill-ok">SYNCED</span>
+              </div>
+
+              <div class="statgrid">
+                <div class="stat"><b>12</b><small>Saved routes</small></div>
+                <div class="stat"><b>8</b><small>Notes</small></div>
+                <div class="stat"><b>3</b><small>In review</small></div>
+              </div>
+
+              <span class="micro" style="display:block;margin:4px 0 9px">Offline</span>
+              <div class="settings">
+                <div class="srow">
+                  <span class="ic"><svg><use href="#i-db"/></svg></span>
+                  <div class="tx"><b>Offline library</b><small>234 techniques · 41 MB · updated today</small></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="srow">
+                  <span class="ic"><svg><use href="#i-cloud"/></svg></span>
+                  <div class="tx"><b>Last sync</b><small>9:12 today · 12 changes pushed</small></div>
+                  <span style="font-size:11px;color:var(--emerald);font-weight:650">OK</span>
+                </div>
+              </div>
+
+              <span class="micro" style="display:block;margin:20px 0 9px">Appearance</span>
+              <div class="settings">
+                <div class="srow">
+                  <span class="ic"><svg><use href="#i-moon"/></svg></span>
+                  <div class="tx"><b>Theme</b><small>Matches the system</small></div>
+                  <div class="miniseg">
+                    <button class="on">Auto</button>
+                    <button onclick="setTheme('light')">Light</button>
+                    <button onclick="setTheme('dark')">Dark</button>
+                  </div>
+                </div>
+                <div class="srow">
+                  <span class="ic"><svg><use href="#i-shield"/></svg></span>
+                  <div class="tx"><b>Contribute</b><small>Submit a transition or alias for review</small></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+                <div class="srow">
+                  <span class="ic"><svg><use href="#i-info"/></svg></span>
+                  <div class="tx"><b>About &amp; licences</b><small>v1.0.0 · data provenance</small></div>
+                  <svg class="chev"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <nav class="tabbar">
+              <button class="tab" data-tab="home"><svg><use href="#i-home"/></svg>Home</button>
+              <button class="tab" data-tab="techniques"><svg><use href="#i-book"/></svg>Techniques</button>
+              <button class="tab" data-tab="explore"><svg><use href="#i-graph"/></svg>Explore</button>
+              <button class="tab" data-tab="belts"><svg><use href="#i-belt"/></svg>Belts</button>
+              <button class="tab is-active" data-tab="profile"><svg><use href="#i-user"/></svg>Profile</button>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="rail" id="rail">
+        <button class="thumb is-active" data-goto="home"><span>01</span>Home</button>
+        <button class="thumb" data-goto="search"><span>02</span>Search</button>
+        <button class="thumb" data-goto="techniques"><span>03</span>Techniques</button>
+        <button class="thumb" data-goto="explore"><span>04</span>Explore</button>
+        <button class="thumb" data-goto="technique"><span>05</span>Technique</button>
+        <button class="thumb" data-goto="belts"><span>06</span>Belts</button>
+        <button class="thumb" data-goto="profile"><span>07</span>Profile</button>
+      </div>
+    </div>
+
+    <!-- ===== notes ===== -->
+    <aside class="notes" id="notes">
+      <article class="note is-active" data-screen="home">
+        <span class="note-eyebrow">01 — Home</span>
+        <h2>One tap back to the mat</h2>
+        <p class="intent">Home answers a single question: <strong>what do I do in the next twenty minutes?</strong> The resume card is the largest thing on the screen because an interrupted session is the most common real state — not a cold start.</p>
+        <ul class="bullets">
+          <li><b>Search is a field, not a tab.</b> It sits directly under the greeting, sized like a button, because lookup is the most frequent action in the app.</li>
+          <li><b>Progress is shown as steps, not a percentage.</b> “2 of 4” tells you how much is left; “50%” makes you do arithmetic with a phone in one hand.</li>
+          <li><b>Offline is stated, not hidden.</b> A green bar says the library is on the device, so a dead signal in a basement reads as normal instead of broken.</li>
+          <li><b>Everything important is in the lower 60%</b> of the screen, inside the thumb arc.</li>
+        </ul>
+        <div class="tags"><span class="tag">Thumb zone</span><span class="tag">Resumable</span><span class="tag">Offline-first</span></div>
+      </article>
+
+      <article class="note" data-screen="search">
+        <span class="note-eyebrow">02 — Search</span>
+        <h2>Aliases are the interface</h2>
+        <p class="intent">The product's real differentiator is that <strong>“armbar”, “juji gatame” and “arm lock” are the same reviewed row.</strong> Showing the matched aliases turns an invisible backend feature into something a student can see and trust.</p>
+        <ul class="bullets">
+          <li><b>“Searched as” sits above the results</b> — it explains why a Japanese term returned an English technique.</li>
+          <li><b>Grouped by object type</b> (techniques, then positions), best match first and visually lifted.</li>
+          <li><b>One line of context per result.</b> Enough to choose without opening three pages.</li>
+          <li><b>Filters live in a sheet</b>, not a permanent row: used rarely, but they would cost 48px on every visit.</li>
+        </ul>
+        <div class="tags"><span class="tag">Type-ahead</span><span class="tag">Alias-aware</span><span class="tag">Grouped results</span></div>
+      </article>
+
+      <article class="note" data-screen="techniques">
+        <span class="note-eyebrow">03 — Techniques</span>
+        <h2>A library you can scan</h2>
+        <p class="intent">Browsing is a <strong>scanning</strong> task, so the layout optimises for rows per screen, not for beauty per row. Difficulty comes first because “what can I actually do” is the first filter a student applies.</p>
+        <ul class="bullets">
+          <li><b>No thumbnails.</b> The catalogue is text; invented imagery would slow scanning and imply video that may not exist.</li>
+          <li><b>Three signals per row:</b> name, difficulty dot, alias count. Colour is never the only carrier — the dot is paired with a word.</li>
+          <li><b>Sticky group headers</b> keep the position context visible while the list scrolls.</li>
+          <li><b>Segmented difficulty above chips:</b> coarse filter first, fine filter second, matching how people narrow a choice.</li>
+        </ul>
+        <div class="tags"><span class="tag">Scannable</span><span class="tag">Sticky context</span><span class="tag">No fake media</span></div>
+      </article>
+
+      <article class="note" data-screen="explore">
+        <span class="note-eyebrow">04 — Explore</span>
+        <h2>The graph, rebuilt for one thumb</h2>
+        <p class="intent">A desktop force layout on a 390 dp screen is a hairball. This is the <strong>focus + concentric rings</strong> model from the solution doc: the current position is pinned at the centre, one hop out is legible, two hops is texture.</p>
+        <ul class="bullets">
+          <li><b>Deterministic layout.</b> Same data, same pixels — it never re-simulates, never jitters, and can be screenshot-tested.</li>
+          <li><b>Type is colour and dash pattern.</b> Solid, dashed, dotted and dash-dot survive colour blindness and greyscale printing.</li>
+          <li><b>Map / List / Routes is one control, three answers.</b> The list is the accessible representation, and it is genuinely better one-handed — not a grudging fallback.</li>
+          <li><b>Tap a node to re-root,</b> so the graph is navigated by walking it rather than by zooming.</li>
+        </ul>
+        <div class="tags"><span class="tag">Deterministic</span><span class="tag">Accessible</span><span class="tag">Re-root on tap</span></div>
+      </article>
+
+      <article class="note" data-screen="technique">
+        <span class="note-eyebrow">05 — Technique</span>
+        <h2>Readable in ten seconds</h2>
+        <p class="intent">The page answers three questions <strong>in the order they are actually asked:</strong> what is it, am I allowed to do it, and how does it go. The route is the spine, not the description.</p>
+        <ul class="bullets">
+          <li><b>Legality above the fold.</b> For a competitor this is a hard gate, and it is three words wide.</li>
+          <li><b>Video is a facade</b> with an explicit “Watch on YouTube” hand-off — no autoplay, no preloaded bytes, matching the compliance rule.</li>
+          <li><b>Numbered vertical steps</b> with a connector line, so the eye can follow mid-rep with one hand and a glove on.</li>
+          <li><b>The tab bar is replaced by a contextual CTA.</b> On a detail screen, navigation is a back button; the bottom slot belongs to the action.</li>
+        </ul>
+        <div class="tags"><span class="tag">Glanceable</span><span class="tag">Tap-to-play</span><span class="tag">Stepwise</span></div>
+      </article>
+
+      <article class="note" data-screen="belts">
+        <span class="note-eyebrow">06 — Belts</span>
+        <h2>“What should I learn next?”</h2>
+        <p class="intent">The belt ladder is the mental model every student already carries. Progress is framed per belt rather than globally, because <strong>a percentage with no denominator is not information.</strong></p>
+        <ul class="bullets">
+          <li><b>Real counts, not just percentages</b> — 58 of 138 shows the size of the job, which a bare “42%” hides.</li>
+          <li><b>Locked belts are dimmed, not hidden.</b> Seeing the road ahead is motivating; hiding it makes the app feel short.</li>
+          <li><b>“Next for you” is a short, opinionated list</b> of three, not the remaining eighty.</li>
+        </ul>
+        <div class="tags"><span class="tag">Curriculum</span><span class="tag">Honest counts</span></div>
+      </article>
+
+      <article class="note" data-screen="profile">
+        <span class="note-eyebrow">07 — Profile</span>
+        <h2>Trust is a feature</h2>
+        <p class="intent">Offline is the product's strongest promise, so <strong>sync and storage are first-class rows</strong>, not buried three levels into settings. A user who can see that 234 techniques are on the device stops worrying about the dead zone.</p>
+        <ul class="bullets">
+          <li><b>Sync state is legible at a glance</b> — last sync time and what changed.</li>
+          <li><b>Appearance offers Auto / Light / Dark only.</b> Dynamic colour stays off so indigo keeps meaning “brand” and emerald keeps meaning “legal”.</li>
+          <li><b>Contribution is a destination,</b> because the data model depends on reviewed community input.</li>
+        </ul>
+        <div class="tags"><span class="tag">Transparent</span><span class="tag">System-respecting</span></div>
+        <div class="deviation">
+          <b>Deviation from the spec</b>
+          <p>§8.1 lists <em>Search</em> as a bottom-bar destination. Here search is a field on Home plus a top-bar affordance, and the five slots become Home · Techniques · Explore · Belts · Profile. A tab that contains only a text field spends a permanent slot on a one-line interaction; Home already carries the search field, so lookup stays one tap without the cost.</p>
+        </div>
+      </article>
+    </aside>
+  </section>
+
+  <!-- ================= DESIGN SYSTEM ================= -->
+  <section class="section">
+    <div class="section-head-big">
+      <div>
+        <h2>Design system</h2>
+        <p>Every value below maps to an existing token in <b style="color:var(--page-text);font-weight:600">apps/web/assets/css/main.css</b> or a colour already used by the transition legend. The mobile app adds no new brand colour — it re-cuts the ones that already carry meaning.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+
+    <div class="grid2">
+      <div class="panel">
+        <h3>Surface &amp; brand</h3>
+        <div class="swatches">
+          <div class="sw"><i style="background:#0A0E17"></i><div><b>bg</b><small>#0A0E17</small></div></div>
+          <div class="sw"><i style="background:#121826"></i><div><b>surface</b><small>#121826</small></div></div>
+          <div class="sw"><i style="background:#182032"></i><div><b>surface-2</b><small>#182032</small></div></div>
+          <div class="sw"><i style="background:#4F46E5"></i><div><b>brand-600</b><small>#4F46E5</small></div></div>
+          <div class="sw"><i style="background:#A5B4FC"></i><div><b>brand (dark)</b><small>#A5B4FC</small></div></div>
+          <div class="sw"><i style="background:#F1F5FB"></i><div><b>text</b><small>#F1F5FB</small></div></div>
+          <div class="sw"><i style="background:#9BA9BF"></i><div><b>text-2</b><small>#9BA9BF</small></div></div>
+          <div class="sw"><i style="background:#67748B"></i><div><b>text-3</b><small>#67748B</small></div></div>
+        </div>
+
+        <h3 style="margin-top:24px">Transition types</h3>
+        <div class="swatches">
+          <div class="sw"><i style="background:#E11D48"></i><div><b>Submission</b><small>solid</small></div></div>
+          <div class="sw"><i style="background:#059669"></i><div><b>Sweep</b><small>dashed</small></div></div>
+          <div class="sw"><i style="background:#0284C7"></i><div><b>Pass</b><small>dotted</small></div></div>
+          <div class="sw"><i style="background:#D97706"></i><div><b>Escape</b><small>dash-dot</small></div></div>
+          <div class="sw"><i style="background:#7C3AED"></i><div><b>Takedown</b><small>long dash</small></div></div>
+          <div class="sw"><i style="background:#0D9488"></i><div><b>Transition</b><small>solid</small></div></div>
+          <div class="sw"><i style="background:#4F46E5"></i><div><b>Pin</b><small>solid</small></div></div>
+          <div class="sw"><i style="background:#64748B"></i><div><b>Recovery</b><small>dotted</small></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Type scale</h3>
+        <div class="typescale">
+          <div class="ts"><span class="lbl">30 / 800</span><div class="s" style="font-family:Manrope;font-weight:800;font-size:26px;letter-spacing:-.03em;line-height:1.1">Evening, Alex.</div></div>
+          <div class="ts"><span class="lbl">22 / 700</span><div class="s" style="font-family:Manrope;font-weight:700;font-size:19px;letter-spacing:-.02em">Closed Guard Armbar</div></div>
+          <div class="ts"><span class="lbl">15 / 400</span><div class="s" style="font-size:14px;line-height:1.55;color:var(--page-muted)">Pull the collar until the chest is on yours.</div></div>
+          <div class="ts"><span class="lbl">12 / 700</span><div class="s" style="font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--page-muted)">Start from where you are</div></div>
+        </div>
+
+        <h3 style="margin-top:26px">Components</h3>
+        <div class="comp">
+          <button class="btn btn-primary" style="height:38px;font-size:12.5px;border-radius:11px">Primary</button>
+          <button class="btn btn-ghost" style="height:38px;font-size:12.5px;border-radius:11px;background:var(--page-panel-2);color:var(--page-text);border-color:var(--page-line)">Secondary</button>
+          <span class="pill pill-brand" style="height:24px">Beginner</span>
+          <span class="pill pill-ok" style="height:24px">Legal</span>
+          <span class="pill pill-warn" style="height:24px">Restricted</span>
+          <span class="pill pill-sub" style="height:24px">Illegal</span>
+        </div>
+        <div class="comp-stack">
+          <div class="seg" style="max-width:280px">
+            <button class="is-on">Map</button><button>List</button><button>Routes</button>
+          </div>
+          <div class="comp" style="gap:6px">
+            <span class="lg" style="color:#E11D48"><i class="dash"></i>Submission</span>
+            <span class="lg" style="color:#059669"><i class="dash dashed"></i>Sweep</span>
+            <span class="lg" style="color:#D97706"><i class="dash dashdot"></i>Escape</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HABITS ================= -->
+  <section class="section">
+    <div class="section-head-big">
+      <div>
+        <h2>Habits this design borrows</h2>
+        <p>Nothing here is novel for novelty's sake. Each row is a platform convention users already have muscle memory for, and the reason the interface follows or deliberately breaks it.</p>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <table class="habits">
+      <thead>
+        <tr><th style="width:26%">Established habit</th><th style="width:34%">What the user expects</th><th>How this design answers</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bottom tab bar</td>
+          <td>Primary destinations live at the bottom, always visible, five at most.</td>
+          <td>Five destinations, 21 px icons, label always shown. No hamburger, no drawer — both are extra taps for a one-handed user.</td>
+        </tr>
+        <tr>
+          <td>Thumb arc</td>
+          <td>The bottom third is easy to reach; the top corners are not.</td>
+          <td>Destructive and primary actions sit below 60% height. Top corners hold only low-frequency icon buttons.</td>
+        </tr>
+        <tr>
+          <td>Interrupted sessions</td>
+          <td>Returning to an app should restore the exact place, not the home screen.</td>
+          <td>The resume card carries step progress and is the largest element on Home. State survives backgrounding and offline.</td>
+        </tr>
+        <tr>
+          <td>Search-first</td>
+          <td>A visible field beats a hidden icon for the primary lookup task.</td>
+          <td>Search is a 48 px field on Home plus a top-bar affordance on every other screen. One tap from anywhere.</td>
+        </tr>
+        <tr>
+          <td>Dark by default in gyms</td>
+          <td>Low light, phone held close, screen brightness down.</td>
+          <td>Dark is the hero theme with a remapped palette, not an inversion. Light and system remain available.</td>
+        </tr>
+        <tr>
+          <td>Video-first learning</td>
+          <td>Tap to watch, never autoplay, never burn data silently.</td>
+          <td>Facade with an explicit YouTube hand-off. No preload. The poster is a designed surface, not a blank rectangle.</td>
+        </tr>
+        <tr>
+          <td>Trust signals</td>
+          <td>User-generated content needs visible provenance.</td>
+          <td>“Reviewed” badge, alias provenance, and legality per rule set are all on the technique page above the fold.</td>
+        </tr>
+        <tr>
+          <td>Gesture navigation</td>
+          <td>System back and home gestures need edge clearance.</td>
+          <td>24 px bottom safe area, no controls within 16 px of the screen edge, tab bar sits above the home indicator.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="foot">
+    <b>RollSense Mobile — Interface design v1.0.</b> Interactive prototype, 7 screens, light and dark.
+    Information architecture and graph model follow <b>docs/mobile/android-solution.md</b> §7–8; colour and type tokens follow
+    <b>apps/web/assets/css/main.css</b> and <b>tailwind.config.ts</b>. Data shown is drawn from the seeded catalogue
+    (234 techniques, 39 positions, 270 typed transitions).
+  </footer>
+</div>
+
+<script>
+/* ---------------- navigation ---------------- */
+const screens = Array.from(document.querySelectorAll('.screen'));
+const notes = Array.from(document.querySelectorAll('.note'));
+const thumbs = Array.from(document.querySelectorAll('.thumb'));
+const tabs = Array.from(document.querySelectorAll('.tab'));
+let activeTab = 'home';
+let current = 'home';
+
+function go(id){
+  current = id;
+  screens.forEach(s => s.classList.toggle('is-active', s.id === id));
+  notes.forEach(n => n.classList.toggle('is-active', n.dataset.screen === id));
+  thumbs.forEach(t => t.classList.toggle('is-active', t.dataset.goto === id));
+  tabs.forEach(t => t.classList.toggle('is-active', t.dataset.tab === activeTab));
+  const body = document.querySelector('#' + id + ' .body');
+  if (body) body.scrollTop = 0;
+  if (id === 'explore' && !mapDrawn) drawMap();
+}
+
+tabs.forEach(t => t.addEventListener('click', () => {
+  activeTab = t.dataset.tab;
+  go(activeTab);
+}));
+thumbs.forEach(t => t.addEventListener('click', () => {
+  const id = t.dataset.goto;
+  if (['home','techniques','explore','belts','profile'].includes(id)) activeTab = id;
+  go(id);
+}));
+
+/* ---------------- explore segmented control ---------------- */
+const seg = document.querySelector('[data-seg="explore"]');
+if (seg){
+  seg.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    seg.querySelectorAll('button').forEach(x => x.classList.remove('is-on'));
+    b.classList.add('is-on');
+    document.querySelectorAll('#explore .view').forEach(v => {
+      v.classList.toggle('is-on', v.dataset.view === b.dataset.view);
+    });
+    if (b.dataset.view === 'map' && !mapDrawn) drawMap();
+  }));
+}
+
+/* ---------------- theme ---------------- */
+const root = document.documentElement;
+function setTheme(t){
+  root.dataset.theme = t;
+  const lbl = document.getElementById('themeLabel');
+  const ic = document.getElementById('themeIcon');
+  if (lbl) lbl.textContent = t === 'dark' ? 'Dark' : 'Light';
+  if (ic) ic.innerHTML = '<use href="#' + (t === 'dark' ? 'i-moon' : 'i-sun') + '"/>';
+  if (mapDrawn) drawMap();
+}
+function toggleTheme(){ setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'); }
+document.getElementById('themeBtn').addEventListener('click', toggleTheme);
+
+/* ---------------- concentric-ring graph ---------------- */
+const TYPE = {
+  SUBMISSION:{c:'--t-sub', dash:null,           label:'Submission'},
+  SWEEP:     {c:'--t-swp', dash:'7 5',          label:'Sweep'},
+  PASS:      {c:'--t-pas', dash:'1.6 4.6',      label:'Pass'},
+  ESCAPE:    {c:'--t-esc', dash:'9 4 2 4',      label:'Escape'},
+  TAKEDOWN:  {c:'--t-td',  dash:'12 5',         label:'Takedown'},
+  TRANSITION:{c:'--t-tra', dash:null,           label:'Transition'}
+};
+
+const GRAPH = {
+  focus: {
+    name:'Closed Guard', cat:'Guard', out:18,
+    edges:[
+      {n:'Armbar', t:'SUBMISSION', tech:'Closed Guard Armbar'},
+      {n:'Scissor Sweep', t:'SWEEP', tech:'Scissor Sweep'},
+      {n:'Triangle Choke', t:'SUBMISSION', tech:'Triangle Choke'}
+    ]
+  },
+  ring1: [
+    {name:'Mount',          cat:'Mount',       t:'SWEEP',      out:14, edges:[{n:'Cross-Body Armbar',t:'SUBMISSION',tech:'Cross-Body Armbar'},{n:'Americana',t:'SUBMISSION',tech:'Americana'},{n:'Arm Triangle',t:'SUBMISSION',tech:'Arm Triangle'}]},
+    {name:'Armbar Finish',  cat:'Submission',  t:'SUBMISSION', out:6,  edges:[{n:'Armbar',t:'SUBMISSION',tech:'Armbar'},{n:'Cross-Body Armbar',t:'SUBMISSION',tech:'Cross-Body Armbar'}]},
+    {name:'Triangle Finish',cat:'Submission',  t:'SUBMISSION', out:4,  edges:[{n:'Triangle Choke',t:'SUBMISSION',tech:'Triangle Choke'}]},
+    {name:'Open Guard',     cat:'Open guard',  t:'TRANSITION', out:11, edges:[{n:'De La Riva Sweep',t:'SWEEP',tech:'De La Riva Sweep'},{n:'Leg Lock Entry',t:'TRANSITION',tech:'Leg Lock Entry'}]},
+    {name:'Standing',       cat:'Standing',    t:'ESCAPE',     out:9,  edges:[{n:'Single Leg',t:'TAKEDOWN',tech:'Single Leg'},{n:'Osoto Gari',t:'TAKEDOWN',tech:'Osoto Gari'}]}
+  ],
+  ring2Count: 9
+};
+
+let mapDrawn = false;
+
+function drawMap(){
+  const svg = document.getElementById('mapSvg');
+  if (!svg) return;
+  const W = 354, H = 336, cx = W/2, cy = H/2 - 6;
+  const R1 = 96, R2 = 158;
+  const NS = 'http://www.w3.org/2000/svg';
+  svg.innerHTML = '';
+
+  const el = (tag, attrs, txt) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (txt != null) e.textContent = txt;
+    svg.appendChild(e);
+    return e;
+  };
+  const color = v => 'var(' + v + ')';
+
+  /* faint rings + mat dots */
+  [R1, R2].forEach(r => el('circle', {
+    cx, cy, r, fill:'none', stroke:'var(--line)', 'stroke-width':1, 'stroke-dasharray':'2 6'
+  }));
+  for (let a = 0; a < 360; a += 30){
+    const rad = a * Math.PI / 180;
+    el('circle', { cx: cx + Math.cos(rad)*R2*0.55, cy: cy + Math.sin(rad)*R2*0.55, r:1.2, fill:'var(--line-2)' });
+  }
+
+  const pts = GRAPH.ring1.map((n, i) => {
+    const a = (-90 + i * 72) * Math.PI / 180;
+    return { n, x: cx + Math.cos(a)*R1, y: cy + Math.sin(a)*R1, a };
+  });
+
+  /* ring 2 dots */
+  for (let i = 0; i < GRAPH.ring2Count; i++){
+    const a = (-90 + 20 + i * 40) * Math.PI / 180;
+    const x = cx + Math.cos(a)*R2, y = cy + Math.sin(a)*R2;
+    el('circle', { cx:x, cy:y, r:3.4, fill:'var(--surface-3)', stroke:'var(--line-2)', 'stroke-width':1 });
+  }
+
+  /* edges: focus -> ring1 */
+  pts.forEach((p, i) => {
+    const t = TYPE[p.n.t];
+    const mx = (cx + p.x)/2, my = (cy + p.y)/2;
+    const dx = p.x - cx, dy = p.y - cy;
+    const bow = 9;
+    const qx = mx - dy/ R1 * bow, qy = my + dx/ R1 * bow;
+    const path = el('path', {
+      d: `M ${cx} ${cy} Q ${qx} ${qy} ${p.x} ${p.y}`,
+      fill:'none', stroke: color(t.c), 'stroke-width':1.8, 'stroke-linecap':'round', opacity:.85
+    });
+    if (t.dash) path.setAttribute('stroke-dasharray', t.dash);
+
+    /* arrow head */
+    const ang = Math.atan2(p.y - qy, p.x - qx);
+    const hx = p.x - Math.cos(ang)*24, hy = p.y - Math.sin(ang)*24;
+    el('path', {
+      d: `M ${hx} ${hy} l ${-5*Math.cos(ang-0.42)} ${-5*Math.sin(ang-0.42)} M ${hx} ${hy} l ${-5*Math.cos(ang+0.42)} ${-5*Math.sin(ang+0.42)}`,
+      stroke: color(t.c), 'stroke-width':1.8, 'stroke-linecap':'round', fill:'none', opacity:.85
+    });
+
+    /* faint ring1 -> ring2 */
+    if (i % 2 === 0){
+      const a2 = p.a + 0.35;
+      const x2 = cx + Math.cos(a2)*R2, y2 = cy + Math.sin(a2)*R2;
+      const p2 = el('path', {
+        d:`M ${p.x} ${p.y} Q ${(p.x+x2)/2 + 10} ${(p.y+y2)/2} ${x2} ${y2}`,
+        fill:'none', stroke:'var(--line-2)', 'stroke-width':1, 'stroke-dasharray':'2 5'
+      });
+    }
+  });
+
+  /* ring1 nodes */
+  pts.forEach(p => {
+    const t = TYPE[p.n.t];
+    const g = document.createElementNS(NS, 'g');
+    g.setAttribute('class', 'gnode');
+    g.style.cursor = 'pointer';
+
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', p.x); c.setAttribute('cy', p.y); c.setAttribute('r', 21);
+    c.setAttribute('fill', 'var(--surface)');
+    c.setAttribute('stroke', color(t.c)); c.setAttribute('stroke-width', 1.6);
+    g.appendChild(c);
+
+    const dot = document.createElementNS(NS, 'circle');
+    dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y); dot.setAttribute('r', 3.4);
+    dot.setAttribute('fill', color(t.c));
+    g.appendChild(dot);
+
+    /* label sits above or below the node, centred — keeps long names inside the canvas */
+    const above = Math.sin(p.a) < 0;
+    const lx2 = p.x;
+    const ly = p.y + (above ? -29 : 34);
+
+    const label = document.createElementNS(NS, 'text');
+    label.setAttribute('x', lx2);
+    label.setAttribute('y', ly);
+    label.setAttribute('text-anchor', 'middle');
+    label.setAttribute('font-family', 'Inter, sans-serif');
+    label.setAttribute('font-size', '10');
+    label.setAttribute('font-weight', '600');
+    label.setAttribute('fill', 'var(--text)');
+    label.setAttribute('style', 'paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round');
+    label.textContent = p.n.name;
+    g.appendChild(label);
+
+    g.addEventListener('click', () => selectNode(p.n, true));
+    svg.appendChild(g);
+  });
+
+  /* focus node */
+  const fg = document.createElementNS(NS, 'g');
+  const fr = 34;
+  const halo = document.createElementNS(NS, 'circle');
+  halo.setAttribute('cx', cx); halo.setAttribute('cy', cy); halo.setAttribute('r', fr + 7);
+  halo.setAttribute('fill', 'var(--brand-soft)');
+  fg.appendChild(halo);
+
+  const fc = document.createElementNS(NS, 'circle');
+  fc.setAttribute('cx', cx); fc.setAttribute('cy', cy); fc.setAttribute('r', fr);
+  fc.setAttribute('fill', 'var(--brand-solid)');
+  fg.appendChild(fc);
+
+  const ft = document.createElementNS(NS, 'text');
+  ft.setAttribute('x', cx); ft.setAttribute('y', cy - 2);
+  ft.setAttribute('text-anchor', 'middle');
+  ft.setAttribute('font-family', 'Manrope, sans-serif');
+  ft.setAttribute('font-size', '10');
+  ft.setAttribute('font-weight', '800');
+  ft.setAttribute('fill', '#fff');
+  ft.textContent = 'CLOSED';
+  fg.appendChild(ft);
+
+  const ft2 = document.createElementNS(NS, 'text');
+  ft2.setAttribute('x', cx); ft2.setAttribute('y', cy + 10);
+  ft2.setAttribute('text-anchor', 'middle');
+  ft2.setAttribute('font-family', 'Manrope, sans-serif');
+  ft2.setAttribute('font-size', '10');
+  ft2.setAttribute('font-weight', '800');
+  ft2.setAttribute('fill', '#fff');
+  ft2.textContent = 'GUARD';
+  fg.appendChild(ft2);
+
+  svg.appendChild(fg);
+
+  mapDrawn = true;
+  selectNode(GRAPH.focus, false);
+}
+
+function selectNode(node, isRing){
+  document.getElementById('shName').textContent = node.name;
+  document.getElementById('shCat').textContent = node.cat + (isRing ? ' · 1 hop' : ' · focus');
+  document.getElementById('shCount').textContent = node.out + ' out';
+
+  const list = document.getElementById('shList');
+  list.innerHTML = '';
+  (node.edges || []).slice(0, 2).forEach(e => {
+    const t = TYPE[e.t];
+    const row = document.createElement('div');
+    row.className = 'sheet-row';
+    row.innerHTML =
+      '<span class="ty" style="color:var(' + t.c + ')">' +
+        '<i class="dash' + (e.t === 'SWEEP' ? ' dashed' : e.t === 'ESCAPE' ? ' dashdot' : e.t === 'PASS' ? ' dotted' : '') + '"></i>' +
+        t.label +
+      '</span>' +
+      '<span class="nm">' + e.tech + '</span>' +
+      '<svg class="chev" style="width:14px;height:14px"><use href="#i-chev"/></svg>';
+    row.addEventListener('click', () => go('technique'));
+    list.appendChild(row);
+  });
+
+  const btn = document.getElementById('shRoot');
+  btn.textContent = isRing ? 'Re-root to ' + node.name.split(' ')[0] : 'Re-root here';
+}
+
+/* first paint */
+drawMap();
+go('home');
+</script>
+</body>
+</html>

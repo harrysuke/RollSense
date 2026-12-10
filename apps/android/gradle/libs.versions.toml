@@ -3,6 +3,8 @@ agp = "8.13.2"
 kotlin = "2.1.0"
 ksp = "2.1.0-1.0.29"
 hilt = "2.53.1"
+credentials = "1.6.0"
+googleId = "1.1.0" # 1.2.1 ships Kotlin 2.4 metadata; this project pins Kotlin 2.1.0
 coreKtx = "1.15.0"
 lifecycle = "2.8.7"
 activityCompose = "1.9.3"
@@ -15,6 +17,10 @@ room = "2.6.1"
 workManager = "2.10.0"
 datastore = "1.1.1"
 coroutines = "1.9.0"
+# Coil 3.1.0 is the newest release whose Kotlin metadata this project can
+# read: 3.2.0+ needs Compose foundation 1.8 (which would upgrade the whole
+# BOM) and 3.3.0+ is compiled with Kotlin 2.2 metadata.
+coil = "3.1.0"
 junit = "4.13.2"
 androidxTestJunit = "1.2.1"
 espresso = "3.6.1"
@@ -35,6 +41,13 @@ compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 compose-material3 = { module = "androidx.compose.material3:material3" }
 compose-material-icons = { module = "androidx.compose.material:material-icons-extended" }
+
+androidx-credentials = { module = "androidx.credentials:credentials", version.ref = "credentials" }
+androidx-credentials-play-services = { module = "androidx.credentials:credentials-play-services-auth", version.ref = "credentials" }
+googleid = { module = "com.google.android.libraries.identity.googleid:googleid", version.ref = "googleId" }
+
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
+coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil" }
 
 hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
 hilt-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }

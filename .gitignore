@@ -5,6 +5,7 @@ node_modules/
 __pycache__/
 *.pyc
 .venv/
+apps/api/.env
 
 # Nuxt / Nitro build output
 .nuxt/
@@ -29,3 +30,22 @@ data/*.before-*.db
 .DS_Store
 Thumbs.db
 *.tsbuildinfo
+
+# Android / Gradle
+# Build output and Gradle's project-local caches must never be committed:
+# checked-in stale incremental state is resurrected on every checkout and
+# shows up as "file not found" compile errors or a wedged sync in the IDE.
+apps/android/.gradle/
+apps/android/build/
+apps/android/app/build/
+apps/android/local.properties
+apps/android/*.iml
+apps/android/.idea/caches/
+apps/android/.idea/libraries/
+apps/android/.idea/modules.xml
+apps/android/.idea/workspace.xml
+apps/android/.idea/tasks.xml
+apps/android/.idea/usage.statistics.xml
+*.apk
+*.aab
+.cxx/

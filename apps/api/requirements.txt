@@ -2,3 +2,6 @@ fastapi>=0.115,<1
 uvicorn[standard]>=0.34,<1
 pydantic>=2.10,<3
 httpx>=0.28,<1
+google-auth>=2.30,<3
+python-dotenv>=1.0,<2
+requests>=2.32,<3

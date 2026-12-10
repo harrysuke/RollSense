@@ -4,7 +4,6 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dev.rollsense.app.core.data.CatalogueRepository
-import dev.rollsense.app.core.data.CatalogueSync
 import dev.rollsense.app.core.data.SearchSource
 import dev.rollsense.app.core.model.ApiError
 import dev.rollsense.app.core.model.SearchHit
@@ -20,7 +19,12 @@ import javax.inject.Inject
 sealed interface SearchUiState {
     data object Idle : SearchUiState
     data object Loading : SearchUiState
-    data class Results(val hits: List<SearchHit>, val source: SearchSource) : SearchUiState
+    data class Results(
+        val hits: List<SearchHit>,
+        val source: SearchSource,
+        /** Query and aliases of the best match — the design's "Searched as" row. */
+        val aliases: List<String> = emptyList(),
+    ) : SearchUiState
     data class Empty(val query: String) : SearchUiState
     data class Failed(val error: ApiError) : SearchUiState
 }
@@ -28,7 +32,6 @@ sealed interface SearchUiState {
 @HiltViewModel
 class SearchViewModel @Inject constructor(
     private val repository: CatalogueRepository,
-    private val sync: CatalogueSync,
 ) : ViewModel() {
 
     private val _query = MutableStateFlow("")
@@ -46,9 +49,10 @@ class SearchViewModel @Inject constructor(
         viewModelScope.launch {
             repository.observeCatalogue().collect { _catalogue.value = it }
         }
-        // Search is the home screen, so this is where the catalogue refreshes.
-        // Failures are silent: an offline first launch is a supported state.
-        viewModelScope.launch { sync.syncIfStale() }
+        // The catalogue refresh is started once per app launch, from
+        // MainActivity, so the library is populated whichever tab is opened
+        // first. Failures are silent there: an offline first launch is a
+        // supported state, not an error.
     }
 
     fun onQueryChange(value: String, immediate: Boolean = false) {
@@ -68,7 +72,24 @@ class SearchViewModel @Inject constructor(
             _state.value = if (outcome.hits.isEmpty()) {
                 SearchUiState.Empty(value.trim())
             } else {
-                SearchUiState.Results(outcome.hits, outcome.source)
+                // FTS only returns one matched_alias per hit, which can be an
+                // unrelated synonym from a lower-ranked row. The design wants
+                // the aliases that explain the query, so read them from the
+                // best-match detail and fall back to the query when offline.
+                val best = outcome.hits.first()
+                val detailAliases = repository.refreshTechnique(best.slug)
+                    .getOrNull()
+                    ?.aliases
+                    ?.map { it.text }
+                    .orEmpty()
+                SearchUiState.Results(
+                    hits = outcome.hits,
+                    source = outcome.source,
+                    aliases = (listOf(best.name) + detailAliases)
+                        .filter { it.isNotBlank() }
+                        .distinct()
+                        .take(4),
+                )
             }
         }
     }

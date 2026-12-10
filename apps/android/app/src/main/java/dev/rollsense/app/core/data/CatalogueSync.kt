@@ -2,6 +2,7 @@ package dev.rollsense.app.core.data
 
 import dev.rollsense.app.core.database.CatalogueDao
 import dev.rollsense.app.core.database.PositionEntity
+import dev.rollsense.app.core.database.ProgressDao
 import dev.rollsense.app.core.database.SyncStateEntity
 import dev.rollsense.app.core.database.TechniqueEntity
 import dev.rollsense.app.core.model.ApiError
@@ -26,6 +27,7 @@ import javax.inject.Singleton
 class CatalogueSync @Inject constructor(
     private val api: RollSenseApi,
     private val dao: CatalogueDao,
+    private val progressDao: ProgressDao,
     private val repository: CatalogueRepository,
 ) {
 
@@ -69,7 +71,7 @@ class CatalogueSync @Inject constructor(
         if (stubs.isEmpty()) return SyncReport(error = null, pagesFetched = pageCount)
 
         repository.persistStubs(stubs)
-        dao.deleteTechniquesNotIn(stubs.map { it.slug })
+        dao.deleteTechniquesNotIn(stubs.size, stubs.map { it.slug })
 
         // --- 2. detail rows that changed ------------------------------------
         val pending = stubs.filter { stub ->
@@ -119,7 +121,18 @@ class CatalogueSync @Inject constructor(
 
         if (positions.isNotEmpty()) {
             dao.upsertPositions(positions)
-            dao.deletePositionsNotIn(positions.map { it.slug })
+            dao.deletePositionsNotIn(positions.size, positions.map { it.slug })
+        }
+
+        // --- 4. belt counts: the syllabus denominator -------------------------
+        // Fetched after the technique list, and never used to delete technique
+        // rows. A failed fetch leaves the previous counts in place: a stale
+        // denominator is better than a zeroed one (design doc §5.3).
+        val belts = apiCall { api.belts() }.getOrNull()
+        if (belts != null && belts.belts.isNotEmpty()) {
+            val entities = belts.belts.map { it.toEntity() }
+            progressDao.upsertBelts(entities)
+            progressDao.deleteBeltsNotIn(entities.size, entities.map { it.code })
         }
 
         dao.putSyncValue(SyncStateEntity(KEY_LAST_SYNC, System.currentTimeMillis().toString()))
@@ -128,6 +141,7 @@ class CatalogueSync @Inject constructor(
             pagesFetched = pageCount,
             detailsFetched = details,
             positionsFetched = positions.size,
+            beltsFetched = belts?.belts?.size ?: 0,
             remainingDetails = (pending.size - details).coerceAtLeast(0),
         )
     }
@@ -149,6 +163,7 @@ data class SyncReport(
     val pagesFetched: Int = 0,
     val detailsFetched: Int = 0,
     val positionsFetched: Int = 0,
+    val beltsFetched: Int = 0,
     val remainingDetails: Int = 0,
     val error: ApiError? = null,
 )

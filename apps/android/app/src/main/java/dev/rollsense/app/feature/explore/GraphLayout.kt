@@ -107,8 +107,11 @@ object RingLayout {
             val desired = ringSlugs.map { slug ->
                 val parentAngles = adjacency[slug].orEmpty()
                     .mapNotNull { placed[it]?.angle }
-                val angle = if (parentAngles.isEmpty()) {
-                    Double.NaN
+                // Explicitly Float: mixing Double.NaN with a Float branch widens
+                // the type to a Number intersection, and cos()/sin() would then
+                // resolve to their Double overloads.
+                val angle: Float = if (parentAngles.isEmpty()) {
+                    Float.NaN
                 } else {
                     // Circular mean, so parents at ±179° do not average to 0°.
                     val sx = parentAngles.sumOf { cos(it.toDouble()) }

@@ -117,3 +117,60 @@ data class SyncStateEntity(
     @PrimaryKey val key: String,
     val value: String,
 )
+
+/**
+ * The server's canonical belt counts, mirrored from `GET /v1/belts`.
+ *
+ * This table exists so that a progress denominator is a fact about the
+ * syllabus rather than a function of how much of the catalogue happens to be
+ * cached on this device (design doc §3.5, principle G2).
+ *
+ * The counts are stored, never recomputed: the API's belt derivation is
+ * non-obvious — `belts.py` takes the *strictest* minimum belt across IBJJF
+ * Gi and No-Gi, falling back to the strictest other rule set — so the client
+ * stores what the server says.
+ */
+@Entity(tableName = "belts")
+data class BeltEntity(
+    @PrimaryKey val code: String,
+    val name: String,
+    val orderIndex: Int,
+    val count: Int,
+)
+
+/**
+ * One marked technique.
+ *
+ * Keyed by **slug**, not by the server's row id, and deliberately carries no
+ * foreign key to `techniques`: a foreign key would cascade-delete a learner's
+ * history when a technique is delisted, and would break at the sync boundary.
+ * Slug-keyed rows with no FK survive a catalogue re-sync (principle G4).
+ *
+ * [belt] is captured at mark time so a server-side rule-set correction cannot
+ * silently move a learner's history between belts.
+ *
+ * [markedAt] is an epoch **day** index, so streak arithmetic is integer
+ * comparison and no clock is read at render time (principle G5).
+ */
+@Entity(tableName = "technique_progress")
+data class TechniqueProgressEntity(
+    @PrimaryKey val slug: String,
+    val state: String,
+    val belt: String,
+    val markedAt: Int,
+    val updatedAt: Long,
+)
+
+/**
+ * One row per calendar day on which the learner marked something.
+ *
+ * The counter, rather than a flag, is what makes the streak reversible:
+ * unmarking the last technique of a day decrements the counter to zero and
+ * the day disappears from the history, so XP and streak revert together
+ * (principle G6).
+ */
+@Entity(tableName = "progress_activity")
+data class ProgressActivityEntity(
+    @PrimaryKey val day: Int,
+    val marks: Int,
+)

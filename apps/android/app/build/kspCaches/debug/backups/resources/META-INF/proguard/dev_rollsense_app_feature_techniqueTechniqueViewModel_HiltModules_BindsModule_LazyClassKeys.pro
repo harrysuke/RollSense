@@ -1,5 +1,0 @@
--keep,allowobfuscation,allowshrinking class dev.rollsense.app.feature.explore.ExploreViewModel
--keep,allowobfuscation,allowshrinking class dev.rollsense.app.feature.explore.ExploreViewModel
--keep,allowobfuscation,allowshrinking class dev.rollsense.app.feature.search.SearchViewModel
--keep,allowobfuscation,allowshrinking class dev.rollsense.app.feature.search.SearchViewModel
--keep,allowobfuscation,allowshrinking class dev.rollsense.app.feature.technique.TechniqueViewModel

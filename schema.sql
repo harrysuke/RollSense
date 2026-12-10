@@ -298,6 +298,15 @@ CREATE TABLE IF NOT EXISTS users (
   banned_at     TEXT
 );
 
+-- Sessions are stateless signed tokens, so sign-out needs an explicit deny
+-- list. Rows are pruned once the token they revoke has expired anyway.
+CREATE TABLE IF NOT EXISTS revoked_sessions (
+  jti         TEXT PRIMARY KEY,
+  expires_at  INTEGER NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_revoked_sessions_exp ON revoked_sessions(expires_at);
+
 CREATE TABLE IF NOT EXISTS contributions (
   id               TEXT PRIMARY KEY,
   user_id          TEXT NOT NULL REFERENCES users(id),

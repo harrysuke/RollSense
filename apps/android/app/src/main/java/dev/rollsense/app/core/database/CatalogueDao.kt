@@ -24,11 +24,29 @@ interface CatalogueDao {
     @Query("SELECT COUNT(*) FROM techniques")
     suspend fun techniqueCount(): Int
 
+    /** Rows whose detail payload is cached — the offline-coverage numerator. */
+    @Query("SELECT COUNT(*) FROM techniques WHERE detailFetchedAt IS NOT NULL")
+    fun observeDetailedCount(): Flow<Int>
+
+    /** Rows that need one connection before their steps and videos work offline. */
+    @Query("SELECT * FROM techniques WHERE detailFetchedAt IS NULL ORDER BY name LIMIT :limit")
+    fun observeUncached(limit: Int): Flow<List<TechniqueEntity>>
+
     @Upsert
     suspend fun upsertTechniques(items: List<TechniqueEntity>)
 
-    @Query("DELETE FROM techniques WHERE slug NOT IN (:slugs)")
-    suspend fun deleteTechniquesNotIn(slugs: List<String>)
+    /**
+     * Deletes catalogue rows the server no longer lists.
+     *
+     * The `:keep` guard is load-bearing. Room renders an empty collection as a
+     * literal `NOT IN ()`, and SQLite reads that as "belongs to no set" — true
+     * for every row — so an unguarded call deletes the **entire** catalogue
+     * rather than failing. Putting the guard in the statement means the
+     * invariant cannot be lost by a caller that forgets to check (review
+     * finding F6).
+     */
+    @Query("DELETE FROM techniques WHERE :keep > 0 AND slug NOT IN (:slugs)")
+    suspend fun deleteTechniquesNotIn(keep: Int, slugs: List<String>)
 
     @Query("DELETE FROM techniques WHERE slug = :slug")
     suspend fun deleteTechnique(slug: String)
@@ -83,17 +101,29 @@ interface CatalogueDao {
     @Query("SELECT * FROM positions ORDER BY name")
     fun observePositions(): Flow<List<PositionEntity>>
 
+    @Query("SELECT * FROM positions WHERE slug = :slug LIMIT 1")
+    fun observePosition(slug: String): Flow<PositionEntity?>
+
     @Query("SELECT * FROM positions ORDER BY name")
     suspend fun positions(): List<PositionEntity>
+
+    /** Every cached technique row, for offline graph assembly. */
+    @Query("SELECT * FROM techniques")
+    suspend fun techniques(): List<TechniqueEntity>
 
     @Query("SELECT * FROM transitions")
     suspend fun allTransitions(): List<TransitionEntity>
 
+    /** Transitions that leave one position, for the position detail screen. */
+    @Query("SELECT * FROM transitions WHERE fromSlug = :slug ORDER BY id")
+    suspend fun transitionsFrom(slug: String): List<TransitionEntity>
+
     @Upsert
     suspend fun upsertPositions(items: List<PositionEntity>)
 
-    @Query("DELETE FROM positions WHERE slug NOT IN (:slugs)")
-    suspend fun deletePositionsNotIn(slugs: List<String>)
+    /** See [deleteTechniquesNotIn] for why the `:keep` guard is load-bearing. */
+    @Query("DELETE FROM positions WHERE :keep > 0 AND slug NOT IN (:slugs)")
+    suspend fun deletePositionsNotIn(keep: Int, slugs: List<String>)
 
     // --- full-text search ---------------------------------------------------
 

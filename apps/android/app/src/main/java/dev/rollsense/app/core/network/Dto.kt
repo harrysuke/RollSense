@@ -130,6 +130,28 @@ data class PositionPageDto(
     val total: Int = 0,
 )
 
+/**
+ * One belt category with the server's canonical technique count.
+ *
+ * The server sends `code`, `order` and `count`. It does **not** send a display
+ * name, so the client derives one from the code. The `techniques` preview
+ * array is ignored — the client never asks for a preview and never needs one.
+ */
+@Serializable
+data class BeltDto(
+    val code: String,
+    val order: Int = 0,
+    val count: Int = 0,
+)
+
+@Serializable
+data class BeltsResponseDto(
+    val belts: List<BeltDto> = emptyList(),
+    val total: Int = 0,
+    /** How the server derived the categories. Kept for the Profile screen. */
+    val method: String = "",
+)
+
 @Serializable
 data class GraphNodeDto(
     val id: String,
@@ -204,8 +226,28 @@ data class ErrorBodyDto(
     val message: String = "",
     val retryable: Boolean = false,
 )
-
 @Serializable
 data class ErrorEnvelopeDto(
     val error: ErrorBodyDto = ErrorBodyDto(),
+)
+
+@Serializable
+data class GoogleLoginRequestDto(
+    @SerialName("id_token") val idToken: String,
+)
+
+@Serializable
+data class SessionUserDto(
+    val id: String,
+    val email: String,
+    @SerialName("display_name") val displayName: String,
+    val role: String,
+)
+
+@Serializable
+data class GoogleLoginResponseDto(
+    @SerialName("access_token") val accessToken: String,
+    @SerialName("token_type") val tokenType: String,
+    @SerialName("expires_in") val expiresIn: Int,
+    val user: SessionUserDto,
 )

@@ -4,7 +4,10 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.json.Json
 import retrofit2.HttpException
+import retrofit2.http.Body
 import retrofit2.http.GET
+import retrofit2.http.Header
+import retrofit2.http.POST
 import retrofit2.http.Path
 import retrofit2.http.Query
 import java.io.IOException
@@ -35,6 +38,17 @@ interface RollSenseApi {
         @Query("cursor") cursor: String? = null,
     ): PositionPageDto
 
+    /**
+     * Belt categories with the server's canonical technique counts.
+     *
+     * This is the syllabus denominator for belt progress. It is deliberately
+     * *not* derived on the client: `belts.py` takes the strictest minimum belt
+     * across IBJJF Gi and No-Gi, falling back to the strictest other rule set,
+     * and that rule is the server's to own (design doc §3.5, principle G2).
+     */
+    @GET("v1/belts")
+    suspend fun belts(@Query("preview") preview: Int = 0): BeltsResponseDto
+
     @GET("v1/graph")
     suspend fun graph(
         @Query("from") from: String,
@@ -48,6 +62,12 @@ interface RollSenseApi {
         @Query("to") to: String,
         @Query("max_hops") maxHops: Int = 3,
     ): PathsDto
+
+    @POST("v1/auth/google")
+    suspend fun googleLogin(@Body request: GoogleLoginRequestDto): GoogleLoginResponseDto
+
+    @POST("v1/auth/logout")
+    suspend fun logout(@Header("Authorization") authorization: String?): Map<String, Boolean>
 
     @GET("v1/search")
     suspend fun search(
