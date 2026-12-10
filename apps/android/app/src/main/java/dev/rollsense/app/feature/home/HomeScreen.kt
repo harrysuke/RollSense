@@ -40,11 +40,14 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.rollsense.app.core.designsystem.LocalThemeController
+import dev.rollsense.app.core.designsystem.MatText
+import dev.rollsense.app.core.designsystem.MatText3
 import dev.rollsense.app.core.designsystem.ThemeMode
 import dev.rollsense.app.core.designsystem.extended
 import dev.rollsense.app.core.model.Position
@@ -122,9 +125,14 @@ fun HomeScreen(
                 Micro(dateLine)
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    text = "$greeting.",
+                    // Signed in, the greeting is the one place the app says
+                    // who it is talking to. A guest keeps the bare "Morning."
+                    // rather than being addressed as "there".
+                    text = state.greetingName?.let { "$greeting, $it." } ?: "$greeting.",
                     style = MaterialTheme.typography.displayMedium,
                     color = ext.text,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Spacer(Modifier.height(6.dp))
                 Row(
@@ -260,8 +268,13 @@ private fun ResumeCard(
     onOpenTechnique: (String) -> Unit,
     onOpenExplore: () -> Unit,
 ) {
-    val ext = MaterialTheme.extended
     val recent = state.recent
+
+    // The gradient below is fixed (it does not follow the theme), so the text
+    // on it must be fixed too. Using ext.text here made the title near-black
+    // on near-black in the light theme.
+    val onCard = MatText
+    val onCardMuted = MatText3
 
     Box(
         modifier = Modifier
@@ -292,7 +305,7 @@ private fun ResumeCard(
                             fontSize = 10.5.sp,
                             letterSpacing = 0.sp,
                         ),
-                        color = ext.text3,
+                        color = onCardMuted,
                     )
                 }
             }
@@ -301,7 +314,7 @@ private fun ResumeCard(
             Text(
                 text = recent?.name ?: "Nothing opened yet",
                 style = MaterialTheme.typography.titleMedium,
-                color = ext.text,
+                color = onCard,
             )
             Spacer(Modifier.height(7.dp))
             Row(
@@ -311,7 +324,7 @@ private fun ResumeCard(
                 Icon(
                     Icons.Filled.Schedule,
                     contentDescription = null,
-                    tint = ext.text3,
+                    tint = onCardMuted,
                     modifier = Modifier.size(12.dp),
                 )
                 Text(
@@ -321,7 +334,7 @@ private fun ResumeCard(
                         "Open any technique and it will be waiting here."
                     },
                     style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.5.sp),
-                    color = ext.text3,
+                    color = onCardMuted,
                 )
             }
 

@@ -23,6 +23,7 @@ on top of the architecture in
 | Contribute, Review, per-user progress | **in progress** — progress engine, streaks and the Profile UI are in and tested; contribute and review are not |
 | Auth (cookie jar or bearer token) | **done** — Google Sign-In via Credential Manager + backend bearer session |
 | Gravatar avatar on the Profile screen | **done** — Coil 3.1.0, initials tile as the offline fallback |
+| Signed-in greeting on Home | **done** — "Morning, Khairy."; the given name only, bare "Morning." for a guest |
 | Video thumbnails, Baseline Profile, screenshot tests | **not yet** — Coil is in, the thumbnail wiring is not |
 
 ## Build status
@@ -33,7 +34,7 @@ Verified on this machine, not just authored:
 | --- | --- |
 | Toolchain | Android Studio 2026.2.3 (JBR 25.0.4), Gradle 9.5.1, AGP 8.13.2, Kotlin 2.1.0 |
 | `./gradlew :app:assembleDebug` | passes from a clean state — `app-debug.apk`, 21.8 MB |
-| `./gradlew :app:testDebugUnitTest` | passes — 7/7 `RingLayoutTest` |
+| `./gradlew :app:testDebugUnitTest` | passes — 47 tests (`ProgressEngineTest` 27, `GravatarTest` 7, `RingLayoutTest` 7, `HomeUiStateTest` 6) |
 | Install + launch | verified on the `Medium_Phone_API_37.0` emulator (API 37, x86_64) |
 | Android Studio Run | works after a re-sync; see notes 3 and 4 below for the two ways it breaks |
 | Screens exercised | all seven (Home, Search, Techniques, Explore, Technique, Belts, Profile) with live API data |
